@@ -1,0 +1,23 @@
+{
+ "aishbagh": [
+  {
+   "alias": "Ashbagh",
+   "kind": "spelling",
+   "source": "https://www.patrika.com/en/bhopal-news/bhopal-metro-orange-line-work-begins-6-elevated-stations-to-be-built-over-5-38-km-20141399"
+  }
+ ],
+ "krishi_upaj_mandi": [
+  {
+   "alias": "Krishi Mandi",
+   "kind": "abbrev",
+   "source": "https://www.patrika.com/en/bhopal-news/bhopal-metro-orange-line-work-begins-6-elevated-stations-to-be-built-over-5-38-km-20141399"
+  }
+ ],
+ "rani_kamalapati": [
+  {
+   "alias": "Rani Kamlapati",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Bhoj_Metro"
+  }
+ ]
+}

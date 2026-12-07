@@ -1,0 +1,528 @@
+{
+ "delhi": {
+  "rajiv_chowk": [
+   {
+    "alias": "Connaught Place",
+    "kind": "landmark",
+    "source": "https://en.wikipedia.org/wiki/Connaught_Place_metro_station"
+   },
+   {
+    "alias": "CP",
+    "kind": "abbrev",
+    "source": "https://housing.com/news/delhis-rajiv-chowk-metro-station/"
+   }
+  ],
+  "millennium_city_centre": [
+   {
+    "alias": "HUDA City Centre",
+    "kind": "former",
+    "source": "https://en.wikipedia.org/wiki/HUDA_City_Centre_metro_station"
+   },
+   {
+    "alias": "Millenium City Centre",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Millenium_City_Centre_Gurugram_metro_station"
+   }
+  ],
+  "igi_airport": [
+   {
+    "alias": "Terminal 3",
+    "kind": "landmark",
+    "source": "https://en.wikipedia.org/wiki/IGI_Airport_metro_station"
+   },
+   {
+    "alias": "Terminal 2",
+    "kind": "landmark",
+    "source": "https://en.wikipedia.org/wiki/IGI_Airport_metro_station"
+   }
+  ],
+  "terminal_1_igi_airport": [
+   {
+    "alias": "T1",
+    "kind": "abbrev",
+    "source": "https://en.wikipedia.org/wiki/Terminal_1_IGI_Airport_metro_station"
+   },
+   {
+    "alias": "Terminal 1D",
+    "kind": "former",
+    "source": "https://en.wikipedia.org/wiki/Terminal_1D-IGI_Airport_metro_station"
+   }
+  ],
+  "delhi_aerocity": [
+   {
+    "alias": "Aero City",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Delhi_Aero_City_(Delhi_Metro)"
+   }
+  ],
+  "kashmere_gate": [
+   {
+    "alias": "Kashmiri Gate",
+    "kind": "spelling",
+    "source": "https://www.easemytrip.com/blog/delhi-bus-stand"
+   },
+   {
+    "alias": "ISBT",
+    "kind": "landmark",
+    "source": "https://en.wikipedia.org/wiki/Kashmere_Gate_metro_station"
+   },
+   {
+    "alias": "Maharana Pratap ISBT",
+    "kind": "landmark",
+    "source": "https://en.wikipedia.org/wiki/Kashmere_Gate_metro_station"
+   }
+  ],
+  "new_delhi": [
+   {
+    "alias": "New Delhi Railway Station",
+    "kind": "landmark",
+    "source": "https://en.wikipedia.org/wiki/New_Delhi_metro_station"
+   },
+   {
+    "alias": "NDLS",
+    "kind": "abbrev",
+    "source": "https://en.wikipedia.org/wiki/New_Delhi_railway_station"
+   }
+  ],
+  "chandni_chowk": [
+   {
+    "alias": "Old Delhi Railway Station",
+    "kind": "landmark",
+    "source": "https://en.wikipedia.org/wiki/Chandni_Chowk_metro_station_(Delhi)"
+   },
+   {
+    "alias": "Delhi Junction",
+    "kind": "landmark",
+    "source": "https://en.wikipedia.org/wiki/Chandni_Chowk_metro_station_(Delhi)"
+   }
+  ],
+  "anand_vihar": [
+   {
+    "alias": "Anand Vihar ISBT",
+    "kind": "landmark",
+    "source": "https://en.wikipedia.org/wiki/Anand_Vihar_metro_station"
+   },
+   {
+    "alias": "Anand Vihar Terminal",
+    "kind": "landmark",
+    "source": "https://en.wikipedia.org/wiki/Anand_Vihar_metro_station"
+   },
+   {
+    "alias": "ANVT",
+    "kind": "abbrev",
+    "source": "https://en.wikipedia.org/wiki/Anand_Vihar_Terminal_railway_station"
+   }
+  ],
+  "sarai_kale_khan": [
+   {
+    "alias": "Hazrat Nizamuddin",
+    "kind": "former",
+    "source": "https://en.wikipedia.org/wiki/Sarai_Kale_Khan_–_Nizamuddin_metro_station"
+   },
+   {
+    "alias": "NZM",
+    "kind": "abbrev",
+    "source": "https://en.wikipedia.org/wiki/Hazrat_Nizamuddin_railway_station"
+   },
+   {
+    "alias": "Sarai Kale Khan ISBT",
+    "kind": "landmark",
+    "source": "https://en.wikipedia.org/wiki/Sarai_Kale_Khan_–_Nizamuddin_metro_station"
+   },
+   {
+    "alias": "Veer Haqeeqat Rai ISBT",
+    "kind": "landmark",
+    "source": "https://en.wikipedia.org/wiki/Sarai_Kale_Khan_–_Nizamuddin_metro_station"
+   }
+  ],
+  "lal_qila": [
+   {
+    "alias": "Red Fort",
+    "kind": "landmark",
+    "source": "https://en.wikipedia.org/wiki/Lal_Qila_metro_station"
+   },
+   {
+    "alias": "Lal Quila",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Lal_Qila_metro_station"
+   }
+  ],
+  "qutab_minar": [
+   {
+    "alias": "Qutub Minar",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Qutub_Minar_metro_station"
+   },
+   {
+    "alias": "Qutb Minar",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Qutb_Minar_(Delhi_Metro)"
+   }
+  ],
+  "supreme_court": [
+   {
+    "alias": "Pragati Maidan",
+    "kind": "former",
+    "source": "https://en.wikipedia.org/wiki/Supreme_Court_metro_station"
+   }
+  ],
+  "lok_kalyan_marg": [
+   {
+    "alias": "Race Course",
+    "kind": "former",
+    "source": "https://en.wikipedia.org/wiki/Lok_Kalyan_Marg_metro_station"
+   }
+  ],
+  "gtb_nagar": [
+   {
+    "alias": "Guru Tegh Bahadur Nagar",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Guru_Tegh_Bahadur_Nagar_metro_station"
+   },
+   {
+    "alias": "Kingsway Camp",
+    "kind": "landmark",
+    "source": "https://en.wikipedia.org/wiki/Guru_Tegh_Bahadur_Nagar_metro_station"
+   }
+  ],
+  "vishwavidyalaya": [
+   {
+    "alias": "Delhi University",
+    "kind": "landmark",
+    "source": "https://en.wikipedia.org/wiki/Delhi_University_metro_station"
+   },
+   {
+    "alias": "North Campus",
+    "kind": "landmark",
+    "source": "https://en.wikipedia.org/wiki/Vishwavidyalaya_metro_station_(Delhi)"
+   },
+   {
+    "alias": "Vishwa Vidyalaya",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Vishwa_Vidyalaya_(Delhi_Metro)"
+   }
+  ],
+  "tughlakabad_station": [
+   {
+    "alias": "Tughlaqabad",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Tughlaqabad_Station_metro_station"
+   },
+   {
+    "alias": "Tughlakabad Station",
+    "kind": "official",
+    "source": "https://en.wikipedia.org/wiki/Tughlakabad_Station_metro_station"
+   }
+  ],
+  "brigadier_hoshiyar_singh": [
+   {
+    "alias": "City Park",
+    "kind": "former",
+    "source": "https://en.wikipedia.org/wiki/Brigadier_Hoshiyar_Singh_metro_station"
+   },
+   {
+    "alias": "Hoshiar Singh",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Inderlok_metro_station"
+   }
+  ],
+  "pandit_shree_ram_sharma": [
+   {
+    "alias": "Modern Industrial Estate",
+    "kind": "former",
+    "source": "https://en.wikipedia.org/wiki/Pandit_Shree_Ram_Sharma_metro_station"
+   },
+   {
+    "alias": "Shriram Sharma",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Shriram_Sharma_metro_station"
+   }
+  ],
+  "sant_surdas_sihi": [
+   {
+    "alias": "NCB Colony",
+    "kind": "former",
+    "source": "https://en.wikipedia.org/wiki/Sant_Surdas_(Sihi)_metro_station"
+   },
+   {
+    "alias": "Good Year",
+    "kind": "former",
+    "source": "https://en.wikipedia.org/wiki/Sant_Surdas_(Sihi)_metro_station"
+   }
+  ],
+  "raja_nahar_singh": [
+   {
+    "alias": "Ballabhgarh",
+    "kind": "former",
+    "source": "https://en.wikipedia.org/wiki/Raja_Nahar_Singh_(Ballabhgarh)_metro_station"
+   }
+  ],
+  "badkal_mor": [
+   {
+    "alias": "Badkhal Mor",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Badkhal_Mor_metro_station"
+   }
+  ],
+  "mewala_maharajpur": [
+   {
+    "alias": "Mewla Maharajpur",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Mewla_Maharajpur_metro_station"
+   }
+  ],
+  "inderlok": [
+   {
+    "alias": "Trinagar",
+    "kind": "former",
+    "source": "https://en.wikipedia.org/wiki/Inderlok_metro_station"
+   }
+  ],
+  "shastri_nagar": [
+   {
+    "alias": "Vivekanandapuri",
+    "kind": "former",
+    "source": "https://en.wikipedia.org/wiki/Shastri_Nagar_metro_station"
+   }
+  ],
+  "majlis_park": [
+   {
+    "alias": "Mukundpur",
+    "kind": "former",
+    "source": "https://en.wikipedia.org/wiki/Majlis_Park_metro_station"
+   }
+  ],
+  "jagatpur": [
+   {
+    "alias": "Jagatpur Village",
+    "kind": "former",
+    "source": "https://en.wikipedia.org/wiki/Jagatpur_-_Wazirabad_metro_station"
+   }
+  ],
+  "derawal_nagar": [
+   {
+    "alias": "Nanak Pyau",
+    "kind": "spelling",
+    "source": "https://swarajyamag.com/news-brief/delhi-renames-nine-metro-stations-to-strengthen-local-identity-and-cultural-representation"
+   }
+  ],
+  "khanpur": [
+   {
+    "alias": "Vayusainabad",
+    "kind": "spelling",
+    "source": "https://swarajyamag.com/news-brief/delhi-renames-nine-metro-stations-to-strengthen-local-identity-and-cultural-representation"
+   }
+  ],
+  "esi_basai_darapur": [
+   {
+    "alias": "Basaidarapur",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/ESI_-_Basaidarapur_metro_station"
+   }
+  ],
+  "dashrath_puri": [
+   {
+    "alias": "Dashrathpuri",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Dashrathpuri_metro_station"
+   },
+   {
+    "alias": "Dasharathpuri",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Dasharathpuri_metro_station"
+   }
+  ],
+  "govind_puri": [
+   {
+    "alias": "Govindpuri",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Govindpuri_metro_station"
+   }
+  ],
+  "jln_stadium": [
+   {
+    "alias": "Jawaharlal Nehru Stadium",
+    "kind": "official",
+    "source": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru_Stadium_metro_station"
+   }
+  ],
+  "aiims": [
+   {
+    "alias": "All India Institute of Medical Sciences",
+    "kind": "official",
+    "source": "https://en.wikipedia.org/wiki/All_India_Institute_of_Medical_Sciences_metro_station"
+   }
+  ],
+  "ina": [
+   {
+    "alias": "Delhi Haat",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Delhi_Haat_metro_station"
+   }
+  ],
+  "mg_road": [
+   {
+    "alias": "Mehrauli Gurugram Road",
+    "kind": "official",
+    "source": "https://en.wikipedia.org/wiki/Mehrauli_Gurugram_Road_metro_station_(Delhi)"
+   }
+  ],
+  "karol_bagh": [
+   {
+    "alias": "Qarol Bagh",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Karol_Bagh_metro_station"
+   }
+  ],
+  "barakhamba_road": [
+   {
+    "alias": "Barakhambha Road",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Barakhambha_Road_metro_station"
+   }
+  ],
+  "chawri_bazar": [
+   {
+    "alias": "Chawri Bazaar",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Chawri_Bazaar_metro_station"
+   }
+  ],
+  "chhatarpur": [
+   {
+    "alias": "Chhattarpur",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Chhattarpur_(Delhi_Metro)"
+   }
+  ],
+  "bhikaji_cama_place": [
+   {
+    "alias": "Bhikaiji Cama Place",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Bhikaiji_Cama_Place_metro_station"
+   }
+  ],
+  "kanhaiya_nagar": [
+   {
+    "alias": "Kanhiya Nagar",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Kanhiya_Nagar_metro_station"
+   }
+  ],
+  "pulbangash": [
+   {
+    "alias": "Pul Bangash",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Pul_Bangash_metro_station"
+   }
+  ],
+  "peera_garhi": [
+   {
+    "alias": "Peeragarhi",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Peeragarhi_metro_station"
+   }
+  ],
+  "satguru_ram_singh_marg": [
+   {
+    "alias": "Satguru Ramsingh Marg",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Satguru_Ramsingh_Marg_metro_station"
+   }
+  ],
+  "shaheed_nagar": [
+   {
+    "alias": "Shahid Nagar",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Shahid_Nagar_metro_station"
+   }
+  ],
+  "chirag_delhi": [
+   {
+    "alias": "Chirag Dilli",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Chirag_Dilli"
+   }
+  ],
+  "delhi_cantt": [
+   {
+    "alias": "Delhi Cantonment",
+    "kind": "official",
+    "source": "https://en.wikipedia.org/wiki/Delhi_Cantonment_metro_station"
+   }
+  ],
+  "rk_puram": [
+   {
+    "alias": "Rama Krishna Puram",
+    "kind": "official",
+    "source": "https://en.wikipedia.org/wiki/Rama_Krishna_Puram_metro_station"
+   }
+  ],
+  "ip_extension": [
+   {
+    "alias": "Indraprastha Extension",
+    "kind": "official",
+    "source": "https://en.wikipedia.org/wiki/Indraprastha_Extension_metro_station"
+   }
+  ],
+  "golf_course": [
+   {
+    "alias": "Noida Golf Course",
+    "kind": "official",
+    "source": "https://en.wikipedia.org/wiki/Noida_Golf_Course_metro_station"
+   }
+  ],
+  "noida_city_centre": [
+   {
+    "alias": "Wave City Center",
+    "kind": "former",
+    "source": "https://en.wikipedia.org/wiki/Noida_City_Centre_metro_station"
+   }
+  ],
+  "yashobhoomi_dwarka_sector_25": [
+   {
+    "alias": "Dwarka Sector 25",
+    "kind": "official",
+    "source": "https://en.wikipedia.org/wiki/Dwarka_Sector_25_metro_station"
+   },
+   {
+    "alias": "IICC",
+    "kind": "landmark",
+    "source": "https://en.wikipedia.org/wiki/IICC_-_Dwarka_Sector_25_metro_station"
+   }
+  ],
+  "nangloi_railway_station": [
+   {
+    "alias": "Nangloi Railway Station",
+    "kind": "official",
+    "source": "https://en.wikipedia.org/wiki/Nangloi_Railway_Station_metro_station"
+   },
+   {
+    "alias": "Nangloi Jat",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Nangloi_Jat_Railway_Station_metro_station"
+   }
+  ],
+  "vidhan_sabha": [
+   {
+    "alias": "Delhi Legislative Assembly",
+    "kind": "landmark",
+    "source": "https://en.wikipedia.org/wiki/Delhi_Legislative_Assembly_metro_station"
+   }
+  ],
+  "central_secretariat": [
+   {
+    "alias": "Central Sectt",
+    "kind": "abbrev",
+    "source": "https://en.wikipedia.org/wiki/Central_Sectt_metro_station"
+   }
+  ],
+  "jamia_millia_islamia": [
+   {
+    "alias": "Jamia Milia Islamia",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Jamia_Milia_Islamia_metro_station"
+   }
+  ]
+ }
+}

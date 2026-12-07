@@ -1,0 +1,56 @@
+{
+ "bhosalenagar_rbi": [
+  {
+   "alias": "Bhosale Nagar",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/List_of_Pune_Metro_stations"
+  }
+ ],
+ "chandani_chowk": [
+  {
+   "alias": "Chandni Chowk",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/List_of_Pune_Metro_stations"
+  }
+ ],
+ "mangalwar_peth": [
+  {
+   "alias": "RTO Pune",
+   "kind": "official",
+   "source": "https://en.wikipedia.org/wiki/RTO_Pune_metro_station"
+  },
+  {
+   "alias": "RTO",
+   "kind": "nickname",
+   "source": "https://www.freepressjournal.in/amp/pune/bhosari-to-nashik-phata-budhwar-peth-to-kasba-peth-mangalwar-peth-to-rto-pune-metro-station-names-to-change-in-next-10-15-days"
+  }
+ ],
+ "swargate": [
+  {
+   "alias": "Swargate Bus Stand",
+   "kind": "nickname",
+   "source": "local usage"
+  }
+ ],
+ "tulja_bhavani_nagar": [
+  {
+   "alias": "Tulaja Bhavani Nagar",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Aqua_Line_(Pune_Metro)"
+  }
+ ],
+ "vitthalwadi": [
+  {
+   "alias": "Vithalwadi",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/List_of_Pune_Metro_stations"
+  }
+ ],
+ "yerwada": [
+  {
+   "alias": "Yerawada",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Yerwada_metro_station"
+  }
+ ]
+}

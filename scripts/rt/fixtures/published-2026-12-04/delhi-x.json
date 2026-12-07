@@ -1,0 +1,77 @@
+{
+ "operator": "DMRC",
+ "source": "https://x.com/OfficialDMRC",
+ "fetchedAt": "2026-12-04T10:24:43+05:30",
+ "notices": [
+  {
+   "id": "2128354065394655417",
+   "operator": "DMRC",
+   "title": "Normal services have resumed on Yellow Line.",
+   "date": "2026-12-03",
+   "url": "https://x.com/OfficialDMRC/status/2128354065394655417",
+   "text": "Service Update\n\n\n\nNormal services have resumed on Yellow Line.",
+   "kind": "reopen",
+   "affects": "trains",
+   "lines": [
+    "yellow"
+   ],
+   "from": null,
+   "until": null,
+   "seenAt": "2026-12-03T10:32:06+05:30"
+  },
+  {
+   "id": "2128351904384319778",
+   "operator": "DMRC",
+   "title": "Delay in train services on Yellow line due to a passenger on track at Chhatarpur metro station.",
+   "date": "2026-12-03",
+   "url": "https://x.com/OfficialDMRC/status/2128351904384319778",
+   "text": "Service Update\n\n\n\nDelay in train services on Yellow line due to a passenger on track at Chhatarpur metro station.\n\n\n\nNormal services on all other lines.",
+   "kind": "disruption",
+   "affects": "trains",
+   "lines": [
+    "yellow"
+   ],
+   "from": "2026-12-03T10:23:31+05:30",
+   "until": "2026-12-03T10:32:06+05:30",
+   "seenAt": "2026-12-03T10:23:31+05:30",
+   "endedBy": "2128354065394655417"
+  },
+  {
+   "id": "2128315621184348305",
+   "operator": "DMRC",
+   "title": "Normal services have resumed on Magenta Line.",
+   "date": "2026-12-03",
+   "url": "https://x.com/OfficialDMRC/status/2128315621184348305",
+   "text": "Service Update\n\n\n\nNormal services have resumed on Magenta Line.",
+   "kind": "reopen",
+   "affects": "trains",
+   "lines": [
+    "magenta"
+   ],
+   "from": null,
+   "until": null,
+   "seenAt": "2026-12-03T07:59:20+05:30"
+  },
+  {
+   "id": "2128308695457210869",
+   "operator": "DMRC",
+   "title": "Delay in train services on Magenta Line between Janakpuri West and Dabri Mor - Janakpuri South metro stations due to a technical issue.",
+   "date": "2026-12-03",
+   "url": "https://x.com/OfficialDMRC/status/2128308695457210869",
+   "text": "Service Update\n\n\n\nDelay in train services on Magenta Line between Janakpuri West and Dabri Mor - Janakpuri South metro stations due to a technical issue.\n\n\n\nNormal services on all other lines.",
+   "kind": "disruption",
+   "affects": "trains",
+   "lines": [
+    "magenta"
+   ],
+   "from": "2026-12-03T07:31:49+05:30",
+   "until": "2026-12-03T07:59:20+05:30",
+   "seenAt": "2026-12-03T07:31:49+05:30",
+   "between": [
+    "Janakpuri West",
+    "Dabri Mor - Janakpuri South"
+   ],
+   "endedBy": "2128315621184348305"
+  }
+ ]
+}

@@ -1,0 +1,532 @@
+{
+ "city": "chennai",
+ "version": 1,
+ "generated": "2026-10-11",
+ "grid": {
+  "bbox": [
+   79.95,
+   12.6998,
+   80.4,
+   13.4
+  ],
+  "width": 500,
+  "height": 778,
+  "cellDeg": 0.0009,
+  "crs": "EPSG:4326",
+  "order": "row-major, row 0 = north edge, column 0 = west edge",
+  "index": "row * width + col; col = floor((lon - bbox[0]) / cellDeg), row = floor((bbox[3] - lat) / cellDeg)",
+  "storage": "raw little-endian, no header, gzip (.bin.gz); inflate with DecompressionStream('gzip')",
+  "cellSizeM": [
+   97.6,
+   99.5
+  ]
+ },
+ "grids": {
+  "pop": {
+   "file": "pop.bin.gz",
+   "encoding": "uint16",
+   "unit": "people",
+   "label": "Residents",
+   "total": 12354576,
+   "max": 1713,
+   "note": "people per ~100 m cell, rounded to whole people",
+   "source": "GHSL GHS-POP-E2025 R2023A, 100 m Mollweide tile R8_C26, resampled with gdalwarp -r sum (area-weighted; totals conserved)",
+   "check": {
+    "sourceInBox": 12356662,
+    "warpedFloat": 12356647,
+    "final": 12354576,
+    "popdenseCmaClip": {
+     "wholeFile": 14578337,
+     "inBox": 12362069,
+     "note": "nearest-neighbour clip to the CMA outline; reference only"
+    }
+   }
+  },
+  "built": {
+   "file": "built.bin.gz",
+   "encoding": "uint16",
+   "unit": "m2",
+   "label": "Built-up surface",
+   "total": 275505746,
+   "max": 9636,
+   "note": "square metres of building footprint per cell (a ~9,700 m2 cell is at most ~9,700)",
+   "source": "GHSL GHS-BUILT-S-E2025 R2023A, 100 m Mollweide tile R8_C26, resampled with gdalwarp -r sum (area-weighted; totals conserved)",
+   "check": {
+    "sourceInBox": 275506874,
+    "warpedFloat": 275506214,
+    "final": 275505746
+   }
+  },
+  "landuse": {
+   "file": "landuse.bin.gz",
+   "encoding": "uint8",
+   "nodata": 0,
+   "label": "Master-plan land use (dominant class)",
+   "source": "CMDA Second Master Plan land use ('existing_master_plan', TNGIS GI Viewer WFS), planning_authority = 'Chennai Metropolitan Development Authority'",
+   "method": "rasterised at 0.00018 deg (~20 m), burn order [7, 10, 1, 2, 3, 4, 5, 11, 6, 8, 9] (later wins where polygons overlap); each grid cell takes the most common class among its 5x5 sub-cells; cells with fewer than 8 of 25 sub-cells inside the plan are 0",
+   "classes": [
+    {
+     "id": 1,
+     "key": "residential",
+     "label": "Residential",
+     "color": "#F4D35E"
+    },
+    {
+     "id": 2,
+     "key": "mixed",
+     "label": "Mixed residential",
+     "color": "#F29E4C"
+    },
+    {
+     "id": 3,
+     "key": "commercial",
+     "label": "Commercial",
+     "color": "#E4572E"
+    },
+    {
+     "id": 4,
+     "key": "industrial",
+     "label": "Industrial",
+     "color": "#8E6BBF"
+    },
+    {
+     "id": 5,
+     "key": "institutional",
+     "label": "Institutional / public & semi-public",
+     "color": "#3B6FD4"
+    },
+    {
+     "id": 6,
+     "key": "open",
+     "label": "Open space, parks & forest",
+     "color": "#4CAF50"
+    },
+    {
+     "id": 7,
+     "key": "agricultural",
+     "label": "Agricultural / non-urban",
+     "color": "#C5E1A5"
+    },
+    {
+     "id": 8,
+     "key": "water",
+     "label": "Water bodies & catchment",
+     "color": "#8ED1E6"
+    },
+    {
+     "id": 9,
+     "key": "transport",
+     "label": "Transport (roads, rail, airport)",
+     "color": "#9E9E9E"
+    },
+    {
+     "id": 10,
+     "key": "vacant",
+     "label": "Vacant / urbanisable",
+     "color": "#E6DCCB"
+    },
+    {
+     "id": 11,
+     "key": "special",
+     "label": "Special, hazardous & other",
+     "color": "#C2185B"
+    }
+   ],
+   "mapping": {
+    "NULL123": 0,
+    "UNKNOWN": 0,
+    "Unknown": 0,
+    "EWS-Residence-Existing": 1,
+    "EWS-Residence-Proposed": 1,
+    "Natham Area (ARA)": 1,
+    "Primary Residential": 1,
+    "Primary-Residence-Existing": 1,
+    "Primary-Residence-Proposed": 1,
+    "Proposed Residential": 1,
+    "Residence-Existing": 1,
+    "Residence-Proposed": 1,
+    "Residential": 1,
+    "Sparse-Residence-Existing": 1,
+    "Sparse-Residence-Proposed": 1,
+    "Sparse-Residential-Existing": 1,
+    "Sparse-Residential-Proposed": 1,
+    "Miixed Residential": 2,
+    "Mixed Residential": 2,
+    "Mixed-Residence-Existing": 2,
+    "Mixed-Residence-Proposed": 2,
+    "Multi-Use-Zone-Existing": 2,
+    "Multi-Use-Zone-Proposed": 2,
+    "Commercial": 3,
+    "Commercial-Existing": 3,
+    "Commercial-Proposed": 3,
+    "Proposed Commercial": 3,
+    "Tourism Development": 3,
+    "Controlled-Industrial--Proposed": 4,
+    "Controlled-Industrial-Existing": 4,
+    "Controlled-Industrial-Proposed": 4,
+    "Controlled-Industrial-l-Existing": 4,
+    "Controlled-Industrial-l-Proposed": 4,
+    "General Industrial": 4,
+    "General-Industrial--Proposed": 4,
+    "General-Industrial-Existing": 4,
+    "General-Industrial-Proposed": 4,
+    "Industrial": 4,
+    "Industrial-Existing": 4,
+    "Industrial-Proposed": 4,
+    "Light Industrial": 4,
+    "Proposed Industrial": 4,
+    "Burial-Existing": 5,
+    "Burial-Proposed": 5,
+    "Educational-Existing": 5,
+    "Educational-Proposed": 5,
+    "Institutional": 5,
+    "Public-Semi-Public-Existing": 5,
+    "Public-Semi-Public-Proposed": 5,
+    "Green Belt along NH Road Bye passes": 6,
+    "Green-Strip-Existing": 6,
+    "Green-Strip-Proposed": 6,
+    "Open Space and Recreational": 6,
+    "Preserved-Open-Place-Existing": 6,
+    "Preserved-Open-Place-Proposed": 6,
+    "Reserve-Forest-Existing": 6,
+    "Reserved Forest": 6,
+    "Wooded-Area-Existing": 6,
+    "Wooded-Area-Proposed": 6,
+    "Agricultural": 7,
+    "Agricultural- Dry-Land Existing": 7,
+    "Agricultural- Wet-Land Existing": 7,
+    "Agricultural- Wet-Land Proposed": 7,
+    "Agricultural-Dry-Land Existing": 7,
+    "Agricultural-Dry-Land Proposed": 7,
+    "Agricultural-Dry-Land-Irrigated": 7,
+    "Agricultural-Existing": 7,
+    "Agricultural-Wet-Land Existing": 7,
+    "Agricultural-Wet-Land Proposed": 7,
+    "Agricultural-Wet-Land-Irrigated": 7,
+    "Agriculture Use": 7,
+    "Non Urban use zone": 7,
+    "Non-Urban": 7,
+    "Plantations-Agricultural": 7,
+    "Primary-Vegetative-Use-Zone-Existing": 7,
+    "Primary-Vegetative-Use-Zone-Proposed": 7,
+    "Restricted Development Zone (ARA)": 7,
+    "Pallikkaranai Swamp Area": 8,
+    "Redhills Catchment Area": 8,
+    "Salt Pan": 8,
+    "Water": 8,
+    "Water Bodies": 8,
+    "Water Body": 8,
+    "Bye Pass Road": 9,
+    "Bye-Pass-Road": 9,
+    "District-Roads": 9,
+    "Forest-Road": 9,
+    "ICC Rail": 9,
+    "Municipal-Road": 9,
+    "National-Highway": 9,
+    "Other-Roads": 9,
+    "Outer Ring Road": 9,
+    "Proposed-Bye-Pass-Road": 9,
+    "Proposed-Railroad": 9,
+    "Proposed-Railway line": 9,
+    "Proposed-Road": 9,
+    "Rail": 9,
+    "Railway-Broad-Gauge": 9,
+    "Railway-Land-Existing": 9,
+    "Railway-Land-Proposed": 9,
+    "Railway-Meter-Gauge": 9,
+    "Railway-Narrow-Gauge": 9,
+    "Road": 9,
+    "State-Highway": 9,
+    "Street Alignment": 9,
+    "Transportation": 9,
+    "Village Road": 9,
+    "Village-Road": 9,
+    "Urban-Area": 10,
+    "Urbanisable": 10,
+    "Vacant-Area": 10,
+    "Vacant-Area\r\nVacant-Area": 10,
+    "Area around IAF station prohibited for development": 11,
+    "Area within 100m from IAF Boundary Prohibited for Development": 11,
+    "Area within 90m from CVRDE Boundary": 11,
+    "Area within 90m from CVRDE Boundary Prohibited for Development": 11,
+    "CRZ-I": 11,
+    "CRZ-III": 11,
+    "Coastal-Regulation-Zone-Existing": 11,
+    "Monument-Zone-Existing": 11,
+    "Others": 11,
+    "Prohibited-Zone-Existing": 11,
+    "Prohibited-Zone-Proposed": 11,
+    "Special and Hazardous": 11,
+    "Special-Hazardous-Industrial--Proposed": 11,
+    "Special-Hazardous-Industrial-Existing": 11,
+    "Special-Hazardous-Industrial-Proposed": 11,
+    "Sterilised-Zone-Existing": 11
+   },
+   "overrides": [
+    {
+     "classId": 9,
+     "where": "OpenStreetMap aeroway=aerodrome 'Chennai International Airport'",
+     "why": "the CMDA plan codes part of the airport 'Institutional' and leaves the rest unmapped",
+     "subCells": 15210,
+     "replaced": {
+      "0": 6215,
+      "1": 34,
+      "2": 9,
+      "5": 8694,
+      "7": 2,
+      "8": 256
+     }
+    }
+   ],
+   "histogram": {
+    "0": 265812,
+    "1": 40861,
+    "2": 17046,
+    "3": 1826,
+    "4": 8774,
+    "5": 7141,
+    "6": 3962,
+    "7": 10484,
+    "8": 22483,
+    "9": 3540,
+    "10": 2166,
+    "11": 4905
+   }
+  },
+  "bus": {
+   "file": "bus.bin.gz",
+   "encoding": "uint16",
+   "unit": "bus trips/day",
+   "label": "Scheduled MTC bus movements per day",
+   "max": 8832,
+   "maxUnclipped": 8832,
+   "cellsServed": 27983,
+   "workings": 3089,
+   "tripsPerDay": 50684,
+   "excluded": {
+    "workings": 1194,
+    "tripsPerDay": 1309,
+    "rule": "active in only one hour of the day, or no timetable (transit-density/ARCHITECTURE.md)"
+   },
+   "method": "every scheduled working (route code + direction) is traced through the grid (supercover) and adds its timetabled trips/day once to each cell it passes through",
+   "source": "MTC routes and timetables via the Chennai One app (maps-site/mapsv2/data)"
+  }
+ },
+ "tiles": {
+  "landuse_existing": {
+   "file": "landuse_existing.pmtiles",
+   "sourceLayer": "existing",
+   "attr": "landuse",
+   "minzoom": 8,
+   "maxzoom": 15,
+   "bounds": [
+    79.9997999,
+    12.8507,
+    80.3372,
+    13.2909
+   ],
+   "fields": [
+    "district_name",
+    "landuse",
+    "planning_authority",
+    "source",
+    "taluk_name",
+    "type_of_master_plan",
+    "village_name"
+   ],
+   "label": "CMDA master plan (existing)",
+   "colors": {
+    "Agricultural": "#CFE09A",
+    "Area around IAF station prohibited for development": "#9AA0A6",
+    "Area within 90m from CVRDE Boundary": "#9C6FB3",
+    "CRZ-I": "#B59B7A",
+    "CRZ-III": "#B59B7A",
+    "Commercial": "#E8651E",
+    "General Industrial": "#9C6FB3",
+    "Green Belt along NH Road Bye passes": "#9AA0A6",
+    "ICC Rail": "#9AA0A6",
+    "Industrial": "#9C6FB3",
+    "Institutional": "#4E79C5",
+    "Light Industrial": "#9C6FB3",
+    "Miixed Residential": "#F4E04D",
+    "Mixed Residential": "#F2B705",
+    "Natham Area (ARA)": "#CFE09A",
+    "Non-Urban": "#DADFE6",
+    "Open Space and Recreational": "#4DAF4A",
+    "Others": "#DADFE6",
+    "Outer Ring Road": "#9AA0A6",
+    "Pallikkaranai Swamp Area": "#8DD5E8",
+    "Primary Residential": "#F4E04D",
+    "Rail": "#9AA0A6",
+    "Redhills Catchment Area": "#8DD5E8",
+    "Reserved Forest": "#2E7D32",
+    "Residential": "#F4E04D",
+    "Restricted Development Zone (ARA)": "#B59B7A",
+    "Road": "#9AA0A6",
+    "Special and Hazardous": "#C2185B",
+    "Street Alignment": "#9AA0A6",
+    "Urbanisable": "#F4E04D",
+    "Water Body": "#8DD5E8"
+   },
+   "defaultColor": "#c9ced6",
+   "source": "maps-site/masterplan/tiles/existing.pmtiles (CMDA features only)"
+  },
+  "landuse_proposed": {
+   "file": "landuse_proposed.pmtiles",
+   "sourceLayer": "proposed",
+   "attr": "landuse",
+   "minzoom": 8,
+   "maxzoom": 15,
+   "bounds": [
+    79.9997999,
+    12.8507,
+    80.3372,
+    13.2909
+   ],
+   "fields": [
+    "district_name",
+    "landuse",
+    "planning_authority",
+    "source",
+    "taluk_name",
+    "type_of_master_plan",
+    "village_name"
+   ],
+   "label": "CMDA master plan (proposed)",
+   "colors": {
+    "Agricultural": "#CFE09A",
+    "Area within 100m from IAF Boundary Prohibited for Development": "#9AA0A6",
+    "Area within 90m from CVRDE Boundary Prohibited for Development": "#B59B7A",
+    "CRZ-I": "#B59B7A",
+    "CRZ-III": "#B59B7A",
+    "Commercial": "#E8651E",
+    "General Industrial": "#9C6FB3",
+    "Green Belt along NH Road Bye passes": "#9AA0A6",
+    "ICC Rail": "#9AA0A6",
+    "Industrial": "#9C6FB3",
+    "Institutional": "#4E79C5",
+    "Light Industrial": "#9C6FB3",
+    "Mixed Residential": "#F2B705",
+    "Natham Area (ARA)": "#CFE09A",
+    "Non-Urban": "#DADFE6",
+    "Open Space and Recreational": "#4DAF4A",
+    "Others": "#DADFE6",
+    "Outer Ring Road": "#9AA0A6",
+    "Pallikkaranai Swamp Area": "#8DD5E8",
+    "Primary Residential": "#F4E04D",
+    "Rail": "#9AA0A6",
+    "Redhills Catchment Area": "#8DD5E8",
+    "Reserved Forest": "#2E7D32",
+    "Residential": "#F4E04D",
+    "Restricted Development Zone (ARA)": "#B59B7A",
+    "Road": "#9AA0A6",
+    "Special and Hazardous": "#C2185B",
+    "Street Alignment": "#9AA0A6",
+    "Urbanisable": "#F4E04D",
+    "Water Body": "#8DD5E8"
+   },
+   "defaultColor": "#c9ced6",
+   "source": "maps-site/masterplan/tiles/proposed.pmtiles (CMDA features only)"
+  },
+  "buildings": {
+   "file": "buildings.pmtiles",
+   "sourceLayer": "buildings",
+   "minzoom": 13,
+   "maxzoom": 15,
+   "bounds": [
+    79.948738,
+    12.6994399,
+    80.351763,
+    13.400352
+   ],
+   "features": 1819781,
+   "attrs": {
+    "height": "metres, where Overture has it (rare)",
+    "num_floors": "where Overture has it (~0.3%)"
+   },
+   "droppedPerZoom": {},
+   "note": "every footprint is kept at every zoom (only sub-pixel slivers are merged)",
+   "source": "Overture Maps Foundation buildings (chennai-shade/data/buildings_overture.parquet)"
+  }
+ },
+ "vectors": {
+  "bus_stops": "bus_stops.geojson",
+  "rail": "rail.geojson",
+  "wards": "wards.geojson",
+  "cma": "cma.geojson",
+  "gcc": "gcc.geojson"
+ },
+ "vectorInfo": {
+  "bus_stops": {
+   "features": 3387,
+   "props": {
+    "name": "stop name (title-cased)",
+    "n": "number of MTC routes serving the stop"
+   },
+   "source": "MTC via Chennai One (maps-site/mapsv2/data/bus_stops.geojson)"
+  },
+  "rail": {
+   "lines": 12,
+   "stations": 105,
+   "props": {
+    "kind": "'line' | 'station'",
+    "name": "line: corridor, named after the busiest service pattern on that track; station: name",
+    "line": "'Suburban' | 'MRTS'",
+    "mrts": "stations only: true where MRTS and suburban trains both call (Beach, Fort, St. Thomas Mount)"
+   },
+   "method": "the 800 suburban/MRTS workings are snapped to shared track vertices, so every track segment is kept once; segments are chained between junctions, separate tracks running within 25 m of a busier one are folded into it, Douglas-Peucker 10 m, and the pieces are grouped into one feature per corridor",
+   "source": "Southern Railway suburban/MRTS workings and stations via Chennai One (maps-site/mapsv2/data)"
+  },
+  "wards": {
+   "features": 369,
+   "props": {
+    "name": "e.g. 'Greater Chennai ward 168'",
+    "corp": "Greater Chennai | Tambaram | Avadi | Kancheepuram",
+    "ward": "ward number"
+   },
+   "method": "shared boundaries simplified once (arcs between junctions), Douglas-Peucker 20 m",
+   "source": "TNGIS urban-local-body wards, gap-filled (maps-site/chn/data/wards.geojson)"
+  },
+  "cma": {
+   "props": {
+    "name": "Chennai Metropolitan Area (2022)"
+   },
+   "method": "Douglas-Peucker 20 m",
+   "source": "karthi209/the-shapefile-project (via chennai-shade/data)"
+  },
+  "gcc": {
+   "props": {
+    "name": "Greater Chennai Corporation"
+   },
+   "method": "Douglas-Peucker 20 m",
+   "source": "karthi209/the-shapefile-project (via chennai-shade/data)"
+  }
+ },
+ "checks": {
+  "peopleWithin1km": {
+   "Chennai Central": 90073,
+   "Chennai Airport metro": 21712
+  },
+  "busThousandLights": {
+   "point": [
+    80.2532,
+    13.0587
+   ],
+   "cell": 0,
+   "busiestWithin500m": 3117,
+   "busiestAt": [
+    80.25375,
+    13.05485
+   ]
+  }
+ },
+ "sources": [
+  "Population and built-up surface: GHSL GHS-POP and GHS-BUILT-S R2023A, epoch 2025 - European Commission, Joint Research Centre (CC BY 4.0)",
+  "Land use: CMDA Second Master Plan, via the TNGIS GI Viewer (Government of Tamil Nadu, DTCP / CMDA)",
+  "Bus routes, timetables and stops: Metropolitan Transport Corporation (Chennai) via the Chennai One app",
+  "Suburban rail and MRTS: Southern Railway via the Chennai One app",
+  "Buildings: Overture Maps Foundation (ODbL; includes OpenStreetMap, Google Open Buildings and Microsoft footprints)",
+  "Wards: TNGIS urban local body wards; CMA and GCC outlines: karthi209/the-shapefile-project",
+  "Airport footprint (land-use override): (c) OpenStreetMap contributors (ODbL)"
+ ]
+}

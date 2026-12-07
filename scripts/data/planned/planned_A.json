@@ -1,0 +1,746 @@
+{
+ "chennai": [
+  {
+   "name": "Blue Line extension: Airport – Kilambakkam (Kalaignar Centenary Bus Terminus)",
+   "short": "1",
+   "status": "dpr",
+   "approval": "DPR by CMRL submitted Feb 2025; CUMTA approved 2023; Tamil Nadu govt approved DPR Apr 2025 and forwarded to MoHUA Apr 2025; Centre approval still pending (MoHUA 'preliminary examination' per Jul 2026 report; state again sought Central clearance in 2026-27 budget, Aug 2026). A May 2026 real-estate site claim of Union Cabinet approval is not corroborated.",
+   "opens": null,
+   "km": 15.46,
+   "extends": "blue",
+   "from_station_app_id": "airport",
+   "stations": [
+    {
+     "en": "Airport",
+     "local": "சென்னை விமான நிலையம்",
+     "lat": 12.98081,
+     "lon": 80.1642,
+     "approx": false,
+     "app_id": "airport"
+    },
+    {
+     "en": "Pallavaram",
+     "local": "பல்லாவரம்",
+     "lat": 12.9676,
+     "lon": 80.1515,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Kothandam Nagar",
+     "local": "கோதண்டம் நகர்",
+     "lat": 12.96,
+     "lon": 80.1465,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Chromepet",
+     "local": "குரோம்பேட்டை",
+     "lat": 12.9522,
+     "lon": 80.1412,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Mahalakshmi Colony",
+     "local": "மகாலட்சுமி காலனி",
+     "lat": 12.945,
+     "lon": 80.136,
+     "approx": true,
+     "app_id": null,
+     "note": "in the 2022 13-station list; dropped from Wikipedia's later 12-station table (likely an omission)"
+    },
+    {
+     "en": "Thiru Vi Ka Nagar (MEPZ)",
+     "local": "திரு.வி.க. நகர் (மெப்ஸ்)",
+     "lat": 12.9368,
+     "lon": 80.129,
+     "approx": true,
+     "app_id": null,
+     "note": "same stop: 2022 CMRL list calls it Thiru Vi Ka Nagar, later maps call it MEPZ; GST Road at MEPZ gate / Tambaram Sanatorium railway station"
+    },
+    {
+     "en": "Tambaram",
+     "local": "தாம்பரம்",
+     "lat": 12.9258,
+     "lon": 80.1179,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Irumbuliyur",
+     "local": "இரும்புலியூர்",
+     "lat": 12.915,
+     "lon": 80.107,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Peerkankaranai",
+     "local": "பீர்க்கன்கரணை",
+     "lat": 12.9085,
+     "lon": 80.099,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Perungalathur",
+     "local": "பெருங்களத்தூர்",
+     "lat": 12.9045,
+     "lon": 80.092,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Vandalur",
+     "local": "வண்டலூர்",
+     "lat": 12.8916,
+     "lon": 80.085,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Arignar Anna Zoological Park",
+     "local": "அறிஞர் அண்ணா உயிரியல் பூங்கா",
+     "lat": 12.88,
+     "lon": 80.0824,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Kilambakkam Bus Terminus",
+     "local": "கிளாம்பாக்கம் பேருந்து முனையம்",
+     "lat": 12.8722,
+     "lon": 80.0815,
+     "approx": true,
+     "app_id": null,
+     "note": "OSM bus station (KCBT)"
+    }
+   ],
+   "sources": [
+    "https://swarajyamag.com/news-brief/airport-metro-line-extension-to-chengalpattu-moves-forward-as-cmrl-invites-dpr-bids",
+    "https://swarajyamag.com/news-brief/tamil-nadu-proposes-three-new-chennai-metro-extensions-to-centre-as-first-phase-2-corridor-nears-inauguration",
+    "https://indianinfrastructure.com/2025/04/24/tamil-nadu-government-approves-chennai-metro-phase-i-extension-airport-kilambakkam/",
+    "https://indianinfrastructure.com/2025/02/17/chennai-metro-rail-limited-submits-dpr-for-chennai-airport-to-kilambakkam-bus-terminus-metro-project/",
+    "https://en.wikipedia.org/wiki/Blue_Line_(Chennai_Metro)",
+    "https://www.thehindu.com/news/cities/chennai/chennai-airport-kilambakkam-metro-project-set-to-take-off/article65662849.ece"
+   ]
+  },
+  {
+   "name": "Blue Line extension: Kilambakkam – Chengalpattu",
+   "short": "1",
+   "status": "proposed",
+   "approval": "CMRL tender CMRL/CP/TDR-74-CS-DPR/2026 (Jul 2026) for DPR consultant; no DPR yet",
+   "opens": null,
+   "km": 25,
+   "extends": "blue",
+   "from_station_app_id": null,
+   "stations": [
+    {
+     "en": "Kilambakkam Bus Terminus",
+     "local": "கிளாம்பாக்கம் பேருந்து முனையம்",
+     "lat": 12.8722,
+     "lon": 80.0815,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Chengalpattu",
+     "local": "செங்கல்பட்டு",
+     "lat": 12.6841,
+     "lon": 79.9836,
+     "approx": true,
+     "app_id": null,
+     "note": "terminus only; intermediate stations (GST Road: Urapakkam, Guduvanchery, Potheri, Maraimalai Nagar, Singaperumal Koil likely) not yet defined"
+    }
+   ],
+   "sources": [
+    "https://chennaimetrorail.org/latest-updates/",
+    "https://swarajyamag.com/news-brief/airport-metro-line-extension-to-chengalpattu-moves-forward-as-cmrl-invites-dpr-bids"
+   ]
+  },
+  {
+   "name": "Yellow Line extension Phase I: Poonamallee – Sunguvarchatram",
+   "short": "4",
+   "status": "dpr",
+   "approval": "Tamil Nadu govt approved (in-principle) Jun 2025 as Phase I of the 52.94 km / 20-station / ₹15,906 cr Poonamallee–Parandur corridor; Phase I 27.9 km, 14 elevated stations, ₹8,779 cr; ₹2,126 cr sanctioned by state for preparatory works/land; awaiting Union approval (Aug 2026). CMRL proceeding even after TN reportedly dropped the Parandur airport (Aug 2026).",
+   "opens": null,
+   "km": 27.9,
+   "extends": "yellow",
+   "from_station_app_id": "poonamallee_bypass",
+   "stations": [
+    {
+     "en": "Poonamallee Bypass",
+     "local": "பூந்தமல்லி புறவழிச்சாலை",
+     "lat": 13.04799,
+     "lon": 80.08179,
+     "approx": false,
+     "app_id": "poonamallee_bypass"
+    },
+    {
+     "en": "Nazarathpet",
+     "local": "நசரத்பேட்டை",
+     "lat": 13.0423,
+     "lon": 80.0785,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Chembarambakkam",
+     "local": "செம்பரம்பாக்கம்",
+     "lat": 13.0326,
+     "lon": 80.0554,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Kuthambakkam Bus Terminus",
+     "local": "குத்தம்பாக்கம் பேருந்து முனையம்",
+     "lat": 13.0455,
+     "lon": 80.043,
+     "approx": true,
+     "app_id": null,
+     "note": "new Kuthambakkam bus terminus on NH-48; position estimated"
+    },
+    {
+     "en": "Samathuvapuram",
+     "local": "சமத்துவபுரம்",
+     "lat": 13.0462,
+     "lon": 80.031,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Chettipedu",
+     "local": "செட்டிப்பேடு",
+     "lat": 13.0244,
+     "lon": 80.0229,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Thandalam",
+     "local": "தண்டலம்",
+     "lat": 13.017,
+     "lon": 80.0054,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "SIPCOT Irungattukottai",
+     "local": "இருங்காட்டுக்கோட்டை சிப்காட்",
+     "lat": 12.9954,
+     "lon": 79.9904,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Pennalur",
+     "local": "பென்னலூர்",
+     "lat": 12.9809,
+     "lon": 79.9831,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Sriperumbudur",
+     "local": "ஸ்ரீபெரும்புதூர்",
+     "lat": 12.9665,
+     "lon": 79.9451,
+     "approx": true,
+     "app_id": null,
+     "note": "bus stand"
+    },
+    {
+     "en": "Pattunool Chatram",
+     "local": "பட்டுநூல் சத்திரம்",
+     "lat": 12.9553,
+     "lon": 79.9464,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Irungulam Industrial Area",
+     "local": "இருங்குளம் தொழிற்பேட்டை",
+     "lat": 12.9411,
+     "lon": 79.92,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Mambakkam",
+     "local": "மாம்பாக்கம்",
+     "lat": 12.935,
+     "lon": 79.905,
+     "approx": true,
+     "app_id": null,
+     "note": "interpolated on NH-48; not geocodable"
+    },
+    {
+     "en": "Thirumangalam",
+     "local": "திருமங்கலம்",
+     "lat": 12.9307,
+     "lon": 79.8889,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Sunguvarchatram",
+     "local": "சுங்குவார்சத்திரம்",
+     "lat": 12.9256,
+     "lon": 79.879,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://www.thedailyjagran.com/india/chennai-metro-update-poonamallee-to-sunguvarchatram-stretch-with-14-stations-approved-check-full-list-10242116",
+    "https://www.thehindu.com/news/national/tamil-nadu/tn-government-approves-chennai-metro-rails-poonamallee-parandur-corridor-first-phase-between-poonamallee-and-sunguvarchatram/article69649024.ece",
+    "https://indianinfrastructure.com/2025/06/03/tamil-nadu-government-grants-in-principle-approval-for-poonamallee-sunguvarchatram-parandur-metro-project/",
+    "https://swarajyamag.com/news-brief/chennai-metro-to-press-ahead-with-rs-8779-crore-poonamallee-sunguvarchatram-extension-despite-parandur-airport-exit-report",
+    "https://en.wikipedia.org/wiki/Yellow_Line_(Chennai_Metro)"
+   ]
+  },
+  {
+   "name": "Yellow Line extension Phase II: Sunguvarchatram – Parandur",
+   "short": "4",
+   "status": "proposed",
+   "approval": "Part of the state-approved 52.94 km Poonamallee–Parandur plan (₹15,906 cr, 20 stations), but deferred: TN reportedly dropped the Parandur airport (Aug 2026); CMRL says the section 'may be examined later based on traffic'. Station names below are from a real-estate blog, not CMRL — low confidence.",
+   "opens": null,
+   "km": 25.0,
+   "extends": "yellow",
+   "from_station_app_id": null,
+   "stations": [
+    {
+     "en": "Sunguvarchatram",
+     "local": "சுங்குவார்சத்திரம்",
+     "lat": 12.9256,
+     "lon": 79.879,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Santhavelur",
+     "local": "சந்தவேலூர்",
+     "lat": 12.933,
+     "lon": 79.85,
+     "approx": true,
+     "app_id": null,
+     "note": "unofficial"
+    },
+    {
+     "en": "Pillaichathiram",
+     "local": "பிள்ளைச்சத்திரம்",
+     "lat": 12.93,
+     "lon": 79.82,
+     "approx": true,
+     "app_id": null,
+     "note": "unofficial; also reported as Pappanchatiram"
+    },
+    {
+     "en": "Neervalur",
+     "local": "நீர்வளூர்",
+     "lat": 12.9054,
+     "lon": 79.795,
+     "approx": true,
+     "app_id": null,
+     "note": "unofficial"
+    },
+    {
+     "en": "Parandur City Side",
+     "local": "பரந்தூர் நகர்ப்பகுதி",
+     "lat": 12.93,
+     "lon": 79.76,
+     "approx": true,
+     "app_id": null,
+     "note": "unofficial"
+    },
+    {
+     "en": "Parandur Airport",
+     "local": "பரந்தூர் விமான நிலையம்",
+     "lat": 12.9425,
+     "lon": 79.7372,
+     "approx": true,
+     "app_id": null,
+     "note": "blog lists two airport stations (T1, T2); airport itself reportedly dropped"
+    }
+   ],
+   "sources": [
+    "https://www.wisdomproperties.com/blog/proposed-parandur-airport-metro-route-stations-real-estate-impact",
+    "https://www.dtnext.in/news/chennai/tn-govt-clears-two-phase-poonamallee-parandur-metro-rail-line-835768",
+    "https://swarajyamag.com/news-brief/chennai-metro-to-press-ahead-with-rs-8779-crore-poonamallee-sunguvarchatram-extension-despite-parandur-airport-exit-report"
+   ]
+  },
+  {
+   "name": "Purple Line Corridor 5 branch (5B): Koyambedu – Avadi – Pattabiram (Outer Ring Road)",
+   "short": "5",
+   "status": "dpr",
+   "approval": "Feasibility (Koyambedu–Avadi, 16.07 km, 15 stations) Sep 2023; DPR (RITES) for Koyambedu–Pattabiram submitted to TN govt 20 Feb 2025: 21.76 km, 19 elevated stations, ₹9,744 cr (later ₹9,928 cr); TN in-principle approval May 2025; state sanctioned ₹2,442 cr preparatory works; awaiting Union approval (Aug 2026). Target cited ~2030.",
+   "opens": "2030",
+   "km": 21.76,
+   "extends": "red",
+   "from_station_app_id": "koyambedu",
+   "stations": [
+    {
+     "en": "Koyambedu",
+     "local": "கோயம்பேடு",
+     "lat": 13.07345,
+     "lon": 80.19484,
+     "approx": false,
+     "app_id": "koyambedu"
+    },
+    {
+     "en": "Padi Pudhu Nagar",
+     "local": "பாடி புதுநகர்",
+     "lat": 13.0831,
+     "lon": 80.1893,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Park Road",
+     "local": "பூங்கா சாலை",
+     "lat": 13.084,
+     "lon": 80.18,
+     "approx": true,
+     "app_id": null,
+     "note": "Mogappair Park Road"
+    },
+    {
+     "en": "Golden Colony (Golden Flats)",
+     "local": "கோல்டன் காலனி",
+     "lat": 13.086,
+     "lon": 80.173,
+     "approx": true,
+     "app_id": null,
+     "note": "user list: Golden Flats"
+    },
+    {
+     "en": "Vavin 1st Main Road",
+     "local": "வாவின் முதல் பிரதான சாலை",
+     "lat": 13.093,
+     "lon": 80.17,
+     "approx": true,
+     "app_id": null,
+     "note": "user list: Vavin"
+    },
+    {
+     "en": "Ambattur Estate",
+     "local": "அம்பத்தூர் தொழிற்பேட்டை",
+     "lat": 13.0995,
+     "lon": 80.1696,
+     "approx": true,
+     "app_id": null,
+     "note": "at Ambattur Estate Bus Terminus (OSM)"
+    },
+    {
+     "en": "Ambattur Bypass (Telephone Exchange)",
+     "local": "அம்பத்தூர் புறவழிச்சாலை",
+     "lat": 13.1045,
+     "lon": 80.162,
+     "approx": true,
+     "app_id": null,
+     "note": "user list: Ambattur Telephone Exchange"
+    },
+    {
+     "en": "Dunlop",
+     "local": "டன்லப்",
+     "lat": 13.1095,
+     "lon": 80.158,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Ambattur",
+     "local": "அம்பத்தூர்",
+     "lat": 13.1141,
+     "lon": 80.1529,
+     "approx": true,
+     "app_id": null,
+     "note": "Ambattur railway station (suburban West Line)"
+    },
+    {
+     "en": "Ambattur OT",
+     "local": "அம்பத்தூர் ஓ.டி.",
+     "lat": 13.1197,
+     "lon": 80.1504,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Stedford Hospital",
+     "local": "ஸ்டெட்போர்டு மருத்துவமனை",
+     "lat": 13.125,
+     "lon": 80.1437,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Thirumullaivoyal",
+     "local": "திருமுல்லைவாயல்",
+     "lat": 13.129,
+     "lon": 80.133,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Vaishnavi Nagar",
+     "local": "வைஷ்ணவி நகர்",
+     "lat": 13.1275,
+     "lon": 80.1265,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Murugappa College",
+     "local": "முருகப்பா கல்லூரி",
+     "lat": 13.1257,
+     "lon": 80.1164,
+     "approx": true,
+     "app_id": null,
+     "note": "Murugappa Polytechnic College (OSM)"
+    },
+    {
+     "en": "Avadi",
+     "local": "ஆவடி",
+     "lat": 13.1183,
+     "lon": 80.1015,
+     "approx": true,
+     "app_id": null,
+     "note": "Avadi railway station / bus terminus multimodal hub"
+    },
+    {
+     "en": "Kasturibai Nagar",
+     "local": "கஸ்தூரிபாய் நகர்",
+     "lat": 13.118,
+     "lon": 80.087,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Hindu College",
+     "local": "இந்து கல்லூரி",
+     "lat": 13.1185,
+     "lon": 80.0744,
+     "approx": true,
+     "app_id": null,
+     "note": "Hindu College railway station"
+    },
+    {
+     "en": "Pattabiram",
+     "local": "பட்டாபிராம்",
+     "lat": 13.1187,
+     "lon": 80.065,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Pattabiram Outer Ring Road",
+     "local": "பட்டாபிராம் வெளிவட்டச் சாலை",
+     "lat": 13.115,
+     "lon": 80.047,
+     "approx": true,
+     "app_id": null,
+     "note": "depot planned here"
+    }
+   ],
+   "sources": [
+    "https://swarajyamag.com/news-brief/chennai-metro-submits-rs-9744-crore-dpr-for-2176-km-koyambedu-pattabiram-expansion-with-19-elevated-stations",
+    "https://indianinfrastructure.com/2025/05/07/tamil-nadu-government-grants-in-principle-approval-for-koyambedu-pattabiram-metro-project/",
+    "https://indianinfrastructure.com/?p=248943",
+    "https://www.dtnext.in/news/chennai/koyambedu-pattabiram-metro-rail-line-to-cost-rs-9744-crore-says-cmrl-project-report-823864",
+    "https://en.wikipedia.org/wiki/Red_Line_(Chennai_Metro)",
+    "https://swarajyamag.com/news-brief/tamil-nadu-proposes-three-new-chennai-metro-extensions-to-centre-as-first-phase-2-corridor-nears-inauguration"
+   ]
+  },
+  {
+   "name": "Yellow Line extension: Lighthouse – High Court (via Secretariat, underground)",
+   "short": "4",
+   "status": "proposed",
+   "approval": "CMRL DPR tender Mar 2025; DPR contract to Systra MVA Aug 2025 (₹38.2 lakh, 120 days); ~7 km underground (CRZ); DPR outcome/state approval not reported",
+   "opens": null,
+   "km": 7,
+   "extends": "yellow",
+   "from_station_app_id": "lighthouse",
+   "stations": [
+    {
+     "en": "Lighthouse",
+     "local": "கலங்கரை விளக்கம்",
+     "lat": 13.04384,
+     "lon": 80.28004,
+     "approx": false,
+     "app_id": "lighthouse"
+    },
+    {
+     "en": "Ezhilagam",
+     "local": "எழிலகம்",
+     "lat": 13.0637,
+     "lon": 80.2828,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Island Grounds",
+     "local": "தீவுத் திடல்",
+     "lat": 13.0742,
+     "lon": 80.2794,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "State Secretariat",
+     "local": "தலைமைச் செயலகம்",
+     "lat": 13.0798,
+     "lon": 80.287,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "High Court",
+     "local": "உயர்நீதிமன்றம்",
+     "lat": 13.08727,
+     "lon": 80.28498,
+     "approx": false,
+     "app_id": "high_court"
+    }
+   ],
+   "sources": [
+    "https://x.com/cmrlofficial/status/1954894434208022900",
+    "https://metrorailtoday.com/news/systra-appointed-dpr-consultant-for-chennai-metro-line-4-extn-and-new-tambaramvelachery-line",
+    "https://en.wikipedia.org/wiki/Yellow_Line_(Chennai_Metro)"
+   ]
+  },
+  {
+   "name": "New line: Tambaram – Velachery – Guindy",
+   "short": null,
+   "status": "dpr",
+   "approval": "DPR contract to Systra MVA Aug 2025 (₹96.19 lakh); DPR 'in final stage' Dec 2025: ~21.5 km, 19 stations; to go to TN govt then Centre; no approval reported yet. Replaces the earlier Tambaram–Velachery Metrolite/MRTS idea.",
+   "opens": null,
+   "km": 21.5,
+   "extends": null,
+   "from_station_app_id": null,
+   "stations": [
+    {
+     "en": "Tambaram",
+     "local": "தாம்பரம்",
+     "lat": 12.9258,
+     "lon": 80.1179,
+     "approx": true,
+     "app_id": null,
+     "note": "interchange with proposed Airport–Kilambakkam line and suburban rail"
+    },
+    {
+     "en": "Selaiyur",
+     "local": "சேலையூர்",
+     "lat": 12.9178,
+     "lon": 80.138,
+     "approx": true,
+     "app_id": null,
+     "note": "inferred along Velachery Main Road; not confirmed"
+    },
+    {
+     "en": "Rajakilpakkam",
+     "local": "ராஜகீழ்பாக்கம்",
+     "lat": 12.9178,
+     "lon": 80.1544,
+     "approx": true,
+     "app_id": null,
+     "note": "inferred; not confirmed"
+    },
+    {
+     "en": "Medavakkam",
+     "local": "மேடவாக்கம்",
+     "lat": 12.91964,
+     "lon": 80.18695,
+     "approx": true,
+     "app_id": "medavakkam_1",
+     "note": "reported: interchange with Corridor 5 (Red)"
+    },
+    {
+     "en": "Pallikaranai (Kamakshi Memorial Hospital)",
+     "local": "பள்ளிக்கரணை",
+     "lat": 12.9492,
+     "lon": 80.2092,
+     "approx": true,
+     "app_id": null,
+     "note": "reported junction"
+    },
+    {
+     "en": "Velachery MRTS",
+     "local": "வேளச்சேரி",
+     "lat": 12.96709,
+     "lon": 80.21922,
+     "approx": true,
+     "app_id": "velachery",
+     "note": "reported: integrates Velachery MRTS"
+    },
+    {
+     "en": "Guru Nanak College",
+     "local": "குரு நானக் கல்லூரி",
+     "lat": 12.9918,
+     "lon": 80.2218,
+     "approx": true,
+     "app_id": null,
+     "note": "reported junction"
+    },
+    {
+     "en": "Guindy",
+     "local": "கிண்டி",
+     "lat": 13.00927,
+     "lon": 80.21308,
+     "approx": true,
+     "app_id": "guindy",
+     "note": "interchange with Blue Line; multimodal hub planned"
+    }
+   ],
+   "sources": [
+    "https://www.dtnext.in/news/chennai/19-stations-in-21-km-dpr-for-tambaramguindyvelachery-metro-line-nears-completion",
+    "https://metrorailtoday.com/news/systra-appointed-dpr-consultant-for-chennai-metro-line-4-extn-and-new-tambaramvelachery-line",
+    "https://www.constructionworld.in/transport-infrastructure/metro-rail-and-railways-infrastructure/chennai-metro-awards-dpr-contracts-for-two-extensions/77656"
+   ]
+  },
+  {
+   "name": "Purple Line Corridor 5 extension: Assisi Nagar – Wimco Nagar",
+   "short": "5",
+   "status": "proposed",
+   "approval": "CMRL tender CMRL/CP/TDR-73-CS-DPR/2026 for DPR (2026); ~11 km; stations not defined (earlier 2024 feasibility talk of a Madhavaram–Ennore corridor)",
+   "opens": null,
+   "km": 11,
+   "extends": "red",
+   "from_station_app_id": "assissi_nagar",
+   "stations": [
+    {
+     "en": "Assisi Nagar",
+     "local": "அசிசி நகர்",
+     "lat": 13.16037,
+     "lon": 80.23236,
+     "approx": false,
+     "app_id": "assissi_nagar"
+    },
+    {
+     "en": "Wimco Nagar",
+     "local": "விம்கோ நகர்",
+     "lat": 13.17929,
+     "lon": 80.30734,
+     "approx": false,
+     "app_id": "wimco_nagar"
+    }
+   ],
+   "sources": [
+    "https://chennaimetrorail.org/latest-updates/",
+    "https://www.squareyards.com/blog/chennai-metro-expansion-picks-up-pace-with-dprs-for-new-extensions"
+   ]
+  }
+ ],
+ "fixes": [
+  "Chennai Yellow: Poonamallee Bypass–Vadapalani was inaugurated 11 Oct 2026 — the section is still typed status 'construction' (opens '2026-10-11'); make sure the app treats it as open (status 'open') now that the date has passed; the six intermediate stations that open later should stay closed.",
+  "Chennai Purple: the OMR elevated stretch Nehru Nagar–Siruseri SIPCOT 2 is reported (2026) as targeting Dec 2026 (was Jun 2026); app says 2027 — fine if conservative, or set '2026-12'.",
+  "Chennai Phase 3 lines are entirely missing from the app (no planned Airport–Kilambakkam, Poonamallee–Sunguvarchatram, Koyambedu–Pattabiram).",
+  "User's Koyambedu–Pattabiram list (16 stops) is the older Koyambedu–Avadi feasibility list plus Pattabiram; the 2025 DPR has 19 stations — adds Kasturibai Nagar, Hindu College and Pattabiram ORR beyond Avadi. Name mapping: Golden Flats = Golden Colony; Vavin = Vavin 1st Main Road; Ambattur Estate Bus Stand = Ambattur Estate; Ambattur Telephone Exchange ≈ Ambattur Bypass; Ambattur Railway Station = Ambattur; Murugappa Polytechnic = Murugappa College; Avadi Railway Station = Avadi.",
+  "Airport–Kilambakkam: 'Thiru Vi Ka Nagar' (2022 CMRL list) and 'MEPZ' (later maps/Wikipedia) are the same stop at the MEPZ gate on GST Road by Tambaram Sanatorium; Wikipedia's 12-station table omits Mahalakshmi Colony, which the 13-station count (incl. Airport) needs."
+ ],
+ "notes": "Chennai statuses as of Oct 2026: none of the Phase 3 corridors has Union approval; the state's 2026-27 budget (Aug 2026) again sought Central clearance for Airport–Kilambakkam, Koyambedu–Pattabiram and Poonamallee–Sunguvarchatram. Dropped/not formal: Siruseri–Kilambakkam (Purple extension, 23.5 km, 12 stations) was dropped after the 2023 feasibility study showed ~5,000 PHPD; CMRL is only 'mulling' Kelambakkam–Tiruporur instead (no tender). No CMRL/TN proposal found for an ECR line (Light House/Thiruvanmiyur–Kovalam/Uthandi); only a provision to extend the Kalaignar Karunanidhi Salai viaduct 1–2 km toward ECR. Also tendered in 2026: DFR/DPR for a Water Metro on the Buckingham Canal Ennore–Mahabalipuram (not rail), Guindy multimodal hub DPR. Coordinates: all new stations are approx — taken from OSM railway stations/bus stations/place nodes for the named locality (Overpass, Oct 2026) and adjusted onto the road the line follows; Mambakkam (Sriperumbudur), Kothandam Nagar, Mahalakshmi Colony, Park Road, Golden Colony, Vavin, Pattabiram ORR, Kuthambakkam terminus and all Parandur Phase II stops are interpolated estimates. Tamil names from Wikipedia station tables where given, else transliterated. | Bengaluru and Hyderabad: research still running in background sub-agents; results go to planned_blr.json and planned_hyd.json (same schema) in this scratchpad, to be merged here.",
+ "bengaluru": [],
+ "hyderabad": []
+}

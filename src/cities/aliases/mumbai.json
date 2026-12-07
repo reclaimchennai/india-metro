@@ -1,0 +1,232 @@
+{
+ "akurli": [
+  {
+   "alias": "Bandongri",
+   "kind": "former",
+   "source": "https://themetrorailguy.com/2020/06/01/mmrda-publishes-mumbai-metro-red-line-7s-station-names/"
+  }
+ ],
+ "anand_nagar": [
+  {
+   "alias": "Upper Dahisar",
+   "kind": "former",
+   "source": "https://en.wikipedia.org/wiki/Anand_Nagar_metro_station_(Mumbai)"
+  }
+ ],
+ "asalpha": [
+  {
+   "alias": "Subhash Nagar",
+   "kind": "former",
+   "source": "https://en.wikipedia.org/wiki/Asalpha_metro_station"
+  }
+ ],
+ "bandra_colony": [
+  {
+   "alias": "Vidyanagari",
+   "kind": "former",
+   "source": "https://en.wikipedia.org/wiki/Bandra_Colony_metro_station"
+  }
+ ],
+ "bangur_nagar": [
+  {
+   "alias": "Pahadi Goregaon",
+   "kind": "former",
+   "source": "https://en.wikipedia.org/wiki/Bangur_Nagar_metro_station"
+  }
+ ],
+ "borivali_west": [
+  {
+   "alias": "Don Bosco",
+   "kind": "former",
+   "source": "https://themetrorailguy.com/2020/06/02/mmrda-publishes-mumbai-metro-yellow-line-2as-station-names/"
+  }
+ ],
+ "csmia_t2": [
+  {
+   "alias": "International Airport",
+   "kind": "former",
+   "source": "https://www.mumbailive.com/en/transport/11-mumbai-metro-3-stations-get-new-names-as-phase-1-operations-to-commence-soon-85868"
+  }
+ ],
+ "csmt": [
+  {
+   "alias": "CST",
+   "kind": "former",
+   "source": "https://www.mumbailive.com/en/transport/11-mumbai-metro-3-stations-get-new-names-as-phase-1-operations-to-commence-soon-85868"
+  }
+ ],
+ "dahanukarwadi": [
+  {
+   "alias": "Kamraj Nagar",
+   "kind": "former",
+   "source": "https://themetrorailguy.com/2020/06/02/mmrda-publishes-mumbai-metro-yellow-line-2as-station-names/"
+  },
+  {
+   "alias": "Dhanukarwadi",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Yellow_Line_(Mumbai_Metro)"
+  }
+ ],
+ "dindoshi": [
+  {
+   "alias": "Pathanwadi",
+   "kind": "former",
+   "source": "https://themetrorailguy.com/2020/06/01/mmrda-publishes-mumbai-metro-red-line-7s-station-names/"
+  }
+ ],
+ "dombivli_midc": [
+  {
+   "alias": "Dombivali MIDC",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/List_of_Mumbai_Metro_stations"
+  }
+ ],
+ "girgaon": [
+  {
+   "alias": "Girgaum",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Aqua_Line_(Mumbai_Metro)"
+  }
+ ],
+ "goregaon_east": [
+  {
+   "alias": "Mahanand",
+   "kind": "former",
+   "source": "https://themetrorailguy.com/2020/06/01/mmrda-publishes-mumbai-metro-red-line-7s-station-names/"
+  }
+ ],
+ "jagannath_shankar_sheth": [
+  {
+   "alias": "Jagannath Shankarshet",
+   "kind": "spelling",
+   "source": "https://www.freepressjournal.in/mumbai/mumbai-union-ministry-approves-renaming-of-metro-3-stations-to-enhance-local-relevance"
+  }
+ ],
+ "kandarpada": [
+  {
+   "alias": "Rushi Sankul",
+   "kind": "former",
+   "source": "https://themetrorailguy.com/2020/06/02/mmrda-publishes-mumbai-metro-yellow-line-2as-station-names/"
+  }
+ ],
+ "kandivali_west": [
+  {
+   "alias": "Mahavir Nagar",
+   "kind": "former",
+   "source": "https://themetrorailguy.com/2020/06/02/mmrda-publishes-mumbai-metro-yellow-line-2as-station-names/"
+  },
+  {
+   "alias": "Kandivli West",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Kandivli_West_metro_station"
+  }
+ ],
+ "kapurbawdi": [
+  {
+   "alias": "Kapurbawadi",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Orange_Line_(Mumbai_Metro)"
+  }
+ ],
+ "kasarvadavali": [
+  {
+   "alias": "Kasarvadavli",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Green_Line_(Mumbai_Metro)"
+  }
+ ],
+ "kurar": [
+  {
+   "alias": "Pushpa Park",
+   "kind": "former",
+   "source": "https://themetrorailguy.com/2020/06/01/mmrda-publishes-mumbai-metro-red-line-7s-station-names/"
+  }
+ ],
+ "lower_malad": [
+  {
+   "alias": "Kasturi Park",
+   "kind": "former",
+   "source": "https://themetrorailguy.com/2020/06/02/mmrda-publishes-mumbai-metro-yellow-line-2as-station-names/"
+  }
+ ],
+ "lower_oshiwara": [
+  {
+   "alias": "Shastri Nagar",
+   "kind": "former",
+   "source": "https://themetrorailguy.com/2020/06/02/mmrda-publishes-mumbai-metro-yellow-line-2as-station-names/"
+  }
+ ],
+ "mogra": [
+  {
+   "alias": "Shankarwadi",
+   "kind": "former",
+   "source": "https://themetrorailguy.com/2020/06/01/mmrda-publishes-mumbai-metro-red-line-7s-station-names/"
+  }
+ ],
+ "nilje_gaon": [
+  {
+   "alias": "Nilaje Gaon",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/List_of_Mumbai_Metro_stations"
+  }
+ ],
+ "panchanand": [
+  {
+   "alias": "Panchnand",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Line_1_(Navi_Mumbai_Metro)"
+  }
+ ],
+ "poisar": [
+  {
+   "alias": "Mahindra & Mahindra",
+   "kind": "former",
+   "source": "https://themetrorailguy.com/2020/06/01/mmrda-publishes-mumbai-metro-red-line-7s-station-names/"
+  }
+ ],
+ "rajnoli_village": [
+  {
+   "alias": "Rajnouli Village",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/List_of_Mumbai_Metro_stations"
+  }
+ ],
+ "shahid_bhagat_singh_garden": [
+  {
+   "alias": "Shaheed Bhagat Singh Garden",
+   "kind": "spelling",
+   "source": "https://themetrorailguy.com/mumbai-metro-red-line-info-route-maps-fares-tenders-updates/"
+  }
+ ],
+ "shimpoli": [
+  {
+   "alias": "Pahadi Eksar",
+   "kind": "former",
+   "source": "https://en.wikipedia.org/wiki/Shimpoli_metro_station"
+  },
+  {
+   "alias": "Shimpawali",
+   "kind": "former",
+   "source": "https://themetrorailguy.com/2020/06/02/mmrda-publishes-mumbai-metro-yellow-line-2as-station-names/"
+  }
+ ],
+ "shitaladevi_mandir": [
+  {
+   "alias": "Shitaladevi Temple",
+   "kind": "former",
+   "source": "https://www.mumbailive.com/en/transport/11-mumbai-metro-3-stations-get-new-names-as-phase-1-operations-to-commence-soon-85868"
+  },
+  {
+   "alias": "Sitladevi",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Aqua_Line_(Mumbai_Metro)"
+  }
+ ],
+ "valnai_meeth_chowky": [
+  {
+   "alias": "Charkop",
+   "kind": "former",
+   "source": "https://themetrorailguy.com/2020/06/02/mmrda-publishes-mumbai-metro-yellow-line-2as-station-names/"
+  }
+ ]
+}

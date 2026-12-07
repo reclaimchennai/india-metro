@@ -1,0 +1,746 @@
+{
+ "hyderabad": [
+  {
+   "name": "Nagole – RGIA Shamshabad Airport (via LB Nagar, Chandrayangutta, Aramghar)",
+   "short": "Corridor IV (Phase II-A; 'Purple Line' on Wikipedia)",
+   "status": "approved",
+   "approval": "Telangana cabinet approved Phase II Part A (5 corridors, 76.4 km, Rs 24,269 cr, 50:50 JV) on 26 Oct 2024; GO and DPR sent to Centre Nov 2024. Centre conveyed in-principle approval 15 Jan 2026 (joint committee) and again publicly ~20 May 2026 (50:50 cost share), but no Union Cabinet sanction as of 13 Oct 2026.",
+   "opens": null,
+   "km": 36.6,
+   "extends": null,
+   "from_station_app_id": "nagole",
+   "notes": "24 stations per HMRL route announcement 22 Feb 2025 (names/locations 'tentative'). Interchanges: Blue at Nagole, Red at LB Nagar, Green (Old City) at Chandrayangutta. 35 km elevated + 1.6 km underground; only RGIA station underground. Airport-corridor station names are separate stations from Phase I Nagole/LB Nagar (reported as 'Nagole (Airport)', 'LB Nagar (Airport)'), linked by skywalk; app_id set as interchange partner. Some reports give 36.8 km. Oct 2026 GC tender covers only corridors V–VIII, not IV, so IV appears to be behind the others. Coordinates other than app stations are geocoded/estimated from OSM localities.",
+   "stations": [
+    {
+     "en": "Nagole",
+     "local": "నాగోల్",
+     "lat": 17.39077,
+     "lon": 78.55882,
+     "approx": false,
+     "app_id": "nagole"
+    },
+    {
+     "en": "Nagole X Road",
+     "local": "నాగోల్ క్రాస్ రోడ్",
+     "lat": 17.3765,
+     "lon": 78.5578,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Alkapuri Junction",
+     "local": "అల్కాపురి జంక్షన్",
+     "lat": 17.36623,
+     "lon": 78.55498,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Kamineni Hospital",
+     "local": "కామినేని హాస్పిటల్",
+     "lat": 17.35256,
+     "lon": 78.55561,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "LB Nagar",
+     "local": "ఎల్.బి. నగర్",
+     "lat": 17.34983,
+     "lon": 78.54791,
+     "approx": false,
+     "app_id": "lb_nagar"
+    },
+    {
+     "en": "Bairamalguda",
+     "local": "బైరమల్‌గూడ",
+     "lat": 17.34216,
+     "lon": 78.54576,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Maitri Nagar",
+     "local": "మైత్రి నగర్",
+     "lat": 17.3405,
+     "lon": 78.5395,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Karmanghat",
+     "local": "కర్మన్‌ఘాట్",
+     "lat": 17.34101,
+     "lon": 78.53297,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Champapet Road",
+     "local": "చంపాపేట్ రోడ్",
+     "lat": 17.34457,
+     "lon": 78.51697,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Owaisi Hospital",
+     "local": "ఒవైసీ హాస్పిటల్",
+     "lat": 17.34092,
+     "lon": 78.50679,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "DRDO Kanchanbagh",
+     "local": "డి.ఆర్.డి.ఓ కంచన్‌బాగ్",
+     "lat": 17.337,
+     "lon": 78.497,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Balapur Road",
+     "local": "బాలాపూర్ రోడ్",
+     "lat": 17.3315,
+     "lon": 78.4875,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Chandrayangutta",
+     "local": "చాంద్రాయణగుట్ట",
+     "lat": 17.326,
+     "lon": 78.48,
+     "approx": false,
+     "app_id": "chandrayangutta"
+    },
+    {
+     "en": "Bandlaguda Road",
+     "local": "బండ్లగూడ రోడ్",
+     "lat": 17.318,
+     "lon": 78.468,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Mailardevpally",
+     "local": "మైలార్‌దేవ్‌పల్లి",
+     "lat": 17.319,
+     "lon": 78.452,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Katedan",
+     "local": "కాటేదాన్",
+     "lat": 17.315,
+     "lon": 78.441,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Aramghar",
+     "local": "ఆరాంఘర్",
+     "lat": 17.32169,
+     "lon": 78.43194,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "New High Court",
+     "local": "కొత్త హైకోర్టు",
+     "lat": 17.308,
+     "lon": 78.424,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Gaganpahad",
+     "local": "గగన్‌పహాడ్",
+     "lat": 17.299,
+     "lon": 78.4205,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Satamrai",
+     "local": "సతంరై",
+     "lat": 17.28915,
+     "lon": 78.41804,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Siddanthi",
+     "local": "సిద్ధాంతి",
+     "lat": 17.275,
+     "lon": 78.404,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Shamshabad",
+     "local": "శంషాబాద్",
+     "lat": 17.26255,
+     "lon": 78.38768,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "RGIA Cargo",
+     "local": "ఆర్.జి.ఐ.ఏ కార్గో",
+     "lat": 17.247,
+     "lon": 78.408,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "RGIA (Airport, underground)",
+     "local": "రాజీవ్ గాంధీ అంతర్జాతీయ విమానాశ్రయం",
+     "lat": 17.23558,
+     "lon": 78.42956,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://www.deccanchronicle.com/southern-states/telangana/hyderabad-metro-rail-limited-unveils-proposed-route-for-corridor-iv-from-nagole-to-rgia-1862745",
+    "https://hmrl.co.in/hyderabad-metro-phase-2-gains-momentum/",
+    "https://hmrl.co.in/massive-expansion-of-hyderabad-metro-rail/",
+    "https://en.wikipedia.org/wiki/Hyderabad_Metro"
+   ],
+   "color": "#6f2f9d"
+  },
+  {
+   "name": "Raidurg – Kokapet Neopolis",
+   "short": "Corridor V (Phase II-A)",
+   "status": "approved",
+   "approval": "Telangana cabinet approved Phase II Part A (5 corridors, 76.4 km, Rs 24,269 cr, 50:50 JV) on 26 Oct 2024; GO and DPR sent to Centre Nov 2024. Centre conveyed in-principle approval 15 Jan 2026 (joint committee) and again publicly ~20 May 2026 (50:50 cost share), but no Union Cabinet sanction as of 13 Oct 2026.",
+   "opens": null,
+   "km": 11.6,
+   "extends": "blue",
+   "from_station_app_id": "raidurg",
+   "notes": "HMRL: ~8 stations, wholly elevated, via Biodiversity Jn, Khajaguda Rd, Nanakramguda Jn, Wipro Circle, Financial District to Kokapet Neopolis (HMRL 30 Sep 2024 lists these as points along the route). A non-official 10-station list (Biodiversity Junction, Khajaguda, Nanakramguda, Golf Course, Wipro Circle, Puppalaguda, ORR Junction, Khanapur, Movie Towers, Kokapet Neopolis) circulates on property sites; not confirmed. Included in HMRL General Consultant tender (deadline extended to 22 Oct 2026). All intermediate coords approximate.",
+   "stations": [
+    {
+     "en": "Raidurg",
+     "local": "రాయదుర్గ్",
+     "lat": 17.44218,
+     "lon": 78.37718,
+     "approx": false,
+     "app_id": "raidurg"
+    },
+    {
+     "en": "Biodiversity Junction",
+     "local": "బయోడైవర్సిటీ జంక్షన్",
+     "lat": 17.4285,
+     "lon": 78.384,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Khajaguda Road",
+     "local": "ఖాజాగూడ రోడ్",
+     "lat": 17.4224,
+     "lon": 78.3815,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Nanakramguda Junction",
+     "local": "నానక్‌రామ్‌గూడ జంక్షన్",
+     "lat": 17.419,
+     "lon": 78.369,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Wipro Circle",
+     "local": "విప్రో సర్కిల్",
+     "lat": 17.423,
+     "lon": 78.343,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Financial District",
+     "local": "ఫైనాన్షియల్ డిస్ట్రిక్ట్",
+     "lat": 17.413,
+     "lon": 78.334,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Kokapet Neopolis",
+     "local": "కోకాపేట్ నియోపోలిస్",
+     "lat": 17.402,
+     "lon": 78.322,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://hmrl.co.in/hyderabad-metro-phase-2-gains-momentum/",
+    "https://hmrl.co.in/massive-expansion-of-hyderabad-metro-rail/",
+    "https://indtoday.com/hyderabad-metro-phase-2-gc-tenders-extended-to-october-22/",
+    "https://www.myopenplots.com/blog/details/hyderabad-metro-phase-2-new-statitions-list"
+   ]
+  },
+  {
+   "name": "Miyapur – Patancheru",
+   "short": "Corridor VII (Phase II-A)",
+   "status": "approved",
+   "approval": "Telangana cabinet approved Phase II Part A (5 corridors, 76.4 km, Rs 24,269 cr, 50:50 JV) on 26 Oct 2024; GO and DPR sent to Centre Nov 2024. Centre conveyed in-principle approval 15 Jan 2026 (joint committee) and again publicly ~20 May 2026 (50:50 cost share), but no Union Cabinet sanction as of 13 Oct 2026.",
+   "opens": null,
+   "km": 13.4,
+   "extends": "red",
+   "from_station_app_id": "miyapur",
+   "notes": "10 new stations per HMRL route map (Jan 2025), names tentative; wholly elevated along NH65. In Oct 2026 GC tender. HMRL Dec 2024 page said 6 stations (older count).",
+   "stations": [
+    {
+     "en": "Miyapur",
+     "local": "మియాపూర్",
+     "lat": 17.49654,
+     "lon": 78.37303,
+     "approx": false,
+     "app_id": "miyapur"
+    },
+    {
+     "en": "Miyapur X Roads",
+     "local": "మియాపూర్ క్రాస్ రోడ్స్",
+     "lat": 17.4966,
+     "lon": 78.363,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Allwyn X Roads",
+     "local": "ఆల్విన్ క్రాస్ రోడ్స్",
+     "lat": 17.49378,
+     "lon": 78.34973,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Madinaguda",
+     "local": "మదీనాగూడ",
+     "lat": 17.4935,
+     "lon": 78.342,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Chandanagar",
+     "local": "చందానగర్",
+     "lat": 17.49505,
+     "lon": 78.32295,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "BHEL",
+     "local": "బి.హెచ్.ఇ.ఎల్",
+     "lat": 17.4949,
+     "lon": 78.31569,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Jyothinagar",
+     "local": "జ్యోతినగర్",
+     "lat": 17.5025,
+     "lon": 78.307,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Beeramguda",
+     "local": "బీరంగూడ",
+     "lat": 17.50928,
+     "lon": 78.30019,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "RC Puram",
+     "local": "ఆర్.సి. పురం",
+     "lat": 17.5145,
+     "lon": 78.289,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "ICRISAT",
+     "local": "ఇక్రిశాట్",
+     "lat": 17.51826,
+     "lon": 78.27932,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Patancheru",
+     "local": "పటాన్‌చెరు",
+     "lat": 17.52861,
+     "lon": 78.26743,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://www.siasat.com/hyderabad-metro-phase-2-miyapur-to-patancheru-route-map-announced-3167535/",
+    "https://hmrl.co.in/hyderabad-metro-phase-2-gains-momentum/",
+    "https://indtoday.com/hyderabad-metro-phase-2-gc-tenders-extended-to-october-22/"
+   ]
+  },
+  {
+   "name": "LB Nagar – Hayathnagar",
+   "short": "Corridor VIII (Phase II-A)",
+   "status": "approved",
+   "approval": "Telangana cabinet approved Phase II Part A (5 corridors, 76.4 km, Rs 24,269 cr, 50:50 JV) on 26 Oct 2024; GO and DPR sent to Centre Nov 2024. Centre conveyed in-principle approval 15 Jan 2026 (joint committee) and again publicly ~20 May 2026 (50:50 cost share), but no Union Cabinet sanction as of 13 Oct 2026.",
+   "opens": null,
+   "km": 7.1,
+   "extends": "red",
+   "from_station_app_id": "lb_nagar",
+   "notes": "6 new stations per HMRL (Jan 2025), names provisional; elevated along NH65 (Vijayawada highway). In Oct 2026 GC tender.",
+   "stations": [
+    {
+     "en": "LB Nagar",
+     "local": "ఎల్.బి. నగర్",
+     "lat": 17.34983,
+     "lon": 78.54791,
+     "approx": false,
+     "app_id": "lb_nagar"
+    },
+    {
+     "en": "Chintalkunta",
+     "local": "చింతలకుంట",
+     "lat": 17.34084,
+     "lon": 78.56259,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Vanasthalipuram",
+     "local": "వనస్థలిపురం",
+     "lat": 17.3367,
+     "lon": 78.5739,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Autonagar",
+     "local": "ఆటో నగర్",
+     "lat": 17.336,
+     "lon": 78.5805,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Lecturers' Colony",
+     "local": "లెక్చరర్స్ కాలనీ",
+     "lat": 17.33268,
+     "lon": 78.588,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "RTC Colony",
+     "local": "ఆర్.టి.సి. కాలనీ",
+     "lat": 17.331,
+     "lon": 78.596,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Hayathnagar",
+     "local": "హయత్‌నగర్",
+     "lat": 17.33017,
+     "lon": 78.603,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://telanganatoday.com/hyderabad-metro-phase-2-six-new-stations-planned-between-lb-nagar-and-hayathnagar",
+    "https://www.constructionworld.in/transport-infrastructure/metro-rail-and-railways-infrastructure/hyderabad-metro-phase-2-adds-six-new-stations-on-lb-nagar-hayathnagar-route/67692",
+    "https://hmrl.co.in/hyderabad-metro-phase-2-gains-momentum/"
+   ]
+  },
+  {
+   "name": "RGIA Airport – Future City (Young India Skills University, Meerkhanpet)",
+   "short": "Phase II-B (HMRL Sep 2024 called it Corridor IX 'Fourth City')",
+   "status": "dpr",
+   "approval": "Part B DPR (3 corridors, 86.1 km, Rs 19,579 cr) prepared by HAML May 2025, state cabinet approval ~5 June 2025, submitted to Centre 21 June 2025. No Union sanction as of 13 Oct 2026.",
+   "opens": null,
+   "km": 39.6,
+   "extends": null,
+   "from_station_app_id": null,
+   "notes": "Continues from Corridor IV's RGIA station: ~5 km along airport boundary/Mansanpally Rd, ~14 km elevated along ORR median (Pedda Golconda–Tukkuguda–Raviryal exits), then at-grade in median of HMDA greenfield road (via Kongara Kalan, Lemur, Timmapur, Rachalur, Gummadavelli, Panjaguda) to Skill University. 1.5 km UG / 21 km elevated / 17 km at-grade. Wikipedia gives 9 stations; only Bahadurguda and Pedda Golconda are named in press. Station list here is INCOMPLETE; Tukkuguda/Raviryal are route points, not confirmed stations. Terminus coords very approximate. Not part of the 7-corridor 122.9 km package the state is now pressing (that = Part A + JBS–Medchal + JBS–Shamirpet).",
+   "stations": [
+    {
+     "en": "RGIA (Airport, underground)",
+     "local": "రాజీవ్ గాంధీ అంతర్జాతీయ విమానాశ్రయం",
+     "lat": 17.23558,
+     "lon": 78.42956,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Bahadurguda",
+     "local": "బహదూర్‌గూడ",
+     "lat": 17.2195,
+     "lon": 78.4555,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Pedda Golconda (ORR exit)",
+     "local": "పెద్ద గోల్కొండ",
+     "lat": 17.208,
+     "lon": 78.44,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Tukkuguda (ORR exit; station not confirmed)",
+     "local": "తుక్కుగూడ",
+     "lat": 17.20904,
+     "lon": 78.47678,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Raviryal (ORR exit; station not confirmed)",
+     "local": "రావిర్యాల",
+     "lat": 17.21646,
+     "lon": 78.51323,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Skill University, Meerkhanpet (Future City)",
+     "local": "స్కిల్ యూనివర్సిటీ, మీర్‌ఖాన్‌పేట్",
+     "lat": 17.09,
+     "lon": 78.61,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://www.deccanchronicle.com/southern-states/telangana/metro-rail-40-minutes-to-reach-future-city-from-shamshabad-airport-1863013",
+    "https://www.siasat.com/hyderabad-airport-to-future-city-in-40-minutes-via-metro-hmr-md-3184955/",
+    "https://www.siasat.com/telangana-govt-submits-proposal-for-hyderabad-metro-phase-2-b-to-centre-3236631/",
+    "https://munsifdaily.com/hyderabad-metro-phase-ii-part-b-unveiled/"
+   ],
+   "color": "#2197a2"
+  },
+  {
+   "name": "JBS – Medchal",
+   "short": "",
+   "status": "dpr",
+   "approval": "Part B DPR (3 corridors, 86.1 km, Rs 19,579 cr) prepared by HAML May 2025, state cabinet approval ~5 June 2025, submitted to Centre 21 June 2025. No Union sanction as of 13 Oct 2026.",
+   "opens": null,
+   "km": 24.5,
+   "from_station_app_id": "jbs_parade_ground",
+   "notes": "24.5 km fully elevated, reported 18 stations (Wikipedia/futurecitytg); built lower than usual due to AAI (Begumpet airport) height limits; may share double-decker structure with HMDA Paradise–Dairy Farm elevated road. Jan 2025 announcement started it at Paradise (23 km); final DPR starts at JBS. Station list here is PARTIAL (from 1 Jan 2025 Telangana Today list); whether it through-runs with Green line is not stated — 'extends: green' is an assumption, may be a separate line.",
+   "stations": [
+    {
+     "en": "JBS",
+     "local": "జె బి ఎస్",
+     "lat": 17.44882,
+     "lon": 78.49648,
+     "approx": false,
+     "app_id": "jbs_parade_ground"
+    },
+    {
+     "en": "Tadbund",
+     "local": "తాడ్‌బండ్",
+     "lat": 17.45685,
+     "lon": 78.485,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Bowenpally",
+     "local": "బోయిన్‌పల్లి",
+     "lat": 17.46396,
+     "lon": 78.47276,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Suchitra Circle",
+     "local": "సుచిత్ర సర్కిల్",
+     "lat": 17.49953,
+     "lon": 78.47656,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Kompally",
+     "local": "కొంపల్లి",
+     "lat": 17.542,
+     "lon": 78.4914,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Gundlapochampally",
+     "local": "గుండ్లపోచంపల్లి",
+     "lat": 17.56891,
+     "lon": 78.48027,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Kandlakoya",
+     "local": "కండ్లకోయ",
+     "lat": 17.59162,
+     "lon": 78.49284,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "ORR Exit (Medchal)",
+     "local": "ఓ.ఆర్.ఆర్ ఎగ్జిట్",
+     "lat": 17.5995,
+     "lon": 78.491,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Medchal",
+     "local": "మేడ్చల్",
+     "lat": 17.629,
+     "lon": 78.481,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://telanganatoday.com/hyderabad-metro-expansion-congress-govt-tweaks-brs-proposed-paradise-medchal-jbs-shamirpet-corridors",
+    "https://www.deccanchronicle.com/southern-states/telangana/metro-dpr-for-medchal-shamirpet-next-week-1876752",
+    "https://www.siasat.com/telangana-govt-submits-proposal-for-hyderabad-metro-phase-2-b-to-centre-3236631/"
+   ],
+   "color": "#8a5a2b"
+  },
+  {
+   "name": "JBS – Shamirpet",
+   "short": "Phase II-B (no official corridor number found)",
+   "status": "dpr",
+   "approval": "Part B DPR (3 corridors, 86.1 km, Rs 19,579 cr) prepared by HAML May 2025, state cabinet approval ~5 June 2025, submitted to Centre 21 June 2025. No Union sanction as of 13 Oct 2026.",
+   "opens": null,
+   "km": 22,
+   "extends": null,
+   "from_station_app_id": "jbs_parade_ground",
+   "notes": "22 km: 20.35 km elevated + 1.65 km underground near Hakimpet Air Force Station; reported 14 stations. Station list here is PARTIAL (Telangana Today 1 Jan 2025). Both JBS-origin corridors cannot both 'extend' Green; set extends null here.",
+   "stations": [
+    {
+     "en": "JBS",
+     "local": "జె బి ఎస్",
+     "lat": 17.44882,
+     "lon": 78.49648,
+     "approx": false,
+     "app_id": "jbs_parade_ground"
+    },
+    {
+     "en": "Vikrampuri",
+     "local": "విక్రంపురి",
+     "lat": 17.4552,
+     "lon": 78.50009,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Karkhana",
+     "local": "కార్ఖానా",
+     "lat": 17.464,
+     "lon": 78.503,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Trimulgherry",
+     "local": "తిరుమలగిరి",
+     "lat": 17.47467,
+     "lon": 78.50695,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Lothkunta",
+     "local": "లోత్‌కుంట",
+     "lat": 17.49562,
+     "lon": 78.51553,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Alwal",
+     "local": "అల్వాల్",
+     "lat": 17.50223,
+     "lon": 78.50886,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Bolarum",
+     "local": "బొల్లారం",
+     "lat": 17.52982,
+     "lon": 78.51551,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Hakimpet (underground)",
+     "local": "హకీంపేట్",
+     "lat": 17.548,
+     "lon": 78.536,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Thumkunta",
+     "local": "తూంకుంట",
+     "lat": 17.56435,
+     "lon": 78.55171,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "ORR Exit (Shamirpet)",
+     "local": "ఓ.ఆర్.ఆర్ ఎగ్జిట్",
+     "lat": 17.578,
+     "lon": 78.572,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Shamirpet",
+     "local": "శామీర్‌పేట్",
+     "lat": 17.59475,
+     "lon": 78.56921,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://telanganatoday.com/hyderabad-metro-expansion-congress-govt-tweaks-brs-proposed-paradise-medchal-jbs-shamirpet-corridors",
+    "https://www.deccanchronicle.com/southern-states/telangana/metro-dpr-for-medchal-shamirpet-next-week-1876752",
+    "https://munsifdaily.com/hyderabad-metro-phase-ii-part-b-unveiled/"
+   ],
+   "color": "#4aa3df"
+  }
+ ],
+ "fixes": [
+  "Header comment 'Phase II has no Union sanction yet' is still true (13 Oct 2026) but incomplete: Centre gave in-principle approval (letter 15 Jan 2026; Kishan Reddy/Khattar statements ~20 May 2026, 50:50 cost share) pending DPR review; final Union Cabinet sanction not given. State is pushing a 7-corridor, 122.9 km, Rs 38,595 cr package (Part A 76.4 km + JBS–Medchal 24.5 + JBS–Shamirpet 22).",
+  "Header: 'operated by L&T Metro Rail Hyderabad' is outdated — Telangana took 100% of Phase I from L&T (share purchase closed 30 Apr 2026); HMRL (state) operates from 1 May 2026. Fare/timing source URLs on ltmetro.com may go stale.",
+  "Header 'airport corridor ... alignments are being redrawn' is not well supported: Corridor IV Nagole–RGIA alignment (24 stations) was published by HMRL Feb 2025 and is in the state-approved Part A; it can be added as planned.",
+  "Old City (Corridor VI) station list: most recent lists (Hyderabad Mail 10 Feb 2026, Wikipedia Green Line, property sites June 2026) give Salar Jung Museum, Charminar, Shah-Ali-Banda, Aliabad, Falaknuma, Chandrayangutta — i.e. ALIABAD instead of Shamsher Gunj (Aliabad ≈ 17.3456, 78.4727 per OSM place node; app uses OSM u/c node Shamserganj 17.3408,78.4684). Earlier Siasat (2024) listed Shamsheergunj; HMRL foundation-stone release (Mar 2024) named only 4 (Salarjung Museum, Charminar, Shalibanda, Falaknuma). Alignment: Darulshifa–Purani Haveli–Etebar Chowk–Alijah Kotla–Mir Momin Daira–Hariboali–Shalibanda–Shamsheergunj–Aliabad–Falaknuma. Consider renaming shamsher_gunj→Aliabad (alias Shamsher Gunj) or keep with uncertainty note; low confidence either way.",
+  "Old City status: Phase II-A corridor VI is part of state-approved Part A; HMRL GC tender (deadline 22 Oct 2026) covers it; road widening/utility shifting in progress. App's 'CM ordered tenders Aug 2026' could not be independently verified but is consistent.",
+  "Chandrayangutta app coord (17.326, 78.48, geoApprox) is reasonable; it will be an interchange with Corridor IV.",
+  "Corridor numbering: Phase I = I (Red), II (Green), III (Blue). Phase II-A = IV (Nagole–RGIA), V (Raidurg–Kokapet), VI (MGBS–Chandrayangutta), VII (Miyapur–Patancheru), VIII (LB Nagar–Hayathnagar). HMRL Sep 2024 called Airport–Fourth City 'IX'; Part B corridors have no consistently published numbers."
+ ],
+ "notes": "Status values: all Part A corridors = 'approved' (state cabinet Oct 2024 + Centre in-principle Jan/May 2026, no Union Cabinet sanction); Part B = 'dpr' (state-approved DPR submitted to Centre June 2025). Nothing under construction except Old City preparatory works. No reliable opening years published (property blogs say 2029-30; not official) so opens=null. Station names everywhere are officially 'tentative'. Coordinates: app stations exact; others from OSM place/bus-stop/junction nodes (Overpass, 13 Oct 2026) or hand-estimated along the road alignment — all marked approx:true. Nominatim was rate-limited (429) so most geocoding is from Overpass. Telugu names are my transliterations except where OSM name:te existed (Bairamalguda, Karmanghat, Champapet, Mailardevpally, Katedan, Sathamrai, Shamshabad, Madinaguda, Chandanagar, Beeramguda, Patancheru, Chintalkunta, Vanasthalipuram, Auto Nagar, Hayathnagar, Raviryal, Tukkuguda, Bolarum, Alwal, Tirumalagiri, Medchal, Shamirpet, Aliabad, Khajaguda, Kokapet). Not included (no formal proposal found): Tarnaka–ECIL, old BRS Raidurg–Airport express (cancelled Dec 2023-2024), Shamshabad–Kothur, Metro Neo, ORR ring metro ideas."
+}

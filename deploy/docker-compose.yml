@@ -1,0 +1,119 @@
+# India Metro on raw — see ../ARCHITECTURE.md.
+# web:     static PWA + scraped service feeds, served by its own Caddy on the
+#          shared `web` network; the shared proxy reverse_proxies to it.
+# scraper: re-reads operator notices every 10 min into ../service/.
+# cmrl:    Chennai Metro daily ridership (Phase 1 / Phase 2) every hour into ../service/.
+# bmrcl:   Bengaluru Metro daily ridership by ticket kind every 6 hours into ../service/.
+# suburban: live suburban trains (Chennai, Mumbai, Delhi, Kolkata) every minute into ../service/live-*.json, their
+#          running history in ../live-data/ (scripts/suburban_live.py).
+# gtfsrt:  GTFS-Realtime service alerts per city every minute into ../service/rt/ (scripts/gtfs_rt.py).
+# feedback: POST /api/feedback → Telegram group (scripts/feedback_relay.py).
+# Own project name: other apps on raw also keep their compose file in a `deploy/` folder.
+name: india-metro
+services:
+  web:
+    image: caddy:2-alpine
+    container_name: india-metro-web
+    restart: unless-stopped
+    mem_limit: 128m
+    volumes:
+      # a directory, not the file: rsync replaces files, and a single-file mount keeps the old inode
+      - ./caddy:/etc/caddy:ro
+      - ../site:/srv/site:ro
+      - ../service:/srv/service:ro
+      - ../builder-data:/srv/builder/data:ro
+    networks: [web]
+
+  scraper:
+    image: python:3.12-alpine
+    container_name: india-metro-scraper
+    restart: unless-stopped
+    mem_limit: 128m
+    environment:
+      - TZ=Asia/Kolkata
+    command: ["python", "-u", "/app/scrape_dmrc.py", "/srv/service/delhi.json", "--loop", "600"]
+    volumes:
+      - ../scripts:/app:ro
+      - ../service:/srv/service
+
+  # cmrl: Chennai Metro riders day by day (Phase 1 / Phase 2) from the CMRL Commuter Archive, hourly.
+  cmrl:
+    image: python:3.12-alpine
+    container_name: india-metro-cmrl
+    restart: unless-stopped
+    mem_limit: 64m
+    environment:
+      - TZ=Asia/Kolkata
+    command: ["python", "-u", "/app/cmrl_ridership.py", "/srv/service/cmrl-ridership.json", "--loop", "3600"]
+    volumes:
+      - ../scripts:/app:ro
+      - ../service:/srv/service
+
+  # bmrcl: Bengaluru Metro riders day by day (BMRCL's ridership page, previous day, by ticket kind), every 6 hours.
+  bmrcl:
+    image: python:3.12-alpine
+    container_name: india-metro-bmrcl
+    restart: unless-stopped
+    mem_limit: 64m
+    environment:
+      - TZ=Asia/Kolkata
+    command: ["python", "-u", "/app/bmrcl_ridership.py", "/srv/service/bmrcl-ridership.json", "--loop", "21600"]
+    volumes:
+      - ../scripts:/app:ro
+      - ../service:/srv/service
+
+  # suburban: live suburban trains (RailRadar live map, every minute; NTES arrivals for Chennai),
+  # the running history (../live-data, one file a day) and where trains lose time (live-*-stats.json).
+  suburban:
+    image: python:3.12-alpine
+    container_name: india-metro-suburban
+    restart: unless-stopped
+    mem_limit: 160m
+    environment:
+      - TZ=Asia/Kolkata
+    command: ["python", "-u", "/app/suburban_live.py", "/srv/service", "/data", "--loop", "60"]
+    volumes:
+      - ../scripts:/app:ro
+      - ../service:/srv/service
+      - ../live-data:/data
+
+  # gtfsrt: GTFS-Realtime service alerts from the operators' notices (the feeds above and the X feeds), every minute,
+  # into ../service/rt/<city>/ (served at /rt/<city>/; ids those of the metro GTFS in India_GTFS).
+  # Its image is python:3.12-alpine with the protobuf runtime (gtfsrt.Dockerfile); the version is in the image's
+  # name, so changing it there and here makes `docker compose up -d` build the new one.
+  gtfsrt:
+    build:
+      context: .
+      dockerfile: gtfsrt.Dockerfile
+      args:
+        PROTOBUF: "7.36.2"
+    image: india-metro-gtfsrt:protobuf-7.36.2
+    container_name: india-metro-gtfsrt
+    restart: unless-stopped
+    mem_limit: 96m
+    environment:
+      - TZ=Asia/Kolkata
+    command: ["python", "-u", "/app/gtfs_rt.py", "/srv/service", "--loop", "60"]
+    volumes:
+      - ../scripts:/app:ro
+      - ../service:/srv/service
+
+  # feedback: the app's (and site's) feedback form → the project's Telegram group.
+  # The bot token is only in feedback.env on the server (never in git or the app).
+  feedback:
+    image: python:3.12-alpine
+    container_name: india-metro-feedback
+    restart: unless-stopped
+    mem_limit: 64m
+    env_file:
+      - path: feedback.env
+        required: false
+    command: ["python", "-u", "/app/feedback_relay.py"]
+    volumes:
+      - ../scripts:/app:ro
+      - ../feedback-data:/data
+    networks: [web]
+
+networks:
+  web:
+    external: true

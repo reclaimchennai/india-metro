@@ -1,0 +1,305 @@
+{
+ "chennai": {
+  "vadapalani": [
+   {
+    "alias": "Vadapalni",
+    "kind": "nickname",
+    "source": "local usage"
+   }
+  ],
+  "teynampet": [
+   {
+    "alias": "Teynampet Signal",
+    "kind": "nickname",
+    "source": "local usage"
+   }
+  ],
+  "government_estate": [
+   {
+    "alias": "Anna Salai",
+    "kind": "nickname",
+    "source": "local usage"
+   }
+  ],
+  "guindy": [
+   {
+    "alias": "Kathipara",
+    "kind": "nickname",
+    "source": "local usage"
+   }
+  ]
+ },
+ "delhi": {
+  "south_extension": [
+   {
+    "alias": "South Ex",
+    "kind": "nickname",
+    "source": "local usage"
+   }
+  ],
+  "greater_kailash": [
+   {
+    "alias": "GK",
+    "kind": "nickname",
+    "source": "local usage"
+   }
+  ],
+  "netaji_subhash_place": [
+   {
+    "alias": "NSP",
+    "kind": "nickname",
+    "source": "local usage"
+   }
+  ],
+  "vishwavidyalaya": [
+   {
+    "alias": "DU",
+    "kind": "nickname",
+    "source": "local usage"
+   }
+  ],
+  "rajouri_garden": [
+   {
+    "alias": "Rajouri",
+    "kind": "nickname",
+    "source": "local usage"
+   }
+  ],
+  "laxmi_nagar": [
+   {
+    "alias": "Laxmi",
+    "kind": "nickname",
+    "source": "local usage"
+   }
+  ],
+  "nehru_place": [
+   {
+    "alias": "NP",
+    "kind": "nickname",
+    "source": "local usage"
+   }
+  ],
+  "mandi_house": [
+   {
+    "alias": "Mandi",
+    "kind": "nickname",
+    "source": "local usage"
+   }
+  ],
+  "dhaula_kuan": [
+   {
+    "alias": "Dhaula",
+    "kind": "nickname",
+    "source": "local usage"
+   }
+  ],
+  "cyber_city": [
+   {
+    "alias": "Cyber Hub",
+    "kind": "nickname",
+    "source": "local usage"
+   }
+  ],
+  "botanical_garden": [
+   {
+    "alias": "Botanical",
+    "kind": "nickname",
+    "source": "local usage"
+   }
+  ],
+  "lajpat_nagar": [
+   {
+    "alias": "Lajpat",
+    "kind": "nickname",
+    "source": "local usage"
+   }
+  ],
+  "karol_bagh": [
+   {
+    "alias": "KB",
+    "kind": "nickname",
+    "source": "local usage"
+   }
+  ],
+  "shivaji_stadium": [
+   {
+    "alias": "Shivaji",
+    "kind": "nickname",
+    "source": "local usage"
+   }
+  ],
+  "kirti_nagar": [
+   {
+    "alias": "Kirti",
+    "kind": "nickname",
+    "source": "local usage"
+   }
+  ],
+  "indraprastha": [
+   {
+    "alias": "IP",
+    "kind": "nickname",
+    "source": "local usage"
+   }
+  ]
+ },
+ "bengaluru": {
+  "electronic_city": [
+   {
+    "alias": "E City",
+    "kind": "nickname",
+    "source": "local usage"
+   }
+  ],
+  "central_silk_board": [
+   {
+    "alias": "Silk Board",
+    "kind": "nickname",
+    "source": "local usage"
+   }
+  ],
+  "majestic": [
+   {
+    "alias": "KBS",
+    "kind": "nickname",
+    "source": "local usage"
+   }
+  ]
+ },
+ "mumbai": {
+  "ghatkopar": [
+   {
+    "alias": "Ghatkopar Station",
+    "kind": "nickname",
+    "source": "local usage"
+   }
+  ]
+ },
+ "pune": {
+  "swargate": [
+   {
+    "alias": "Swargate Bus Stand",
+    "kind": "nickname",
+    "source": "local usage"
+   }
+  ]
+ },
+ "kolkata": {
+  "mahanayak_uttam_kumar": [
+   {
+    "alias": "Tolly",
+    "kind": "nickname",
+    "source": "local usage"
+   }
+  ],
+  "salt_lake_sector_v": [
+   {
+    "alias": "Sector Five",
+    "kind": "nickname",
+    "source": "local usage"
+   }
+  ]
+ },
+ "hyderabad": {
+  "secunderabad_east": [
+   {
+    "alias": "Secunderabad",
+    "kind": "nickname",
+    "source": "local usage"
+   }
+  ],
+  "raidurg": [
+   {
+    "alias": "Raidurgam",
+    "kind": "nickname",
+    "source": "local usage"
+   }
+  ]
+ },
+ "lucknow": {
+  "hazratganj": [
+   {
+    "alias": "Ganj",
+    "kind": "nickname",
+    "source": "local usage"
+   }
+  ]
+ },
+ "kochi": {
+  "vyttila": [
+   {
+    "alias": "Vytilla",
+    "kind": "nickname",
+    "source": "local usage"
+   }
+  ],
+  "ernakulam_south": [
+   {
+    "alias": "South Railway Station",
+    "kind": "nickname",
+    "source": "local usage"
+   }
+  ]
+ },
+ "jaipur": {
+  "sindhi_camp": [
+   {
+    "alias": "Sindhi Camp Bus Stand",
+    "kind": "nickname",
+    "source": "local usage"
+   }
+  ]
+ },
+ "nagpur": {
+  "sitabuldi": [
+   {
+    "alias": "Buldi",
+    "kind": "nickname",
+    "source": "local usage"
+   }
+  ]
+ },
+ "kanpur": {
+  "iit_kanpur": [
+   {
+    "alias": "IIT",
+    "kind": "nickname",
+    "source": "local usage"
+   }
+  ],
+  "kanpur_central": [
+   {
+    "alias": "Central Station",
+    "kind": "nickname",
+    "source": "local usage"
+   }
+  ]
+ },
+ "patna": {
+  "patna_junction": [
+   {
+    "alias": "Patna Station",
+    "kind": "nickname",
+    "source": "local usage"
+   }
+  ]
+ },
+ "indore": {
+  "indore_railway_station": [
+   {
+    "alias": "Indore Station",
+    "kind": "nickname",
+    "source": "local usage"
+   }
+  ]
+ },
+ "surat": {
+  "surat_railway_station": [
+   {
+    "alias": "Surat Station",
+    "kind": "nickname",
+    "source": "local usage"
+   }
+  ]
+ }
+}

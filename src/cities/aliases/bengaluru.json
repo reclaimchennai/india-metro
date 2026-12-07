@@ -1,0 +1,515 @@
+{
+ "airport_city": [
+  {
+   "alias": "KIA West",
+   "kind": "nickname",
+   "source": "https://en.wikipedia.org/wiki/Airport_City_metro_station"
+  }
+ ],
+ "bagalur_cross": [
+  {
+   "alias": "Bagalur Cross",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/List_of_Namma_Metro_stations"
+  }
+ ],
+ "baiyappanahalli": [
+  {
+   "alias": "Baiyyappanahalli",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Baiyappanahalli_metro_station"
+  },
+  {
+   "alias": "Byappanahalli",
+   "kind": "spelling",
+   "source": "https://indiaenvironmentportal.org.in/news-clippings/byappanahalli-metro-on-time"
+  }
+ ],
+ "banashankari": [
+  {
+   "alias": "Banashankari TTMC",
+   "kind": "landmark",
+   "source": "https://en.wikipedia.org/wiki/Banashankari_metro_station"
+  }
+ ],
+ "benniganahalli": [
+  {
+   "alias": "Tin Factory",
+   "kind": "nickname",
+   "source": "https://en.wikipedia.org/wiki/Benniganahalli_metro_station"
+  },
+  {
+   "alias": "Jyothipuram",
+   "kind": "former",
+   "source": "https://en.wikipedia.org/wiki/List_of_Namma_Metro_stations"
+  }
+ ],
+ "bommanahalli": [
+  {
+   "alias": "Roopena Agrahara",
+   "kind": "nickname",
+   "source": "https://en.wikipedia.org/wiki/Bommanahalli_metro_station"
+  }
+ ],
+ "cantonment": [
+  {
+   "alias": "Bengaluru Cantonment",
+   "kind": "landmark",
+   "source": "https://en.wikipedia.org/wiki/List_of_Namma_Metro_stations"
+  },
+  {
+   "alias": "Bangalore Cantonment",
+   "kind": "landmark",
+   "source": "https://en.wikipedia.org/wiki/Bengaluru_Cantonment_railway_station"
+  }
+ ],
+ "central_college": [
+  {
+   "alias": "Sir M. Visveshwaraya",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Sir_M._Visveshwaraya_station,_Central_College"
+  }
+ ],
+ "central_silk_board": [
+  {
+   "alias": "Silk Board",
+   "kind": "nickname",
+   "source": "local usage"
+  }
+ ],
+ "chickpete": [
+  {
+   "alias": "Chikkapete",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Chickpete_metro_station"
+  }
+ ],
+ "chikkabidarakallu": [
+  {
+   "alias": "Jindal",
+   "kind": "nickname",
+   "source": "https://en.wikipedia.org/wiki/List_of_Namma_Metro_stations"
+  }
+ ],
+ "deepanjali_nagar": [
+  {
+   "alias": "Deepanjali Nagara",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Deepanjali_Nagar_metro_station"
+  }
+ ],
+ "doddakallasandra": [
+  {
+   "alias": "Krishna Leela Park",
+   "kind": "former",
+   "source": "https://en.wikipedia.org/wiki/Doddakallasandra_metro_station"
+  }
+ ],
+ "electronic_city": [
+  {
+   "alias": "E City",
+   "kind": "nickname",
+   "source": "local usage"
+  },
+  {
+   "alias": "Electronics City",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Electronic_City_metro_station"
+  }
+ ],
+ "garudacharpalya": [
+  {
+   "alias": "Garudacharapalya",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Garudacharpalya_metro_station"
+  }
+ ],
+ "goraguntepalya": [
+  {
+   "alias": "Yeshwanthpur Industry",
+   "kind": "former",
+   "source": "https://en.wikipedia.org/wiki/Goraguntepalya_metro_station"
+  }
+ ],
+ "hongasandra": [
+  {
+   "alias": "Garvebhavi Palya",
+   "kind": "nickname",
+   "source": "https://en.wikipedia.org/wiki/Hongasandra_metro_station"
+  },
+  {
+   "alias": "Oxford College",
+   "kind": "former",
+   "source": "https://en.wikipedia.org/wiki/List_of_Namma_Metro_stations"
+  }
+ ],
+ "hoodi": [
+  {
+   "alias": "Hoodi Junction",
+   "kind": "former",
+   "source": "https://en.wikipedia.org/wiki/Hoodi_metro_station"
+  }
+ ],
+ "hopefarm_channasandra": [
+  {
+   "alias": "Channasandra",
+   "kind": "former",
+   "source": "https://en.wikipedia.org/wiki/Hopefarm_Channasandra_metro_station"
+  },
+  {
+   "alias": "Ujjwal Vidyalaya",
+   "kind": "former",
+   "source": "https://en.wikipedia.org/wiki/List_of_Namma_Metro_stations"
+  }
+ ],
+ "hosa_road": [
+  {
+   "alias": "Basapura Road",
+   "kind": "former",
+   "source": "https://en.wikipedia.org/wiki/List_of_Namma_Metro_stations"
+  }
+ ],
+ "huskur_road": [
+  {
+   "alias": "Veerasandra",
+   "kind": "nickname",
+   "source": "https://en.wikipedia.org/wiki/Huskur_Road_metro_station"
+  }
+ ],
+ "ibbaluru": [
+  {
+   "alias": "InMobi Ibbaluru",
+   "kind": "official",
+   "source": "https://en.wikipedia.org/wiki/Ibbaluru_metro_station"
+  }
+ ],
+ "indiranagar": [
+  {
+   "alias": "CMH Road",
+   "kind": "nickname",
+   "source": "https://en.wikipedia.org/wiki/List_of_Namma_Metro_stations"
+  }
+ ],
+ "jakkur_cross": [
+  {
+   "alias": "Jakkur Cross",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/List_of_Namma_Metro_stations"
+  }
+ ],
+ "jaya_prakash_nagar": [
+  {
+   "alias": "Sarakki",
+   "kind": "nickname",
+   "source": "https://en.wikipedia.org/wiki/Jaya_Prakash_Nagar_metro_station"
+  }
+ ],
+ "jayanagar": [
+  {
+   "alias": "Jayanagara",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Jayanagar_metro_station"
+  }
+ ],
+ "jnanabharathi": [
+  {
+   "alias": "Bangalore University",
+   "kind": "landmark",
+   "source": "https://en.wikipedia.org/wiki/Jnanabharathi_metro_station"
+  },
+  {
+   "alias": "Bengaluru University Cross",
+   "kind": "former",
+   "source": "https://en.wikipedia.org/wiki/List_of_Namma_Metro_stations"
+  }
+ ],
+ "kadubeesanahalli": [
+  {
+   "alias": "Kodibeesanahalli",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Kodibeesanahalli_metro_station"
+  }
+ ],
+ "kadugundanahalli": [
+  {
+   "alias": "Arabic College",
+   "kind": "landmark",
+   "source": "https://en.wikipedia.org/wiki/Kadugundanahalli_metro_station"
+  }
+ ],
+ "kalena_agrahara": [
+  {
+   "alias": "Gottigere",
+   "kind": "former",
+   "source": "https://en.wikipedia.org/wiki/Kalena_Agrahara_metro_station"
+  }
+ ],
+ "kalyan_nagar": [
+  {
+   "alias": "Kalyan Nagar",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/List_of_Namma_Metro_stations"
+  }
+ ],
+ "kengeri_bus_terminal": [
+  {
+   "alias": "Kengeri TTMC",
+   "kind": "landmark",
+   "source": "https://en.wikipedia.org/wiki/Kengeri_Bus_Terminal_metro_station"
+  }
+ ],
+ "kial_terminals": [
+  {
+   "alias": "KIAL Terminals",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/List_of_Namma_Metro_stations"
+  }
+ ],
+ "konanakunte_cross": [
+  {
+   "alias": "Konankunte Cross",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Konanakunte_Cross_metro_station"
+  },
+  {
+   "alias": "Munireddy Layout",
+   "kind": "landmark",
+   "source": "https://en.wikipedia.org/wiki/Konanakunte_Cross_metro_station"
+  }
+ ],
+ "krishna_rajendra_market": [
+  {
+   "alias": "Kalasipalya",
+   "kind": "landmark",
+   "source": "https://en.wikipedia.org/wiki/Krishna_Rajendra_Market_metro_station"
+  }
+ ],
+ "krishnarajapura": [
+  {
+   "alias": "Krishnarajapuram",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Krishnarajapura_metro_station"
+  }
+ ],
+ "ksr_railway_station": [
+  {
+   "alias": "City Railway Station",
+   "kind": "former",
+   "source": "https://en.wikipedia.org/wiki/Krantivira_Sangolli_Rayanna_Railway_Station_metro_station"
+  },
+  {
+   "alias": "Bengaluru City",
+   "kind": "landmark",
+   "source": "https://en.wikipedia.org/wiki/Bengaluru_City_railway_station"
+  }
+ ],
+ "kudlu_gate": [
+  {
+   "alias": "Muneshwara Nagar",
+   "kind": "former",
+   "source": "https://en.wikipedia.org/wiki/List_of_Namma_Metro_stations"
+  }
+ ],
+ "lalbagh": [
+  {
+   "alias": "Botanical Garden",
+   "kind": "landmark",
+   "source": "https://en.wikipedia.org/wiki/Lalbagh_metro_station"
+  }
+ ],
+ "madavara": [
+  {
+   "alias": "BIEC",
+   "kind": "former",
+   "source": "https://en.wikipedia.org/wiki/Madavara_metro_station"
+  }
+ ],
+ "mahalakshmi": [
+  {
+   "alias": "Mahalakshmi Layout",
+   "kind": "landmark",
+   "source": "https://en.wikipedia.org/wiki/Mahalakshmi_metro_station"
+  }
+ ],
+ "majestic": [
+  {
+   "alias": "KBS",
+   "kind": "nickname",
+   "source": "local usage"
+  }
+ ],
+ "manjunath_nagar": [
+  {
+   "alias": "Manjunath Nagar",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Manjunath_Nagar_metro_station"
+  }
+ ],
+ "mantri_square_sampige_road": [
+  {
+   "alias": "Mantri Mall",
+   "kind": "landmark",
+   "source": "https://en.wikipedia.org/wiki/Mantri_Square_Sampige_Road_metro_station"
+  },
+  {
+   "alias": "Swastik",
+   "kind": "former",
+   "source": "https://en.wikipedia.org/wiki/Mantri_Square_Sampige_Road_metro_station"
+  }
+ ],
+ "mysuru_road": [
+  {
+   "alias": "Mysore Road",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Mysuru_Road_metro_station"
+  }
+ ],
+ "nallurhalli": [
+  {
+   "alias": "Vydehi Hospital",
+   "kind": "former",
+   "source": "https://en.wikipedia.org/wiki/List_of_Namma_Metro_stations"
+  }
+ ],
+ "national_college": [
+  {
+   "alias": "Basavanagudi",
+   "kind": "landmark",
+   "source": "https://en.wikipedia.org/wiki/National_College_metro_station"
+  }
+ ],
+ "pattanagere": [
+  {
+   "alias": "RV College of Engineering",
+   "kind": "landmark",
+   "source": "https://en.wikipedia.org/wiki/Pattanagere_metro_station"
+  }
+ ],
+ "pattandur_agrahara": [
+  {
+   "alias": "ITPB",
+   "kind": "former",
+   "source": "https://en.wikipedia.org/wiki/List_of_Namma_Metro_stations"
+  }
+ ],
+ "rajajinagar": [
+  {
+   "alias": "Rajajinagara",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Rajajinagar_metro_station"
+  }
+ ],
+ "rajarajeshwari_nagar": [
+  {
+   "alias": "RR Nagar",
+   "kind": "abbrev",
+   "source": "https://en.wikipedia.org/wiki/Rajarajeshwari_Nagar_metro_station"
+  },
+  {
+   "alias": "Rajarajeshwari Nagara",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Rajarajeshwari_Nagar_metro_station"
+  }
+ ],
+ "sandal_soap_factory": [
+  {
+   "alias": "Orion Mall",
+   "kind": "landmark",
+   "source": "https://en.wikipedia.org/wiki/Sandal_Soap_Factory_metro_station"
+  }
+ ],
+ "saraswathi_nagar": [
+  {
+   "alias": "Sarasvathi Nagara",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/List_of_Namma_Metro_stations"
+  }
+ ],
+ "seetharampalya": [
+  {
+   "alias": "Seetharamapalya",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Seetharamapalya_metro_station"
+  },
+  {
+   "alias": "Vishweshwaraiah Industrial Area",
+   "kind": "former",
+   "source": "https://en.wikipedia.org/wiki/List_of_Namma_Metro_stations"
+  }
+ ],
+ "silk_institute": [
+  {
+   "alias": "Anjanapura",
+   "kind": "former",
+   "source": "https://en.wikipedia.org/wiki/Silk_Institute_metro_station"
+  }
+ ],
+ "singasandra": [
+  {
+   "alias": "Chikkabegur",
+   "kind": "former",
+   "source": "https://en.wikipedia.org/wiki/List_of_Namma_Metro_stations"
+  }
+ ],
+ "singayyanapalya": [
+  {
+   "alias": "Mahadevapura",
+   "kind": "former",
+   "source": "https://en.wikipedia.org/wiki/Singayyanapalya_metro_station"
+  }
+ ],
+ "sri_sathya_sai_hospital": [
+  {
+   "alias": "Sathya Sai Baba Hospital",
+   "kind": "landmark",
+   "source": "https://en.wikipedia.org/wiki/Sri_Sathya_Sai_Hospital_metro_station"
+  }
+ ],
+ "srirampura": [
+  {
+   "alias": "Sriramapura",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Srirampura_metro_station"
+  }
+ ],
+ "swami_vivekananda_road": [
+  {
+   "alias": "SV Road",
+   "kind": "abbrev",
+   "source": "https://en.wikipedia.org/wiki/Swami_Vivekananda_Road_metro_station"
+  }
+ ],
+ "thalaghattapura": [
+  {
+   "alias": "Talaghattapura",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Thalaghattapura_metro_station"
+  }
+ ],
+ "vijayanagara": [
+  {
+   "alias": "Vijayanagar",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/List_of_Namma_Metro_stations"
+  }
+ ],
+ "yelachenahalli": [
+  {
+   "alias": "Puttenahalli",
+   "kind": "former",
+   "source": "https://en.wikipedia.org/wiki/Yelachenahalli_metro_station"
+  }
+ ],
+ "yeshwanthpur": [
+  {
+   "alias": "Yesvantpur",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Yeshwanthpur_metro_station"
+  },
+  {
+   "alias": "Yeshwanthapura",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Yeshwanthpur_metro_station"
+  }
+ ]
+}

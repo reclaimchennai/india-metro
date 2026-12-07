@@ -1,0 +1,1287 @@
+{
+"ids": [
+"noida_sector_52",
+"noida_sector_50",
+"noida_sector_76",
+"noida_sector_101",
+"noida_sector_81",
+"nsez",
+"noida_sector_83",
+"noida_sector_137",
+"noida_sector_142",
+"noida_sector_143",
+"noida_sector_144",
+"noida_sector_145",
+"noida_sector_146",
+"noida_sector_147",
+"noida_sector_148",
+"knowledge_park_2",
+"pari_chowk",
+"alpha_1",
+"delta_1",
+"gnida_office",
+"depot_greater_noida"
+],
+"pairs": {
+"noida_sector_52|noida_sector_50": {
+"stations": 1,
+"km": 1.27,
+"fare": 10,
+"sunday": 10
+},
+"noida_sector_52|noida_sector_76": {
+"stations": 2,
+"km": 2.27,
+"fare": 15,
+"sunday": 10
+},
+"noida_sector_52|noida_sector_101": {
+"stations": 3,
+"km": 3.43,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_52|noida_sector_81": {
+"stations": 4,
+"km": 4.34,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_52|nsez": {
+"stations": 5,
+"km": 5.53,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_52|noida_sector_83": {
+"stations": 6,
+"km": 5.53,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_52|noida_sector_137": {
+"stations": 7,
+"km": 6.99,
+"fare": 30,
+"sunday": 20
+},
+"noida_sector_52|noida_sector_142": {
+"stations": 8,
+"km": 8.67,
+"fare": 30,
+"sunday": 20
+},
+"noida_sector_52|noida_sector_143": {
+"stations": 9,
+"km": 9.77,
+"fare": 30,
+"sunday": 20
+},
+"noida_sector_52|noida_sector_144": {
+"stations": 10,
+"km": 11.16,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_52|noida_sector_145": {
+"stations": 11,
+"km": 12.37,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_52|noida_sector_146": {
+"stations": 12,
+"km": 14.1,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_52|noida_sector_147": {
+"stations": 13,
+"km": 15.6,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_52|noida_sector_148": {
+"stations": 14,
+"km": 17.22,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_52|knowledge_park_2": {
+"stations": 15,
+"km": 20.19,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_52|pari_chowk": {
+"stations": 16,
+"km": 21.29,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_52|alpha_1": {
+"stations": 17,
+"km": 22.41,
+"fare": 50,
+"sunday": 40
+},
+"noida_sector_52|delta_1": {
+"stations": 18,
+"km": 23.93,
+"fare": 50,
+"sunday": 40
+},
+"noida_sector_52|gnida_office": {
+"stations": 19,
+"km": 25.2,
+"fare": 50,
+"sunday": 40
+},
+"noida_sector_52|depot_greater_noida": {
+"stations": 20,
+"km": 26.06,
+"fare": 50,
+"sunday": 40
+},
+"noida_sector_50|noida_sector_76": {
+"stations": 1,
+"km": 1.0,
+"fare": 10,
+"sunday": 10
+},
+"noida_sector_50|noida_sector_101": {
+"stations": 2,
+"km": 2.16,
+"fare": 15,
+"sunday": 10
+},
+"noida_sector_50|noida_sector_81": {
+"stations": 3,
+"km": 3.07,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_50|nsez": {
+"stations": 4,
+"km": 4.26,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_50|noida_sector_83": {
+"stations": 5,
+"km": 4.26,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_50|noida_sector_137": {
+"stations": 6,
+"km": 5.72,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_50|noida_sector_142": {
+"stations": 7,
+"km": 7.4,
+"fare": 30,
+"sunday": 20
+},
+"noida_sector_50|noida_sector_143": {
+"stations": 8,
+"km": 8.5,
+"fare": 30,
+"sunday": 20
+},
+"noida_sector_50|noida_sector_144": {
+"stations": 9,
+"km": 9.89,
+"fare": 30,
+"sunday": 20
+},
+"noida_sector_50|noida_sector_145": {
+"stations": 10,
+"km": 11.1,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_50|noida_sector_146": {
+"stations": 11,
+"km": 12.83,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_50|noida_sector_147": {
+"stations": 12,
+"km": 14.33,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_50|noida_sector_148": {
+"stations": 13,
+"km": 15.95,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_50|knowledge_park_2": {
+"stations": 14,
+"km": 18.92,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_50|pari_chowk": {
+"stations": 15,
+"km": 20.02,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_50|alpha_1": {
+"stations": 16,
+"km": 21.14,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_50|delta_1": {
+"stations": 17,
+"km": 22.66,
+"fare": 50,
+"sunday": 40
+},
+"noida_sector_50|gnida_office": {
+"stations": 18,
+"km": 23.93,
+"fare": 50,
+"sunday": 40
+},
+"noida_sector_50|depot_greater_noida": {
+"stations": 19,
+"km": 24.79,
+"fare": 50,
+"sunday": 40
+},
+"noida_sector_76|noida_sector_101": {
+"stations": 1,
+"km": 1.16,
+"fare": 10,
+"sunday": 10
+},
+"noida_sector_76|noida_sector_81": {
+"stations": 2,
+"km": 2.07,
+"fare": 15,
+"sunday": 10
+},
+"noida_sector_76|nsez": {
+"stations": 3,
+"km": 3.26,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_76|noida_sector_83": {
+"stations": 4,
+"km": 3.26,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_76|noida_sector_137": {
+"stations": 5,
+"km": 4.72,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_76|noida_sector_142": {
+"stations": 6,
+"km": 6.4,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_76|noida_sector_143": {
+"stations": 7,
+"km": 7.5,
+"fare": 30,
+"sunday": 20
+},
+"noida_sector_76|noida_sector_144": {
+"stations": 8,
+"km": 8.89,
+"fare": 30,
+"sunday": 20
+},
+"noida_sector_76|noida_sector_145": {
+"stations": 9,
+"km": 10.1,
+"fare": 30,
+"sunday": 20
+},
+"noida_sector_76|noida_sector_146": {
+"stations": 10,
+"km": 11.83,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_76|noida_sector_147": {
+"stations": 11,
+"km": 13.33,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_76|noida_sector_148": {
+"stations": 12,
+"km": 14.95,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_76|knowledge_park_2": {
+"stations": 13,
+"km": 17.92,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_76|pari_chowk": {
+"stations": 14,
+"km": 19.02,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_76|alpha_1": {
+"stations": 15,
+"km": 20.14,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_76|delta_1": {
+"stations": 16,
+"km": 21.66,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_76|gnida_office": {
+"stations": 17,
+"km": 22.93,
+"fare": 50,
+"sunday": 40
+},
+"noida_sector_76|depot_greater_noida": {
+"stations": 18,
+"km": 23.79,
+"fare": 50,
+"sunday": 40
+},
+"noida_sector_101|noida_sector_81": {
+"stations": 1,
+"km": 0.91,
+"fare": 10,
+"sunday": 10
+},
+"noida_sector_101|nsez": {
+"stations": 2,
+"km": 2.1,
+"fare": 15,
+"sunday": 10
+},
+"noida_sector_101|noida_sector_83": {
+"stations": 3,
+"km": 2.1,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_101|noida_sector_137": {
+"stations": 4,
+"km": 3.56,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_101|noida_sector_142": {
+"stations": 5,
+"km": 5.24,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_101|noida_sector_143": {
+"stations": 6,
+"km": 6.34,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_101|noida_sector_144": {
+"stations": 7,
+"km": 7.73,
+"fare": 30,
+"sunday": 20
+},
+"noida_sector_101|noida_sector_145": {
+"stations": 8,
+"km": 8.94,
+"fare": 30,
+"sunday": 20
+},
+"noida_sector_101|noida_sector_146": {
+"stations": 9,
+"km": 10.67,
+"fare": 30,
+"sunday": 20
+},
+"noida_sector_101|noida_sector_147": {
+"stations": 10,
+"km": 12.17,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_101|noida_sector_148": {
+"stations": 11,
+"km": 13.79,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_101|knowledge_park_2": {
+"stations": 12,
+"km": 16.76,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_101|pari_chowk": {
+"stations": 13,
+"km": 17.86,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_101|alpha_1": {
+"stations": 14,
+"km": 18.98,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_101|delta_1": {
+"stations": 15,
+"km": 20.5,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_101|gnida_office": {
+"stations": 16,
+"km": 21.77,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_101|depot_greater_noida": {
+"stations": 17,
+"km": 22.63,
+"fare": 50,
+"sunday": 40
+},
+"noida_sector_81|nsez": {
+"stations": 1,
+"km": 1.19,
+"fare": 10,
+"sunday": 10
+},
+"noida_sector_81|noida_sector_83": {
+"stations": 2,
+"km": 1.19,
+"fare": 15,
+"sunday": 10
+},
+"noida_sector_81|noida_sector_137": {
+"stations": 3,
+"km": 2.65,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_81|noida_sector_142": {
+"stations": 4,
+"km": 4.33,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_81|noida_sector_143": {
+"stations": 5,
+"km": 5.43,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_81|noida_sector_144": {
+"stations": 6,
+"km": 6.82,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_81|noida_sector_145": {
+"stations": 7,
+"km": 8.03,
+"fare": 30,
+"sunday": 20
+},
+"noida_sector_81|noida_sector_146": {
+"stations": 8,
+"km": 9.76,
+"fare": 30,
+"sunday": 20
+},
+"noida_sector_81|noida_sector_147": {
+"stations": 9,
+"km": 11.26,
+"fare": 30,
+"sunday": 20
+},
+"noida_sector_81|noida_sector_148": {
+"stations": 10,
+"km": 12.88,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_81|knowledge_park_2": {
+"stations": 11,
+"km": 15.85,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_81|pari_chowk": {
+"stations": 12,
+"km": 16.95,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_81|alpha_1": {
+"stations": 13,
+"km": 18.07,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_81|delta_1": {
+"stations": 14,
+"km": 19.59,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_81|gnida_office": {
+"stations": 15,
+"km": 20.86,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_81|depot_greater_noida": {
+"stations": 16,
+"km": 21.72,
+"fare": 40,
+"sunday": 30
+},
+"nsez|noida_sector_83": {
+"stations": 1,
+"km": 0.0,
+"fare": 10,
+"sunday": 10
+},
+"nsez|noida_sector_137": {
+"stations": 2,
+"km": 1.46,
+"fare": 15,
+"sunday": 10
+},
+"nsez|noida_sector_142": {
+"stations": 3,
+"km": 3.14,
+"fare": 20,
+"sunday": 15
+},
+"nsez|noida_sector_143": {
+"stations": 4,
+"km": 4.24,
+"fare": 20,
+"sunday": 15
+},
+"nsez|noida_sector_144": {
+"stations": 5,
+"km": 5.63,
+"fare": 20,
+"sunday": 15
+},
+"nsez|noida_sector_145": {
+"stations": 6,
+"km": 6.84,
+"fare": 20,
+"sunday": 15
+},
+"nsez|noida_sector_146": {
+"stations": 7,
+"km": 8.57,
+"fare": 30,
+"sunday": 20
+},
+"nsez|noida_sector_147": {
+"stations": 8,
+"km": 10.07,
+"fare": 30,
+"sunday": 20
+},
+"nsez|noida_sector_148": {
+"stations": 9,
+"km": 11.69,
+"fare": 30,
+"sunday": 20
+},
+"nsez|knowledge_park_2": {
+"stations": 10,
+"km": 14.66,
+"fare": 40,
+"sunday": 30
+},
+"nsez|pari_chowk": {
+"stations": 11,
+"km": 15.76,
+"fare": 40,
+"sunday": 30
+},
+"nsez|alpha_1": {
+"stations": 12,
+"km": 16.88,
+"fare": 40,
+"sunday": 30
+},
+"nsez|delta_1": {
+"stations": 13,
+"km": 18.4,
+"fare": 40,
+"sunday": 30
+},
+"nsez|gnida_office": {
+"stations": 14,
+"km": 19.67,
+"fare": 40,
+"sunday": 30
+},
+"nsez|depot_greater_noida": {
+"stations": 15,
+"km": 20.53,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_83|noida_sector_137": {
+"stations": 1,
+"km": 1.46,
+"fare": 10,
+"sunday": 10
+},
+"noida_sector_83|noida_sector_142": {
+"stations": 2,
+"km": 3.14,
+"fare": 15,
+"sunday": 10
+},
+"noida_sector_83|noida_sector_143": {
+"stations": 3,
+"km": 4.24,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_83|noida_sector_144": {
+"stations": 4,
+"km": 5.63,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_83|noida_sector_145": {
+"stations": 5,
+"km": 6.84,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_83|noida_sector_146": {
+"stations": 6,
+"km": 8.57,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_83|noida_sector_147": {
+"stations": 7,
+"km": 10.07,
+"fare": 30,
+"sunday": 20
+},
+"noida_sector_83|noida_sector_148": {
+"stations": 8,
+"km": 11.69,
+"fare": 30,
+"sunday": 20
+},
+"noida_sector_83|knowledge_park_2": {
+"stations": 9,
+"km": 14.66,
+"fare": 30,
+"sunday": 20
+},
+"noida_sector_83|pari_chowk": {
+"stations": 10,
+"km": 15.76,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_83|alpha_1": {
+"stations": 11,
+"km": 16.88,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_83|delta_1": {
+"stations": 12,
+"km": 18.4,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_83|gnida_office": {
+"stations": 13,
+"km": 19.67,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_83|depot_greater_noida": {
+"stations": 14,
+"km": 20.53,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_137|noida_sector_142": {
+"stations": 1,
+"km": 1.68,
+"fare": 10,
+"sunday": 10
+},
+"noida_sector_137|noida_sector_143": {
+"stations": 2,
+"km": 2.78,
+"fare": 15,
+"sunday": 10
+},
+"noida_sector_137|noida_sector_144": {
+"stations": 3,
+"km": 4.17,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_137|noida_sector_145": {
+"stations": 4,
+"km": 5.38,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_137|noida_sector_146": {
+"stations": 5,
+"km": 7.11,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_137|noida_sector_147": {
+"stations": 6,
+"km": 8.61,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_137|noida_sector_148": {
+"stations": 7,
+"km": 10.23,
+"fare": 30,
+"sunday": 20
+},
+"noida_sector_137|knowledge_park_2": {
+"stations": 8,
+"km": 13.2,
+"fare": 30,
+"sunday": 20
+},
+"noida_sector_137|pari_chowk": {
+"stations": 9,
+"km": 14.3,
+"fare": 30,
+"sunday": 20
+},
+"noida_sector_137|alpha_1": {
+"stations": 10,
+"km": 15.42,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_137|delta_1": {
+"stations": 11,
+"km": 16.94,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_137|gnida_office": {
+"stations": 12,
+"km": 18.21,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_137|depot_greater_noida": {
+"stations": 13,
+"km": 19.07,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_142|noida_sector_143": {
+"stations": 1,
+"km": 1.1,
+"fare": 10,
+"sunday": 10
+},
+"noida_sector_142|noida_sector_144": {
+"stations": 2,
+"km": 2.49,
+"fare": 15,
+"sunday": 10
+},
+"noida_sector_142|noida_sector_145": {
+"stations": 3,
+"km": 3.7,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_142|noida_sector_146": {
+"stations": 4,
+"km": 5.43,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_142|noida_sector_147": {
+"stations": 5,
+"km": 6.93,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_142|noida_sector_148": {
+"stations": 6,
+"km": 8.55,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_142|knowledge_park_2": {
+"stations": 7,
+"km": 11.52,
+"fare": 30,
+"sunday": 20
+},
+"noida_sector_142|pari_chowk": {
+"stations": 8,
+"km": 12.62,
+"fare": 30,
+"sunday": 20
+},
+"noida_sector_142|alpha_1": {
+"stations": 9,
+"km": 13.74,
+"fare": 30,
+"sunday": 20
+},
+"noida_sector_142|delta_1": {
+"stations": 10,
+"km": 15.26,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_142|gnida_office": {
+"stations": 11,
+"km": 16.53,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_142|depot_greater_noida": {
+"stations": 12,
+"km": 17.39,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_143|noida_sector_144": {
+"stations": 1,
+"km": 1.39,
+"fare": 10,
+"sunday": 10
+},
+"noida_sector_143|noida_sector_145": {
+"stations": 2,
+"km": 2.6,
+"fare": 15,
+"sunday": 10
+},
+"noida_sector_143|noida_sector_146": {
+"stations": 3,
+"km": 4.33,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_143|noida_sector_147": {
+"stations": 4,
+"km": 5.83,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_143|noida_sector_148": {
+"stations": 5,
+"km": 7.45,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_143|knowledge_park_2": {
+"stations": 6,
+"km": 10.42,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_143|pari_chowk": {
+"stations": 7,
+"km": 11.52,
+"fare": 30,
+"sunday": 20
+},
+"noida_sector_143|alpha_1": {
+"stations": 8,
+"km": 12.64,
+"fare": 30,
+"sunday": 20
+},
+"noida_sector_143|delta_1": {
+"stations": 9,
+"km": 14.16,
+"fare": 30,
+"sunday": 20
+},
+"noida_sector_143|gnida_office": {
+"stations": 10,
+"km": 15.43,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_143|depot_greater_noida": {
+"stations": 11,
+"km": 16.29,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_144|noida_sector_145": {
+"stations": 1,
+"km": 1.21,
+"fare": 10,
+"sunday": 10
+},
+"noida_sector_144|noida_sector_146": {
+"stations": 2,
+"km": 2.94,
+"fare": 15,
+"sunday": 10
+},
+"noida_sector_144|noida_sector_147": {
+"stations": 3,
+"km": 4.44,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_144|noida_sector_148": {
+"stations": 4,
+"km": 6.06,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_144|knowledge_park_2": {
+"stations": 5,
+"km": 9.03,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_144|pari_chowk": {
+"stations": 6,
+"km": 10.13,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_144|alpha_1": {
+"stations": 7,
+"km": 11.25,
+"fare": 30,
+"sunday": 20
+},
+"noida_sector_144|delta_1": {
+"stations": 8,
+"km": 12.77,
+"fare": 30,
+"sunday": 20
+},
+"noida_sector_144|gnida_office": {
+"stations": 9,
+"km": 14.04,
+"fare": 30,
+"sunday": 20
+},
+"noida_sector_144|depot_greater_noida": {
+"stations": 10,
+"km": 14.9,
+"fare": 40,
+"sunday": 30
+},
+"noida_sector_145|noida_sector_146": {
+"stations": 1,
+"km": 1.73,
+"fare": 10,
+"sunday": 10
+},
+"noida_sector_145|noida_sector_147": {
+"stations": 2,
+"km": 3.23,
+"fare": 15,
+"sunday": 10
+},
+"noida_sector_145|noida_sector_148": {
+"stations": 3,
+"km": 4.85,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_145|knowledge_park_2": {
+"stations": 4,
+"km": 7.82,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_145|pari_chowk": {
+"stations": 5,
+"km": 8.92,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_145|alpha_1": {
+"stations": 6,
+"km": 10.04,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_145|delta_1": {
+"stations": 7,
+"km": 11.56,
+"fare": 30,
+"sunday": 20
+},
+"noida_sector_145|gnida_office": {
+"stations": 8,
+"km": 12.83,
+"fare": 30,
+"sunday": 20
+},
+"noida_sector_145|depot_greater_noida": {
+"stations": 9,
+"km": 13.69,
+"fare": 30,
+"sunday": 20
+},
+"noida_sector_146|noida_sector_147": {
+"stations": 1,
+"km": 1.5,
+"fare": 10,
+"sunday": 10
+},
+"noida_sector_146|noida_sector_148": {
+"stations": 2,
+"km": 3.12,
+"fare": 15,
+"sunday": 10
+},
+"noida_sector_146|knowledge_park_2": {
+"stations": 3,
+"km": 6.09,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_146|pari_chowk": {
+"stations": 4,
+"km": 7.19,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_146|alpha_1": {
+"stations": 5,
+"km": 8.31,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_146|delta_1": {
+"stations": 6,
+"km": 9.83,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_146|gnida_office": {
+"stations": 7,
+"km": 11.1,
+"fare": 30,
+"sunday": 20
+},
+"noida_sector_146|depot_greater_noida": {
+"stations": 8,
+"km": 11.96,
+"fare": 30,
+"sunday": 20
+},
+"noida_sector_147|noida_sector_148": {
+"stations": 1,
+"km": 1.62,
+"fare": 10,
+"sunday": 10
+},
+"noida_sector_147|knowledge_park_2": {
+"stations": 2,
+"km": 4.59,
+"fare": 15,
+"sunday": 10
+},
+"noida_sector_147|pari_chowk": {
+"stations": 3,
+"km": 5.69,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_147|alpha_1": {
+"stations": 4,
+"km": 6.81,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_147|delta_1": {
+"stations": 5,
+"km": 8.33,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_147|gnida_office": {
+"stations": 6,
+"km": 9.6,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_147|depot_greater_noida": {
+"stations": 7,
+"km": 10.46,
+"fare": 30,
+"sunday": 20
+},
+"noida_sector_148|knowledge_park_2": {
+"stations": 1,
+"km": 2.97,
+"fare": 10,
+"sunday": 10
+},
+"noida_sector_148|pari_chowk": {
+"stations": 2,
+"km": 4.07,
+"fare": 15,
+"sunday": 10
+},
+"noida_sector_148|alpha_1": {
+"stations": 3,
+"km": 5.19,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_148|delta_1": {
+"stations": 4,
+"km": 6.71,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_148|gnida_office": {
+"stations": 5,
+"km": 7.98,
+"fare": 20,
+"sunday": 15
+},
+"noida_sector_148|depot_greater_noida": {
+"stations": 6,
+"km": 8.84,
+"fare": 20,
+"sunday": 15
+},
+"knowledge_park_2|pari_chowk": {
+"stations": 1,
+"km": 1.1,
+"fare": 10,
+"sunday": 10
+},
+"knowledge_park_2|alpha_1": {
+"stations": 2,
+"km": 2.22,
+"fare": 15,
+"sunday": 10
+},
+"knowledge_park_2|delta_1": {
+"stations": 3,
+"km": 3.74,
+"fare": 20,
+"sunday": 15
+},
+"knowledge_park_2|gnida_office": {
+"stations": 4,
+"km": 5.01,
+"fare": 20,
+"sunday": 15
+},
+"knowledge_park_2|depot_greater_noida": {
+"stations": 5,
+"km": 5.87,
+"fare": 20,
+"sunday": 15
+},
+"pari_chowk|alpha_1": {
+"stations": 1,
+"km": 1.12,
+"fare": 10,
+"sunday": 10
+},
+"pari_chowk|delta_1": {
+"stations": 2,
+"km": 2.64,
+"fare": 15,
+"sunday": 10
+},
+"pari_chowk|gnida_office": {
+"stations": 3,
+"km": 3.91,
+"fare": 20,
+"sunday": 15
+},
+"pari_chowk|depot_greater_noida": {
+"stations": 4,
+"km": 4.77,
+"fare": 20,
+"sunday": 15
+},
+"alpha_1|delta_1": {
+"stations": 1,
+"km": 1.52,
+"fare": 10,
+"sunday": 10
+},
+"alpha_1|gnida_office": {
+"stations": 2,
+"km": 2.79,
+"fare": 15,
+"sunday": 10
+},
+"alpha_1|depot_greater_noida": {
+"stations": 3,
+"km": 3.65,
+"fare": 20,
+"sunday": 15
+},
+"delta_1|gnida_office": {
+"stations": 1,
+"km": 1.27,
+"fare": 10,
+"sunday": 10
+},
+"delta_1|depot_greater_noida": {
+"stations": 2,
+"km": 2.13,
+"fare": 15,
+"sunday": 10
+},
+"gnida_office|depot_greater_noida": {
+"stations": 1,
+"km": 0.86,
+"fare": 10,
+"sunday": 10
+}
+}
+}

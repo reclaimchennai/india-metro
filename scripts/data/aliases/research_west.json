@@ -1,0 +1,325 @@
+{
+ "mumbai": {
+  "csmt": [
+   {
+    "alias": "CST",
+    "kind": "former",
+    "source": "https://www.mumbailive.com/en/transport/11-mumbai-metro-3-stations-get-new-names-as-phase-1-operations-to-commence-soon-85868"
+   }
+  ],
+  "jagannath_shankar_sheth": [
+   {
+    "alias": "Jagannath Shankarshet",
+    "kind": "spelling",
+    "source": "https://www.freepressjournal.in/mumbai/mumbai-union-ministry-approves-renaming-of-metro-3-stations-to-enhance-local-relevance"
+   }
+  ],
+  "shitaladevi_mandir": [
+   {
+    "alias": "Shitaladevi Temple",
+    "kind": "former",
+    "source": "https://www.mumbailive.com/en/transport/11-mumbai-metro-3-stations-get-new-names-as-phase-1-operations-to-commence-soon-85868"
+   },
+   {
+    "alias": "Shitala Devi Mandir",
+    "kind": "spelling",
+    "source": "https://www.mumbailive.com/en/transport/11-mumbai-metro-3-stations-get-new-names-as-phase-1-operations-to-commence-soon-85868"
+   },
+   {
+    "alias": "Sitladevi",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Aqua_Line_(Mumbai_Metro)"
+   }
+  ],
+  "bandra_colony": [
+   {
+    "alias": "Vidyanagari",
+    "kind": "former",
+    "source": "https://en.wikipedia.org/wiki/Bandra_Colony_metro_station"
+   }
+  ],
+  "csmia_t2": [
+   {
+    "alias": "International Airport",
+    "kind": "former",
+    "source": "https://www.mumbailive.com/en/transport/11-mumbai-metro-3-stations-get-new-names-as-phase-1-operations-to-commence-soon-85868"
+   }
+  ],
+  "asalpha": [
+   {
+    "alias": "Subhash Nagar",
+    "kind": "former",
+    "source": "https://en.wikipedia.org/wiki/Asalpha_metro_station"
+   }
+  ],
+  "anand_nagar": [
+   {
+    "alias": "Upper Dahisar",
+    "kind": "former",
+    "source": "https://en.wikipedia.org/wiki/Anand_Nagar_metro_station_(Mumbai)"
+   }
+  ],
+  "kandarpada": [
+   {
+    "alias": "Rushi Sankul",
+    "kind": "former",
+    "source": "https://themetrorailguy.com/2020/06/02/mmrda-publishes-mumbai-metro-yellow-line-2as-station-names/"
+   }
+  ],
+  "borivali_west": [
+   {
+    "alias": "Don Bosco",
+    "kind": "former",
+    "source": "https://themetrorailguy.com/2020/06/02/mmrda-publishes-mumbai-metro-yellow-line-2as-station-names/"
+   }
+  ],
+  "shimpoli": [
+   {
+    "alias": "Pahadi Eksar",
+    "kind": "former",
+    "source": "https://en.wikipedia.org/wiki/Shimpoli_metro_station"
+   },
+   {
+    "alias": "Shimpawali",
+    "kind": "former",
+    "source": "https://themetrorailguy.com/2020/06/02/mmrda-publishes-mumbai-metro-yellow-line-2as-station-names/"
+   }
+  ],
+  "kandivali_west": [
+   {
+    "alias": "Mahavir Nagar",
+    "kind": "former",
+    "source": "https://themetrorailguy.com/2020/06/02/mmrda-publishes-mumbai-metro-yellow-line-2as-station-names/"
+   },
+   {
+    "alias": "Kandivli West",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Kandivli_West_metro_station"
+   }
+  ],
+  "dahanukarwadi": [
+   {
+    "alias": "Kamraj Nagar",
+    "kind": "former",
+    "source": "https://themetrorailguy.com/2020/06/02/mmrda-publishes-mumbai-metro-yellow-line-2as-station-names/"
+   },
+   {
+    "alias": "Dhanukarwadi",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Yellow_Line_(Mumbai_Metro)"
+   }
+  ],
+  "valnai_meeth_chowky": [
+   {
+    "alias": "Charkop",
+    "kind": "former",
+    "source": "https://themetrorailguy.com/2020/06/02/mmrda-publishes-mumbai-metro-yellow-line-2as-station-names/"
+   }
+  ],
+  "lower_malad": [
+   {
+    "alias": "Kasturi Park",
+    "kind": "former",
+    "source": "https://themetrorailguy.com/2020/06/02/mmrda-publishes-mumbai-metro-yellow-line-2as-station-names/"
+   }
+  ],
+  "bangur_nagar": [
+   {
+    "alias": "Pahadi Goregaon",
+    "kind": "former",
+    "source": "https://en.wikipedia.org/wiki/Bangur_Nagar_metro_station"
+   }
+  ],
+  "lower_oshiwara": [
+   {
+    "alias": "Shastri Nagar",
+    "kind": "former",
+    "source": "https://themetrorailguy.com/2020/06/02/mmrda-publishes-mumbai-metro-yellow-line-2as-station-names/"
+   }
+  ],
+  "poisar": [
+   {
+    "alias": "Mahindra & Mahindra",
+    "kind": "former",
+    "source": "https://themetrorailguy.com/2020/06/01/mmrda-publishes-mumbai-metro-red-line-7s-station-names/"
+   }
+  ],
+  "akurli": [
+   {
+    "alias": "Bandongri",
+    "kind": "former",
+    "source": "https://themetrorailguy.com/2020/06/01/mmrda-publishes-mumbai-metro-red-line-7s-station-names/"
+   }
+  ],
+  "kurar": [
+   {
+    "alias": "Pushpa Park",
+    "kind": "former",
+    "source": "https://themetrorailguy.com/2020/06/01/mmrda-publishes-mumbai-metro-red-line-7s-station-names/"
+   }
+  ],
+  "dindoshi": [
+   {
+    "alias": "Pathanwadi",
+    "kind": "former",
+    "source": "https://themetrorailguy.com/2020/06/01/mmrda-publishes-mumbai-metro-red-line-7s-station-names/"
+   }
+  ],
+  "goregaon_east": [
+   {
+    "alias": "Mahanand",
+    "kind": "former",
+    "source": "https://themetrorailguy.com/2020/06/01/mmrda-publishes-mumbai-metro-red-line-7s-station-names/"
+   }
+  ],
+  "mogra": [
+   {
+    "alias": "Shankarwadi",
+    "kind": "former",
+    "source": "https://themetrorailguy.com/2020/06/01/mmrda-publishes-mumbai-metro-red-line-7s-station-names/"
+   }
+  ],
+  "shahid_bhagat_singh_garden": [
+   {
+    "alias": "Shaheed Bhagat Singh Garden",
+    "kind": "spelling",
+    "source": "https://themetrorailguy.com/mumbai-metro-red-line-info-route-maps-fares-tenders-updates/"
+   }
+  ],
+  "dombivli_midc": [
+   {
+    "alias": "Dombivali MIDC",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/List_of_Mumbai_Metro_stations"
+   }
+  ],
+  "nilje_gaon": [
+   {
+    "alias": "Nilaje Gaon",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/List_of_Mumbai_Metro_stations"
+   }
+  ],
+  "rajnoli_village": [
+   {
+    "alias": "Rajnouli Village",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/List_of_Mumbai_Metro_stations"
+   }
+  ],
+  "kapurbawdi": [
+   {
+    "alias": "Kapurbawadi",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Orange_Line_(Mumbai_Metro)"
+   }
+  ],
+  "kasarvadavali": [
+   {
+    "alias": "Kasarvadavli",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Green_Line_(Mumbai_Metro)"
+   }
+  ],
+  "girgaon": [
+   {
+    "alias": "Girgaum",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Aqua_Line_(Mumbai_Metro)"
+   }
+  ],
+  "panchanand": [
+   {
+    "alias": "Panchnand",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Line_1_(Navi_Mumbai_Metro)"
+   }
+  ],
+  "chakala": [
+   {
+    "alias": "JB Nagar",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Chakala_(J._B._Nagar)_metro_station"
+   }
+  ],
+  "mandapeshwar": [
+   {
+    "alias": "IC Colony",
+    "kind": "spelling",
+    "source": "https://themetrorailguy.com/2020/06/02/mmrda-publishes-mumbai-metro-yellow-line-2as-station-names/"
+   }
+  ]
+ },
+ "pune": {
+  "mangalwar_peth": [
+   {
+    "alias": "RTO Pune",
+    "kind": "official",
+    "source": "https://en.wikipedia.org/wiki/RTO_Pune_metro_station"
+   },
+   {
+    "alias": "RTO",
+    "kind": "nickname",
+    "source": "https://www.freepressjournal.in/amp/pune/bhosari-to-nashik-phata-budhwar-peth-to-kasba-peth-mangalwar-peth-to-rto-pune-metro-station-names-to-change-in-next-10-15-days"
+   }
+  ],
+  "chandani_chowk": [
+   {
+    "alias": "Chandni Chowk",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/List_of_Pune_Metro_stations"
+   }
+  ],
+  "vitthalwadi": [
+   {
+    "alias": "Vithalwadi",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/List_of_Pune_Metro_stations"
+   }
+  ],
+  "tulja_bhavani_nagar": [
+   {
+    "alias": "Tulaja Bhavani Nagar",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Aqua_Line_(Pune_Metro)"
+   }
+  ],
+  "bhosalenagar_rbi": [
+   {
+    "alias": "Bhosale Nagar",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/List_of_Pune_Metro_stations"
+   }
+  ],
+  "yerwada": [
+   {
+    "alias": "Yerawada",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Yerwada_metro_station"
+   }
+  ]
+ },
+ "nagpur": {
+  "ujjwal_nagar": [
+   {
+    "alias": "Somalwada",
+    "kind": "nickname",
+    "source": "https://en.wikipedia.org/wiki/Ujjwal_Nagar_metro_station"
+   }
+  ],
+  "khapri": [
+   {
+    "alias": "Khapari",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Khapri_metro_station"
+   }
+  ],
+  "sitabuldi": [
+   {
+    "alias": "Sitaburdi",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Sitabuldi_metro_station"
+   }
+  ]
+ }
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The web app's tokens (src/styles.css) -->
+    <color name="ink">#17181A</color>
+    <color name="paper">#F4F2EC</color>
+    <color name="danger">#D33F2E</color>
+</resources>

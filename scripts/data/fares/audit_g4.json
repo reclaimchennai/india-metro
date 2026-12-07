@@ -1,0 +1,1273 @@
+{
+ "lucknow": {
+  "fares": {
+   "mode": "stations",
+   "slabs": [
+    {
+     "upTo": 1,
+     "fare": 10
+    },
+    {
+     "upTo": 2,
+     "fare": 15
+    },
+    {
+     "upTo": 6,
+     "fare": 20
+    },
+    {
+     "upTo": 9,
+     "fare": 30
+    },
+    {
+     "upTo": 13,
+     "fare": 40
+    },
+    {
+     "upTo": 17,
+     "fare": 50
+    },
+    {
+     "upTo": 999,
+     "fare": 60
+    }
+   ],
+   "card": {
+    "discount": 0.1,
+    "media": "NCMC (launched on Lucknow Metro 21 Jul 2026, replaces GoSmart; GoSmart still valid until exchanged)",
+    "notes": "10% per journey on GoSmart per UPMRC FAQ/Save-while-you-travel; 10% on NCMC per news (ThePrint) — the UPMRC NCMC press release itself does not state a %."
+   },
+   "effective": null,
+   "matrix": null,
+   "matrixSource": {
+    "url": "https://portal.upmetrorail.com/en/api/v2/travel_distance_time_fare/{cityId}/{fromCode}/{toCode}/",
+    "method": "GET, no credentials. cityId 1 (Lucknow). Station codes: GET https://portal.upmetrorail.com/en/api/v2/stations_by_keyword/1/<letter>/ (paged 10; query A..Z to collect all), fields id, st_code, st_name.",
+    "notes": "All 210 station pairs of the open section fetched 2026-10-11; weekday_fare equals the station-count slabs exactly for every pair. 'stations' in the response counts both ends (stations travelled + 1). weekend_fare returns 0 and total_time 0:00:00 (unpopulated) for Lucknow/Kanpur. Sample: GET .../travel_distance_time_fare/1/CCAP/CHBG/ -> {\"stations\":10,\"from\":\"CCS AIRPORT\",\"to\":\"CHARBAGH\",\"total_time\":\"0:00:00\",\"weekday_fare\":30,\"weekend_fare\":0,\"route\":[{\"line\":\"#f5d618\",\"line_no\":2,\"path\":[{\"name\":\"CCS AIRPORT\",\"status\":\"\"},...],\"path_time\":\"0:00:00\",\"map-path\":[\"CCAP-AMSM\",...]}]}"
+   },
+   "sources": [
+    "https://portal.upmetrorail.com/en/api/v2/travel_distance_time_fare/1/CCAP/CHBG/",
+    "https://portal.upmetrorail.com/en/api/v2/pages/1/faqs/",
+    "https://portal.upmetrorail.com/en/api/v2/pages/save-while-you-travel/",
+    "https://portal.upmetrorail.com/en/api/v2/pressrelease/ (21 Jul 2026 NCMC launch; 16 Feb 2026 QR ticketing)",
+    "https://theprint.in/india/lucknow-metro-opens-30-day-exchange-window-for-gosmart-card-holders-to-switch-to-ncmc/3017660/"
+   ]
+  },
+  "lines": {
+   "red": {
+    "first": {
+     "ccs_airport": {
+      "weekday": "06:00",
+      "saturday": "06:00",
+      "sunday": "06:00"
+     },
+     "munshipulia": {
+      "weekday": "06:00",
+      "saturday": "06:00",
+      "sunday": "06:00"
+     }
+    },
+    "last": {
+     "ccs_airport": {
+      "weekday": "22:30",
+      "saturday": "22:30",
+      "sunday": "22:30"
+     },
+     "munshipulia": {
+      "weekday": "22:30",
+      "saturday": "22:30",
+      "sunday": "22:30"
+     }
+    },
+    "bands": {
+     "weekday": [],
+     "saturday": [],
+     "sunday": []
+    },
+    "departures": null,
+    "offsets": null,
+    "effective": "2024-07-15",
+    "sources": [
+     "https://portal.upmetrorail.com/en/api/v2/pages/1/faqs/",
+     "https://www.amarujala.com/lucknow/lucknow-metro-timings-of-lucknow-metro-changed-from-today-now-services-will-continue-till-this-time-in-the-n-2024-07-15"
+    ]
+   }
+  },
+  "diff": [
+   "red.service.last: 22:00 -> 22:30 (last departures from Munshipulia and CCS/Amausi Airport at 22:30 since 15 Jul 2024; official UPMRC Lucknow FAQ: 'operate from 6:00 AM to 10:30 PM').",
+   "fares: slabs verified correct against the official UPMRC fare API for all 210 pairs; cardDiscount 0.1 correct.",
+   "headway peak 6 / offPeak 10: no official 2026 headway found (Wikipedia ~5 min; third-party planners 5.5 min peak) — unverified, leave or set peak 5–6."
+  ],
+  "notes": "No official published timetable/headway bands; first train 06:00 per official FAQ (not terminal-specific). The UPMRC station_detail API has a first_last_train field but it is empty for all terminals."
+ },
+ "kanpur": {
+  "fares": {
+   "mode": "stations",
+   "slabs": [
+    {
+     "upTo": 1,
+     "fare": 10
+    },
+    {
+     "upTo": 2,
+     "fare": 15
+    },
+    {
+     "upTo": 6,
+     "fare": 20
+    },
+    {
+     "upTo": 9,
+     "fare": 30
+    },
+    {
+     "upTo": 13,
+     "fare": 40
+    },
+    {
+     "upTo": 17,
+     "fare": 50
+    },
+    {
+     "upTo": 999,
+     "fare": 60
+    }
+   ],
+   "card": {
+    "discount": 0.05,
+    "media": "NCMC (Kanpur Metro GoSmart/NCMC)",
+    "notes": "Official UPMRC 'Save While You Travel' page (Kanpur) says flat 5% with NCMC; the Kanpur FAQ (template text) says 10%; a non-official summary says 10%. Conflict unresolved — 5% is the specific Kanpur statement."
+   },
+   "effective": null,
+   "matrix": null,
+   "matrixSource": {
+    "url": "https://portal.upmetrorail.com/en/api/v2/travel_distance_time_fare/{cityId}/{fromCode}/{toCode}/",
+    "method": "GET, no credentials. cityId 2 (Kanpur). Station codes: GET https://portal.upmetrorail.com/en/api/v2/stations_by_keyword/2/<letter>/ (paged 10; query A..Z to collect all), fields id, st_code, st_name.",
+    "notes": "All 91 station pairs of the open section fetched 2026-10-11; weekday_fare equals the station-count slabs exactly for every pair. 'stations' in the response counts both ends (stations travelled + 1). weekend_fare returns 0 and total_time 0:00:00 (unpopulated) for Lucknow/Kanpur. Sample: GET .../travel_distance_time_fare/1/CCAP/CHBG/ -> {\"stations\":10,\"from\":\"CCS AIRPORT\",\"to\":\"CHARBAGH\",\"total_time\":\"0:00:00\",\"weekday_fare\":30,\"weekend_fare\":0,\"route\":[{\"line\":\"#f5d618\",\"line_no\":2,\"path\":[{\"name\":\"CCS AIRPORT\",\"status\":\"\"},...],\"path_time\":\"0:00:00\",\"map-path\":[\"CCAP-AMSM\",...]}]}"
+   },
+   "sources": [
+    "https://portal.upmetrorail.com/en/api/v2/travel_distance_time_fare/2/IITK/KNCM/",
+    "https://portal.upmetrorail.com/en/api/v2/pages/2/save-while-you-travel/",
+    "https://portal.upmetrorail.com/en/api/v2/pages/2/faqs/"
+   ]
+  },
+  "lines": {
+   "orange": {
+    "first": {
+     "iit_kanpur": {
+      "weekday": "06:00",
+      "saturday": "06:00",
+      "sunday": "06:00"
+     },
+     "kanpur_central": {
+      "weekday": "06:00",
+      "saturday": "06:00",
+      "sunday": "06:00"
+     }
+    },
+    "last": {
+     "iit_kanpur": {
+      "weekday": "22:00",
+      "saturday": "22:00",
+      "sunday": "22:00"
+     },
+     "kanpur_central": {
+      "weekday": "22:00",
+      "saturday": "22:00",
+      "sunday": "22:00"
+     }
+    },
+    "bands": {
+     "weekday": [],
+     "saturday": [],
+     "sunday": []
+    },
+    "departures": null,
+    "offsets": null,
+    "effective": null,
+    "sources": [
+     "https://portal.upmetrorail.com/en/api/v2/pages/2/faqs/",
+     "https://www.amarujala.com/uttar-pradesh/kanpur/kanpur-metro-operation-between-motijheel-and-central-station-gets-green-signal-2025-04-10",
+     "https://iitk.ac.in/ooa/events/2026-27/ICTMBM-2026/logistics.php"
+    ]
+   }
+  },
+  "diff": [
+   "fares.cardDiscount: 0.10 -> 0.05 per UPMRC Kanpur 'Save While You Travel' page (conflicting 10% in FAQ; verify).",
+   "fares slabs verified correct via official API (91 pairs, IIT Kanpur–Kanpur Central 13 stations = ₹40). Naubasta still not in the API station list on 2026-10-11 (14 stations only), consistent with the app's 'construction' status.",
+   "orange.headway peak 7 / offPeak 10: likely too optimistic for the through IIT–Kanpur Central service — Amar Ujala (10 Apr 2025, extension opening) and IIT Kanpur logistics page (2026–27) say a train about every 15 min; IIT–Moti Jheel part earlier ran 5–6 min. Unverified."
+  ],
+  "notes": "Service 06:00–22:00 from official FAQ only; no official headway table found."
+ },
+ "agra": {
+  "fares": {
+   "mode": "stations",
+   "slabs": [
+    {
+     "upTo": 1,
+     "fare": 10
+    },
+    {
+     "upTo": 2,
+     "fare": 15
+    },
+    {
+     "upTo": 6,
+     "fare": 20
+    },
+    {
+     "upTo": 9,
+     "fare": 30
+    },
+    {
+     "upTo": 13,
+     "fare": 40
+    },
+    {
+     "upTo": 17,
+     "fare": 50
+    },
+    {
+     "upTo": 999,
+     "fare": 60
+    }
+   ],
+   "card": {
+    "discount": 0.1,
+    "media": "NCMC / RuPay On-the-Go",
+    "notes": "NPCI press release (2025): 10% discount applied at tap-out on Agra Metro; UPMRC Agra 'Save While You Travel' page lists no card discount (QR only)."
+   },
+   "effective": null,
+   "matrix": null,
+   "matrixSource": {
+    "url": "https://portal.upmetrorail.com/en/api/v2/travel_distance_time_fare/{cityId}/{fromCode}/{toCode}/",
+    "method": "GET, no credentials. cityId 3 (Agra). Station codes: GET https://portal.upmetrorail.com/en/api/v2/stations_by_keyword/3/<letter>/ (paged 10; query A..Z to collect all), fields id, st_code, st_name.",
+    "notes": "All 15 station pairs of the open section fetched 2026-10-11; weekday_fare equals the station-count slabs exactly for every pair. 'stations' in the response counts both ends (stations travelled + 1). weekend_fare returns 0 and total_time 0:00:00 (unpopulated) for Lucknow/Kanpur. Sample: GET .../travel_distance_time_fare/1/CCAP/CHBG/ -> {\"stations\":10,\"from\":\"CCS AIRPORT\",\"to\":\"CHARBAGH\",\"total_time\":\"0:00:00\",\"weekday_fare\":30,\"weekend_fare\":0,\"route\":[{\"line\":\"#f5d618\",\"line_no\":2,\"path\":[{\"name\":\"CCS AIRPORT\",\"status\":\"\"},...],\"path_time\":\"0:00:00\",\"map-path\":[\"CCAP-AMSM\",...]}]}"
+   },
+   "sources": [
+    "https://portal.upmetrorail.com/en/api/v2/travel_distance_time_fare/3/TEGT/MKM/",
+    "https://www.npci.org.in/PDF/npci/press-releases/2025/NPCI-Press-release-NPCI-Partners-with-UPMRC-to-Launch-RuPay-On-The-Go-for-Seamless-Transit-in-Agra-Metro.pdf",
+    "https://portal.upmetrorail.com/en/api/v2/pages/3/save-while-you-travel/"
+   ]
+  },
+  "lines": {
+   "yellow": {
+    "first": {
+     "taj_east_gate": {
+      "weekday": "06:00",
+      "saturday": "06:00",
+      "sunday": "06:00"
+     },
+     "mankameshwar": {
+      "weekday": "06:00",
+      "saturday": "06:00",
+      "sunday": "06:00"
+     }
+    },
+    "last": {
+     "taj_east_gate": {
+      "weekday": "22:00",
+      "saturday": "22:00",
+      "sunday": "22:00"
+     },
+     "mankameshwar": {
+      "weekday": "22:00",
+      "saturday": "22:00",
+      "sunday": "22:00"
+     }
+    },
+    "bands": {
+     "weekday": [],
+     "saturday": [],
+     "sunday": []
+    },
+    "departures": null,
+    "offsets": null,
+    "effective": null,
+    "sources": [
+     "https://portal.upmetrorail.com/en/api/v2/pages/3/faqs/",
+     "https://news24online.com/india/agra-metro-to-get-5-new-stations-on-september-20-check-names-route-timings-and-fare/915883/"
+    ]
+   }
+  },
+  "diff": [
+   "No fare correction: slabs verified via official API (6 open stations, max ₹20). Mankameshwar–ISBT still absent from the API station list on 2026-10-11 (consistent with not open).",
+   "Station naming: official API lists the station between Taj Mahal and Mankameshwar as 'AGRA FORT' (code AFTM); UPMRC press releases also call it 'Dr. Ambedkar Chowk' — app uses dr_ambedkar_chowk, fine but consider alias 'Agra Fort'.",
+   "yellow.headway peak 8 / offPeak 10: unverified (third-party planner shows 5 min 48 s); service 06:00–22:00 consistent."
+  ],
+  "notes": "Official FAQ for Agra is a copy of the Lucknow FAQ (mentions 10:30 PM in one answer, 10 PM in another); news says 06:00–22:00."
+ },
+ "patna": {
+  "fares": {
+   "mode": "distance",
+   "slabs": [
+    {
+     "upTo": 3,
+     "fare": 15
+    },
+    {
+     "upTo": 999,
+     "fare": 30
+    }
+   ],
+   "card": null,
+   "effective": "2025-10-07",
+   "matrix": null,
+   "matrixSource": null,
+   "sources": [
+    "https://www.newkerala.com/news/a/patna-metro-expands-malahi-pakri-offering-faster-commute-310.htm",
+    "https://www.money9live.com/india/patna-metro-gets-green-signal-fare-for-1-kilometer-will-be-15rs-know-the-timings-of-the-metro-article-73925.html"
+   ]
+  },
+  "lines": {
+   "blue": {
+    "first": {
+     "patliputra_bus_terminal": {
+      "weekday": "08:00",
+      "saturday": "08:00",
+      "sunday": "08:00"
+     },
+     "malahi_pakri": {
+      "weekday": null,
+      "saturday": null,
+      "sunday": null
+     }
+    },
+    "last": {
+     "patliputra_bus_terminal": {
+      "weekday": "22:00",
+      "saturday": "22:00",
+      "sunday": "22:00"
+     },
+     "malahi_pakri": {
+      "weekday": null,
+      "saturday": null,
+      "sunday": null
+     }
+    },
+    "bands": {
+     "weekday": [
+      {
+       "from": "08:00",
+       "to": "22:00",
+       "every": 35
+      }
+     ],
+     "saturday": [
+      {
+       "from": "08:00",
+       "to": "22:00",
+       "every": 35
+      }
+     ],
+     "sunday": [
+      {
+       "from": "08:00",
+       "to": "22:00",
+       "every": 35
+      }
+     ]
+    },
+    "departures": null,
+    "offsets": {
+     "patliputra_bus_terminal": 0,
+     "malahi_pakri": 15
+    },
+    "effective": "2026-07-02",
+    "sources": [
+     "https://www.newkerala.com/news/a/patna-metro-expands-malahi-pakri-offering-faster-commute-310.htm",
+     "https://www.prabhatkhabar.com/state/bihar/patna/patna-metro-patna-metro-service-from-am-to-pm-one-round-will-be-completed-in-minutes"
+    ]
+   }
+  },
+  "diff": [
+   "No change found: ₹15/₹30 fares and 35-min interval (22 trips/day) match the latest news (IANS/NewKerala 2 Jul 2026). Nothing official newer was found."
+  ],
+  "notes": "NEWS ONLY — PMRCL website (pmrcl.bihar.gov.in) unreachable from here; no official timetable or fare chart found. 22 trips/day at 35-min intervals does not fill 08:00–22:00 (would be ~24 one-way trips with one rake), so hours may be shorter; 08:00–22:00 is from the Oct 2025 launch report. Fare boundary '3 km' is inferred from ISBT–Zero Mile ₹15 / ISBT–Bhootnath ₹30."
+ },
+ "jaipur": {
+  "fares": {
+   "mode": "stations",
+   "slabs": [
+    {
+     "upTo": 2,
+     "fare": 10
+    },
+    {
+     "upTo": 5,
+     "fare": 15
+    },
+    {
+     "upTo": 8,
+     "fare": 25
+    },
+    {
+     "upTo": 999,
+     "fare": 30
+    }
+   ],
+   "card": {
+    "discount": 0.1,
+    "media": "Smart Card SV-1 (card fares 9 / 13.50 / 22.50 / 27); group 21–100 people 10%; Tourist card 1-day ₹100+50 deposit, 3-day ₹200+50",
+    "notes": "No discount for same-station entry/exit."
+   },
+   "effective": "2025-01-31",
+   "matrix": {
+    "stations": [
+     "mansarovar",
+     "new_aatish_market",
+     "vivek_vihar",
+     "shyam_nagar",
+     "ram_nagar",
+     "civil_lines",
+     "railway_station",
+     "sindhi_camp",
+     "chandpole",
+     "chhoti_chaupar",
+     "badi_chaupar"
+    ],
+    "fares": [
+     [
+      10,
+      10,
+      10,
+      15,
+      15,
+      15,
+      25,
+      25,
+      25,
+      30,
+      30
+     ],
+     [
+      10,
+      10,
+      10,
+      10,
+      15,
+      15,
+      15,
+      25,
+      25,
+      25,
+      30
+     ],
+     [
+      10,
+      10,
+      10,
+      10,
+      10,
+      15,
+      15,
+      15,
+      25,
+      25,
+      25
+     ],
+     [
+      15,
+      10,
+      10,
+      10,
+      10,
+      10,
+      15,
+      15,
+      15,
+      25,
+      25
+     ],
+     [
+      15,
+      15,
+      10,
+      10,
+      10,
+      10,
+      10,
+      15,
+      15,
+      15,
+      25
+     ],
+     [
+      15,
+      15,
+      15,
+      10,
+      10,
+      10,
+      10,
+      10,
+      15,
+      15,
+      15
+     ],
+     [
+      25,
+      15,
+      15,
+      15,
+      10,
+      10,
+      10,
+      10,
+      10,
+      15,
+      15
+     ],
+     [
+      25,
+      25,
+      15,
+      15,
+      15,
+      10,
+      10,
+      10,
+      10,
+      10,
+      15
+     ],
+     [
+      25,
+      25,
+      25,
+      15,
+      15,
+      15,
+      10,
+      10,
+      10,
+      10,
+      10
+     ],
+     [
+      30,
+      25,
+      25,
+      25,
+      15,
+      15,
+      15,
+      10,
+      10,
+      10,
+      10
+     ],
+     [
+      30,
+      30,
+      25,
+      25,
+      25,
+      15,
+      15,
+      15,
+      10,
+      10,
+      10
+     ]
+    ]
+   },
+   "matrixSource": {
+    "url": "https://transport.rajasthan.gov.in/content/dam/transport/metro/Passenger%20Information/MetroFares/Notification%20of%20%20Fare%20Revision%20%20Effective%20from%2031.01.2025.pdf",
+    "method": "PDF notification No. F7(C-23)JMRC/Fare Matrix/2013 dated 30.01.2025, section 2.2 Standard Fare Matrix",
+    "notes": "Matrix equals the station-count slabs (0–2 ₹10, 3–5 ₹15, 6–8 ₹25, 9–10 ₹30); previous fares 6/12/18/22."
+   },
+   "sources": [
+    "https://transport.rajasthan.gov.in/content/dam/transport/metro/Passenger%20Information/MetroFares/Notification%20of%20%20Fare%20Revision%20%20Effective%20from%2031.01.2025.pdf",
+    "https://transport.rajasthan.gov.in/content/dam/transport/metro/Passenger%20Information/Types%20of%20Tickets/Jaipur%20Metro%20Fare%20Products-31.01.2025.pdf",
+    "https://transport.rajasthan.gov.in/content/transportportal/en/metro/PassengerInformation/MetroFares.html"
+   ]
+  },
+  "lines": {
+   "pink": {
+    "first": {
+     "mansarovar": {
+      "weekday": "05:20",
+      "saturday": "05:20",
+      "sunday": "05:20"
+     },
+     "badi_chaupar": {
+      "weekday": "05:20",
+      "saturday": "05:20",
+      "sunday": "05:20"
+     }
+    },
+    "last": {
+     "mansarovar": {
+      "weekday": "22:21",
+      "saturday": "22:21",
+      "sunday": "22:21"
+     },
+     "badi_chaupar": {
+      "weekday": "22:21",
+      "saturday": "22:21",
+      "sunday": "22:21"
+     }
+    },
+    "bands": {
+     "weekday": [
+      {
+       "from": "05:20",
+       "to": "05:59",
+       "every": 18
+      },
+      {
+       "from": "06:00",
+       "to": "21:50",
+       "every": 10
+      },
+      {
+       "from": "21:51",
+       "to": "22:21",
+       "every": 15
+      }
+     ],
+     "saturday": [
+      {
+       "from": "05:20",
+       "to": "05:59",
+       "every": 18
+      },
+      {
+       "from": "06:00",
+       "to": "21:50",
+       "every": 10
+      },
+      {
+       "from": "21:51",
+       "to": "22:21",
+       "every": 15
+      }
+     ],
+     "sunday": [
+      {
+       "from": "05:20",
+       "to": "05:59",
+       "every": 18
+      },
+      {
+       "from": "06:00",
+       "to": "21:50",
+       "every": 10
+      },
+      {
+       "from": "21:51",
+       "to": "22:21",
+       "every": 15
+      }
+     ]
+    },
+    "bandsFromBadiChaupar": [
+     {
+      "from": "05:20",
+      "to": "05:59",
+      "every": 20
+     },
+     {
+      "from": "06:00",
+      "to": "21:21",
+      "every": 10
+     },
+     {
+      "from": "21:21",
+      "to": "22:21",
+      "every": 15
+     }
+    ],
+    "departures": null,
+    "offsets": {
+     "mansarovar": 0,
+     "new_aatish_market": 3,
+     "vivek_vihar": 6,
+     "shyam_nagar": 8,
+     "ram_nagar": 10,
+     "civil_lines": 13,
+     "railway_station": 17,
+     "sindhi_camp": 21,
+     "chandpole": 24,
+     "chhoti_chaupar": 26,
+     "badi_chaupar": 28
+    },
+    "offsetsFromBadiChaupar": {
+     "badi_chaupar": 0,
+     "chhoti_chaupar": 2,
+     "chandpole": 5,
+     "sindhi_camp": 8,
+     "railway_station": 11,
+     "civil_lines": 15,
+     "ram_nagar": 18,
+     "shyam_nagar": 20,
+     "vivek_vihar": 22,
+     "new_aatish_market": 24,
+     "mansarovar": 28
+    },
+    "effective": "2023-08-24",
+    "sources": [
+     "https://transport.rajasthan.gov.in/content/dam/transport/metro/Passenger%20Information/Metro%20time%20Table/current%20time%20table.pdf",
+     "https://transport.rajasthan.gov.in/content/transportportal/en/metro/PassengerInformation/MetroTimeTable.html"
+    ]
+   }
+  },
+  "diff": [
+   "pink.service.first: 06:00 -> 05:20 (both terminals, all 7 days).",
+   "pink.service.last: 22:00 -> 22:21 (both terminals; arrives other end 22:49).",
+   "pink.headway: peak 10 / offPeak 15 -> 10 all day 06:00–21:50 (no off-peak thinning); 18–20 min 05:20–06:00 and 15–16 min after ~21:50. 101 trains each way per day, same on all 7 days.",
+   "pink run time: 26 min end-to-end in ATO hours (06:30–21:00), 28 min otherwise, first trains 34–35 min.",
+   "fares: slabs and 10% card discount correct (31.01.2025 notification)."
+  ],
+  "notes": "Timetable PDF 'current time table' is w.e.f. 24.08.2023; JMRC page still links it (page last updated 08/10/2026), so treated as current. The headway row for Badi Chaupar 06:00–21:21 is 'every 10 minutes'; the band after 21:21 is cut off in the scan — 15 min inferred from the other direction. Offsets given are from the last-train column (28-min ATP run); first-train offsets are slower (Mansarovar→Badi Chaupar 34 min)."
+ },
+ "bhopal": {
+  "fares": {
+   "mode": "matrix",
+   "slabs": [
+    {
+     "upTo": 2,
+     "fare": 20
+    },
+    {
+     "upTo": 5,
+     "fare": 30
+    },
+    {
+     "upTo": 999,
+     "fare": 40
+    }
+   ],
+   "card": {
+    "discount": 0,
+    "returnJourneyTicket": 0.05,
+    "groupTicket": 0.1,
+    "walletRechargeBonus": [
+     {
+      "from": 1,
+      "to": 199,
+      "bonus": 0
+     },
+     {
+      "from": 200,
+      "to": 499,
+      "bonus": 0.08
+     },
+     {
+      "from": 500,
+      "to": 999,
+      "bonus": 0.1
+     },
+     {
+      "from": 1000,
+      "to": 1499,
+      "bonus": 0.12
+     },
+     {
+      "from": 1500,
+      "to": 2000,
+      "bonus": 0.15
+     }
+    ],
+    "notes": "MPMRCL 'Discount & Promotional Benefits' (Bhopal and Indore): RJT 5% off total, group ticket 10% off (8–40 passengers per news), e-wallet recharge bonus in MPMRCL app 8–15%. No end date published; in force since AFC launch 27 Apr 2026 per FPJ. No per-trip smart-card discount."
+   },
+   "effective": "2025-12-21",
+   "matrix": {
+    "stations": [
+     "subhash_nagar",
+     "kendriya_vidyalaya",
+     "board_office_chauraha",
+     "mp_nagar",
+     "rani_kamalapati",
+     "drm_office",
+     "alkapuri",
+     "aiims"
+    ],
+    "fares": [
+     [
+      20,
+      20,
+      20,
+      30,
+      30,
+      30,
+      40,
+      40
+     ],
+     [
+      20,
+      20,
+      20,
+      20,
+      30,
+      30,
+      30,
+      40
+     ],
+     [
+      20,
+      20,
+      20,
+      20,
+      20,
+      30,
+      30,
+      30
+     ],
+     [
+      30,
+      20,
+      20,
+      20,
+      20,
+      20,
+      30,
+      30
+     ],
+     [
+      30,
+      30,
+      20,
+      20,
+      20,
+      20,
+      20,
+      30
+     ],
+     [
+      30,
+      30,
+      30,
+      20,
+      20,
+      20,
+      20,
+      20
+     ],
+     [
+      40,
+      30,
+      30,
+      30,
+      20,
+      20,
+      20,
+      20
+     ],
+     [
+      40,
+      40,
+      30,
+      30,
+      30,
+      20,
+      20,
+      20
+     ]
+    ]
+   },
+   "matrixSource": {
+    "url": "https://www.mpmetrorail.com/uploads/media/bhopal_metro_fare_matrix.pdf",
+    "method": "Image PDF 'Bhopal Metro Fare Matrix' (created 31 Aug 2026, news page last updated 18 Sep 2026); earlier text PDF 'Bhopal Metro Base Fare Chart' https://www.mpmetrorail.com/uploads/files/Bhopal_Fare_matrix1.pdf (16 Dec 2025) has identical fares.",
+    "notes": "Matrix = station-count slabs 0–2 ₹20, 3–5 ₹30, 6–7 ₹40. The Aug 2026 image shows DRM Office→MP Nagar ₹30 (MP Nagar→DRM Office ₹20); the Dec 2025 text chart shows ₹20 both ways — treated as a typo in the image, symmetric ₹20 used here. Same-station ₹20."
+   },
+   "sources": [
+    "https://www.mpmetrorail.com/uploads/media/bhopal_metro_fare_matrix.pdf",
+    "https://www.mpmetrorail.com/uploads/files/Bhopal_Fare_matrix1.pdf",
+    "https://www.mpmetrorail.com/uploads/media/promotional_and_discount_.pdf",
+    "https://www.mpmetrorail.com/news-details/nid/RzhxKzkxSEVPeE5USXNpS2gyUnVmdz09",
+    "https://www.freepressjournal.in/bhopal/automatic-fare-collection-system-for-bhopal-indore-metro-to-begin-from-april-27"
+   ]
+  },
+  "lines": {
+   "orange": {
+    "first": {
+     "subhash_nagar": {
+      "weekday": "11:30",
+      "saturday": "11:30",
+      "sunday": "11:30"
+     },
+     "aiims": {
+      "weekday": "12:00",
+      "saturday": "12:00",
+      "sunday": "12:00"
+     }
+    },
+    "last": {
+     "subhash_nagar": {
+      "weekday": "19:00",
+      "saturday": "19:00",
+      "sunday": "20:00"
+     },
+     "aiims": {
+      "weekday": "19:30",
+      "saturday": "19:30",
+      "sunday": "20:30"
+     }
+    },
+    "bands": {
+     "weekday": [
+      {
+       "from": "11:30",
+       "to": "16:30",
+       "every": 30
+      },
+      {
+       "from": "16:30",
+       "to": "19:30",
+       "every": 15
+      }
+     ],
+     "saturday": [
+      {
+       "from": "11:30",
+       "to": "16:30",
+       "every": 30
+      },
+      {
+       "from": "16:30",
+       "to": "19:30",
+       "every": 15
+      }
+     ],
+     "sunday": [
+      {
+       "from": "11:30",
+       "to": "12:45",
+       "every": 30
+      },
+      {
+       "from": "12:45",
+       "to": "20:30",
+       "every": 15
+      }
+     ]
+    },
+    "departures": {
+     "weekday": {
+      "subhash_nagar": [
+       "11:30",
+       "12:00",
+       "12:30",
+       "13:00",
+       "13:30",
+       "14:00",
+       "14:30",
+       "15:00",
+       "15:30",
+       "16:00",
+       "16:30",
+       "16:45",
+       "17:00",
+       "17:15",
+       "17:30",
+       "17:45",
+       "18:00",
+       "18:15",
+       "18:30",
+       "18:45",
+       "19:00"
+      ],
+      "aiims": [
+       "12:00",
+       "12:30",
+       "13:00",
+       "13:30",
+       "14:00",
+       "14:30",
+       "15:00",
+       "15:30",
+       "16:00",
+       "16:30",
+       "17:00",
+       "17:15",
+       "17:30",
+       "17:45",
+       "18:00",
+       "18:15",
+       "18:30",
+       "18:45",
+       "19:00",
+       "19:15",
+       "19:30"
+      ]
+     },
+     "saturday": {
+      "subhash_nagar": [
+       "11:30",
+       "12:00",
+       "12:30",
+       "13:00",
+       "13:30",
+       "14:00",
+       "14:30",
+       "15:00",
+       "15:30",
+       "16:00",
+       "16:30",
+       "16:45",
+       "17:00",
+       "17:15",
+       "17:30",
+       "17:45",
+       "18:00",
+       "18:15",
+       "18:30",
+       "18:45",
+       "19:00"
+      ],
+      "aiims": [
+       "12:00",
+       "12:30",
+       "13:00",
+       "13:30",
+       "14:00",
+       "14:30",
+       "15:00",
+       "15:30",
+       "16:00",
+       "16:30",
+       "17:00",
+       "17:15",
+       "17:30",
+       "17:45",
+       "18:00",
+       "18:15",
+       "18:30",
+       "18:45",
+       "19:00",
+       "19:15",
+       "19:30"
+      ]
+     },
+     "sunday_holiday": {
+      "subhash_nagar": [
+       "11:30",
+       "12:00",
+       "12:30",
+       "12:45",
+       "13:00",
+       "13:15",
+       "13:30",
+       "13:45",
+       "14:00",
+       "14:15",
+       "14:30",
+       "14:45",
+       "15:00",
+       "15:15",
+       "15:30",
+       "15:45",
+       "16:00",
+       "16:15",
+       "16:30",
+       "16:45",
+       "17:00",
+       "17:15",
+       "17:30",
+       "17:45",
+       "18:00",
+       "18:15",
+       "18:30",
+       "18:45",
+       "19:00",
+       "19:15",
+       "19:30",
+       "19:45",
+       "20:00"
+      ],
+      "aiims": [
+       "12:00",
+       "12:30",
+       "13:00",
+       "13:15",
+       "13:30",
+       "13:45",
+       "14:00",
+       "14:15",
+       "14:30",
+       "14:45",
+       "15:00",
+       "15:15",
+       "15:30",
+       "15:45",
+       "16:00",
+       "16:15",
+       "16:30",
+       "16:45",
+       "17:00",
+       "17:15",
+       "17:30",
+       "17:45",
+       "18:00",
+       "18:15",
+       "18:30",
+       "18:45",
+       "19:00",
+       "19:15",
+       "19:30",
+       "19:45",
+       "20:00",
+       "20:15",
+       "20:30"
+      ]
+     }
+    },
+    "offsets": {
+     "subhash_nagar": 0,
+     "kendriya_vidyalaya": 4,
+     "board_office_chauraha": 7,
+     "mp_nagar": 10,
+     "rani_kamalapati": 13,
+     "drm_office": 16.5,
+     "alkapuri": 19.5,
+     "aiims": 23
+    },
+    "offsetsFromAiims": {
+     "aiims": 0,
+     "alkapuri": 4,
+     "drm_office": 7,
+     "rani_kamalapati": 10,
+     "mp_nagar": 13,
+     "board_office_chauraha": 16,
+     "kendriya_vidyalaya": 19,
+     "subhash_nagar": 22
+    },
+    "effective": "2026-09-15",
+    "sources": [
+     "https://mpmetrorail.com/uploads/media/Timetable_wef_150926_Weekday.pdf",
+     "https://mpmetrorail.com/uploads/media/Timetable_wef_150926_SundayH.pdf",
+     "https://www.freepressjournal.in/bhopal/bhopal-metro-to-run-every-15-minutes-on-sundays-services-extended-till-830-pm"
+    ]
+   }
+  },
+  "diff": [
+   "fares slabs: {≤2:20, ≤4:30, else 40} -> {≤2:20, ≤5:30, else 40}. 5-station trips (Subhash Nagar–DRM Office, Kendriya Vidyalaya–Alkapuri, Board Office–AIIMS) are ₹30, app charges ₹40. Fares unchanged since Dec 2025 (no fare revision in 2026); the user's photo chart is still the valid fare chart.",
+   "fares: no per-trip smart-card discount (cardDiscount 0 correct) but add RJT 5%, group 10%, wallet recharge bonus 8–15% (MPMRCL app) — in force since 27 Apr 2026, no end date.",
+   "orange.service.first: 09:00 -> 11:30 from Subhash Nagar, 12:00 from AIIMS (all days, timetable w.e.f. 15 Sep 2026).",
+   "orange.service.last: 19:00 -> weekdays 19:00 Subhash Nagar, 19:30 AIIMS (arr 19:52); Sundays/holidays 20:00 Subhash Nagar, 20:30 AIIMS (arr 20:52).",
+   "orange.headway: 25/25 -> weekday 30 min until ~16:30–17:00 then 15 min evening peak (16:45–19:00 from SBNG, 17:15–19:30 from AIIMS); Sunday/holiday 15 min from ~12:45–13:00 to close. Weekdays 21 trips each way; Sundays 33 from SBNG, 33 from AIIMS.",
+   "run time 23 min SBNG→AIIMS, 22 min AIIMS→SBNG (05.01.2026 photo notice said 25 min; superseded).",
+   "No extension opened in 2026: Subhash Nagar–Karond (Orange Ph-2) target end-2028; Blue Line 2028."
+  ],
+  "notes": "Timetables are official PDFs on mpmetrorail.com named 'wef_150926' and created 15 Sep 2026 — the effective date is read from the file name. The weekday PDF is titled 'Weekdays' (Mon–Sat assumed; Sunday/Holiday separate). History: 05.01.2026 notice (user photo) 7 trips/way at 75-min intervals; Jul 2026 two-way signalling (FPJ/Navbharat: 15 min peak, 30 min other); 15.09.2026 current. Offsets have half-minutes at DRMO/ALKR in the SBNG→AIIMS direction."
+ },
+ "indore": {
+  "fares": {
+   "mode": "stations",
+   "slabs": [
+    {
+     "upTo": 2,
+     "fare": 20
+    },
+    {
+     "upTo": 5,
+     "fare": 30
+    },
+    {
+     "upTo": 8,
+     "fare": 40
+    },
+    {
+     "upTo": 11,
+     "fare": 50
+    },
+    {
+     "upTo": 14,
+     "fare": 60
+    },
+    {
+     "upTo": 999,
+     "fare": null
+    }
+   ],
+   "card": {
+    "discount": 0,
+    "returnJourneyTicket": 0.05,
+    "groupTicket": 0.1,
+    "walletRechargeBonus": "same as Bhopal (8–15% on ₹200–2000)",
+    "notes": "MPMRCL Discount & Promotional Benefits PDF covers both cities; confirmed for Indore by FPJ and Amar Ujala (5 Sep 2026)."
+   },
+   "effective": "2026-09-06",
+   "matrix": null,
+   "matrixSource": {
+    "url": "https://mpmetrorail.com/uploads/media/Fare_Chart_(English_Hindi)_Indore_Metro.pdf",
+    "method": "Official PDF, created 5 Dec 2025 — covers ONLY the old 5-station section (Gandhi Nagar–SC6–SC5–SC4–SC3: 0–2 stations ₹20, 3–4 stations ₹30). Not updated for the 16-station line as of 2026-10-11.",
+    "notes": "Old official 5x5 matrix: GN:[20,20,20,30,30], SC6:[20,20,20,20,30], SC5:[20,20,20,20,20], SC4:[30,20,20,20,20], SC3:[30,30,20,20,20]. Top slab (15 stations) ₹65 (FPJ) or ₹80 (ETV) — unresolved, left null."
+   },
+   "sources": [
+    "https://www.etvbharat.com/hi/state/indore-metro-schedule-trains-run-every-15-minutes-9-am-to-7-pm-fare-structure-details-mps26091601664",
+    "https://www.freepressjournal.in/indore/indore-metro-ridership-crosses-60000-in-24-days-revenue-surpasses-26-lakh",
+    "https://www.amarujala.com/madhya-pradesh/indore/indore-metro-route-extension-radisson-square-fare-timings-update-2026-09-05",
+    "https://mpmetrorail.com/uploads/media/Fare_Chart_(English_Hindi)_Indore_Metro.pdf",
+    "https://www.mpmetrorail.com/uploads/media/promotional_and_discount_.pdf"
+   ]
+  },
+  "lines": {
+   "yellow": {
+    "first": {
+     "gandhi_nagar": {
+      "weekday": "07:30",
+      "saturday": "07:30",
+      "sunday": "12:50"
+     },
+     "malviya_nagar_square": {
+      "weekday": "07:30",
+      "saturday": "07:30",
+      "sunday": "13:00"
+     }
+    },
+    "last": {
+     "gandhi_nagar": {
+      "weekday": "21:30",
+      "saturday": "21:30",
+      "sunday": "20:10"
+     },
+     "malviya_nagar_square": {
+      "weekday": "21:30",
+      "saturday": "21:30",
+      "sunday": "21:00"
+     }
+    },
+    "bands": {
+     "weekday": [
+      {
+       "from": "07:30",
+       "to": "21:30",
+       "every": 15
+      }
+     ],
+     "saturday": [
+      {
+       "from": "07:30",
+       "to": "21:30",
+       "every": 15
+      }
+     ],
+     "sunday": [
+      {
+       "from": "12:50",
+       "to": "21:00",
+       "every": 15
+      }
+     ]
+    },
+    "departures": null,
+    "offsets": null,
+    "effective": "2026-09-25",
+    "sources": [
+     "https://x.com/IndoreMPMRCL (post ~24 Sep 2026: from 25 Sep, Gandhi Nagar to Malviya Nagar, Mon–Sat 7:30 AM to 9:30 PM; Sunday/holiday from 12:50 PM — seen via search snippet, page not fetchable)",
+     "https://www.freepressjournal.in/indore/indore-metro-ridership-crosses-60000-in-24-days-revenue-surpasses-26-lakh",
+     "https://www.myindoremetro.com/notices/n2"
+    ]
+   }
+  },
+  "diff": [
+   "yellow.service: 09:00–19:00 -> 07:30–21:30 Mon–Sat from 25 Sep 2026 (official @IndoreMPMRCL post via search snippet; FPJ 30 Sep 2026 confirms 07:30 first train but says last service 20:15). Sundays/holidays start 12:50 (Gandhi Nagar) / 13:00 (Malviya Nagar); Sunday last 20:10/21:00 from unofficial myindoremetro.com only.",
+   "yellow.headway 15/15: consistent with every report (15 min all day); keep.",
+   "fares top slab: app ₹65 for 15+ stations matches FPJ 30 Sep 2026 'Malviya Nagar to Gandhi Nagar Rs 65'; ETV Bharat 16 Sep 2026 says first-to-last ₹80. Slabs 1–14 (20/30/40/50/60) agree with ETV. Unresolved — no official chart for 16 stations.",
+   "fares: add RJT 5%, group 10%, wallet recharge bonus 8–15% (official MPMRCL PDF)."
+  ],
+  "notes": "Official MPMRCL Indore timetable and fare chart PDFs on mpmetrorail.com are still the Dec 2025 5-station versions (15:00–19:00, 4–6 trips) — stale. Timings after 25 Sep 2026 rest on an official X post seen only via search snippet plus FPJ; last weekday train 21:30 (X) vs 20:15 (FPJ) conflicts. Amar Ujala (5 Sep 2026): 4.50 ₹/km basis, min ₹20, dwell 30 s, >80 trips/day; ETV: ~70 round trips/day."
+ }
+}

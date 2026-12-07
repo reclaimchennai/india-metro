@@ -1,0 +1,30 @@
+{
+  "name": "metro2",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && tsx scripts/db_export.ts && vite build && tsx scripts/pages.ts",
+    "preview": "vite preview",
+    "check": "tsc --noEmit",
+    "posters": "scripts/poster.sh",
+    "build:suburban": "vite build --config vite.suburban.config.ts && python3 scripts/suburban_pages.py"
+  },
+  "dependencies": {
+    "immer": "^10.1.1",
+    "maplibre-gl": "^4.7.1",
+    "mp4-muxer": "^5.2.2",
+    "pmtiles": "^4.3.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.4.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.8.0",
+    "vite": "^6.3.0"
+  }
+}

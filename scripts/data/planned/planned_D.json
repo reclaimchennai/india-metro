@@ -1,0 +1,1213 @@
+{
+ "kolkata": [
+  {
+   "name": "Pink Line (Line 5) Baranagar–Barrackpore",
+   "short": "5",
+   "status": "sanctioned",
+   "approval": "Sanctioned in Railway Budget 2010-11 (≈₹2,070 cr), RVNL executing; stalled 15 yrs; KMC NOC for BT Road pipeline realignment issued Aug 2026; RVNL tender reported",
+   "opens": null,
+   "km": 12.5,
+   "extends": null,
+   "from_station_app_id": "baranagar",
+   "stations": [
+    {
+     "en": "Baranagar",
+     "local": "বরাহনগর",
+     "lat": 22.65308,
+     "lon": 88.3806,
+     "approx": false,
+     "app_id": "baranagar"
+    },
+    {
+     "en": "Krishna Kali (Kamarhati)",
+     "local": "কৃষ্ণ কলি",
+     "lat": 22.681,
+     "lon": 88.3715,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Acharya Prafulla Chandra (Agarpara)",
+     "local": "আচার্য প্রফুল্ল চন্দ্র",
+     "lat": 22.6829,
+     "lon": 88.383,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Gandhi Ashram (Sodepur)",
+     "local": "গান্ধী আশ্রম",
+     "lat": 22.6972,
+     "lon": 88.3806,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Sarat Chandra (Panihati)",
+     "local": "শরৎ চন্দ্র",
+     "lat": 22.704,
+     "lon": 88.379,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Subhas Nagar (Sukchar)",
+     "local": "সুভাষ নগর",
+     "lat": 22.705,
+     "lon": 88.3725,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Rishi Bankim (Khardaha)",
+     "local": "ঋষি বঙ্কিম",
+     "lat": 22.7157,
+     "lon": 88.3816,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Dr. Rajendra Prasad",
+     "local": "ড. রাজেন্দ্র প্রসাদ",
+     "lat": 22.728,
+     "lon": 88.378,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Shah Nawaz Khan (Titagarh)",
+     "local": "শাহ নওয়াজ খান",
+     "lat": 22.7419,
+     "lon": 88.3792,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Anukul Thakur (Talpukur)",
+     "local": "অনুকূল ঠাকুর",
+     "lat": 22.7657,
+     "lon": 88.3842,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Mangal Pandey (Barrackpore)",
+     "local": "মঙ্গল পাণ্ডে",
+     "lat": 22.7581,
+     "lon": 88.3712,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pink_Line_(Kolkata_Metro)",
+    "https://swarajyamag.com/news-brief/kolkatas-15-year-stalled-baranagarbarrackpore-metro-project-cleared-after-kmc-resolves-pipeline-deadlock"
+   ],
+   "color": "#e8519b"
+  },
+  {
+   "name": "Yellow Line Michael Nagar–Barasat",
+   "short": "4 / Yellow",
+   "status": "sanctioned",
+   "approval": "Noapara–Barasat sanctioned 2009-10 (Railway Budget); New Barrackpore–Barasat switched to underground, approved Feb 2021 (+₹1,615 cr request 2019); stalled by encroachments; TBM realignment reported Aug 2025",
+   "opens": null,
+   "km": 7.6,
+   "extends": "yellow",
+   "from_station_app_id": "michael_nagar",
+   "stations": [
+    {
+     "en": "Michael Nagar",
+     "local": "মাইকেল নগর",
+     "lat": 22.67,
+     "lon": 88.4458,
+     "approx": true,
+     "app_id": "michael_nagar"
+    },
+    {
+     "en": "New Barrackpore (Bidhanpally)",
+     "local": "নিউ ব্যারাকপুর / বিধানপল্লী",
+     "lat": 22.6861,
+     "lon": 88.4446,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Madhyamgram",
+     "local": "মধ্যমগ্রাম",
+     "lat": 22.6948,
+     "lon": 88.453,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Hridaypur",
+     "local": "হৃদয়পুর",
+     "lat": 22.711,
+     "lon": 88.47,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Vidyasagar Stadium",
+     "local": "বিদ্যাসাগর স্টেডিয়াম",
+     "lat": 22.7174,
+     "lon": 88.4787,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Barasat",
+     "local": "বারাসত",
+     "lat": 22.7242,
+     "lon": 88.4838,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Yellow_Line_(Kolkata_Metro)",
+    "https://en.wikipedia.org/wiki/Kolkata_Metro"
+   ]
+  },
+  {
+   "name": "Yellow Line Barasat–Suripukur (Phase 3 realignment)",
+   "short": "4 / Yellow",
+   "status": "proposed",
+   "approval": "Reported Aug 2025 (Metro Railway realignment with TBMs, +3 stations beyond Barasat); not formally sanctioned",
+   "opens": null,
+   "km": 4.0,
+   "extends": "yellow",
+   "from_station_app_id": null,
+   "stations": [
+    {
+     "en": "Uttar Seethi",
+     "local": "উত্তর সিঁথি",
+     "lat": 22.735,
+     "lon": 88.5,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Jaypur",
+     "local": "জয়পুর",
+     "lat": 22.745,
+     "lon": 88.515,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Suripukur",
+     "local": "সুরি পুকুর",
+     "lat": 22.755,
+     "lon": 88.53,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Yellow_Line_(Kolkata_Metro)"
+   ]
+  },
+  {
+   "name": "Purple Line Esplanade–Eden Gardens",
+   "short": "3 / Purple",
+   "status": "sanctioned",
+   "approval": "Railway Board sanctioned Mar 2025 (~₹1,000 cr); built with Majerhat–Esplanade (Wikipedia lists Eden Gardens 'under construction', 2030)",
+   "opens": "2030",
+   "km": 1.6,
+   "extends": "purple",
+   "from_station_app_id": "esplanade",
+   "stations": [
+    {
+     "en": "Esplanade",
+     "local": "এসপ্ল্যানেড",
+     "lat": 22.56361,
+     "lon": 88.35121,
+     "approx": false,
+     "app_id": "esplanade"
+    },
+    {
+     "en": "Eden Gardens",
+     "local": "ইডেন গার্ডেনস",
+     "lat": 22.5646,
+     "lon": 88.3423,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Purple_Line_(Kolkata_Metro)",
+    "https://ssmb.in/2025/01/15/kolkata-metro-to-extend-purple-line-to-eden-gardens/"
+   ]
+  },
+  {
+   "name": "Purple Line Joka–IIM Joka–Diamond Park",
+   "short": "3 / Purple",
+   "status": "sanctioned",
+   "approval": "Joka–Diamond Park sanctioned in Railway Budget 2012-13 (Joka–IIM 1.7 km + IIM–Diamond Park 1.69 km); land issues",
+   "opens": null,
+   "km": 3.4,
+   "extends": "purple",
+   "from_station_app_id": "joka",
+   "stations": [
+    {
+     "en": "Joka",
+     "local": "জোকা",
+     "lat": 22.45235,
+     "lon": 88.30182,
+     "approx": false,
+     "app_id": "joka"
+    },
+    {
+     "en": "IIM Joka",
+     "local": "আইআইএম জোকা",
+     "lat": 22.4441,
+     "lon": 88.3017,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Diamond Park",
+     "local": "ডায়মন্ড পার্ক",
+     "lat": 22.45,
+     "lon": 88.3045,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Purple_Line_(Kolkata_Metro)",
+    "https://en.wikipedia.org/wiki/Kolkata_Metro"
+   ]
+  },
+  {
+   "name": "Purple Line branch Diamond Park–Mahanayak Uttam Kumar",
+   "short": "3 / Purple",
+   "status": "proposed",
+   "approval": "Proposed by Metro Railway (route & stations finalised, not approved)",
+   "opens": null,
+   "km": 8.5,
+   "extends": "purple",
+   "from_station_app_id": null,
+   "stations": [
+    {
+     "en": "Diamond Park",
+     "local": "ডায়মন্ড পার্ক",
+     "lat": 22.45,
+     "lon": 88.3045,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Thakurpukur Cancer Hospital",
+     "local": "ঠাকুরপুকুর ক্যান্সার হাসপাতাল",
+     "lat": 22.4593,
+     "lon": 88.3197,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Ramchandrapur",
+     "local": "রামচন্দ্রপুর",
+     "lat": 22.47,
+     "lon": 88.33,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Panchanantala",
+     "local": "পঞ্চাননতলা",
+     "lat": 22.484,
+     "lon": 88.338,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Mahanayak Uttam Kumar",
+     "local": "মহানায়ক উত্তমকুমার",
+     "lat": 22.49477,
+     "lon": 88.346,
+     "approx": true,
+     "app_id": "mahanayak_uttam_kumar"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Purple_Line_(Kolkata_Metro)"
+   ]
+  },
+  {
+   "name": "Green Line Salt Lake Sector V–Teghoria",
+   "short": "2 / Green",
+   "status": "sanctioned",
+   "approval": "Sanctioned 2016 (₹674 cr); land acquisition, state study; interchange with Orange at Teghoria (VIP Road)",
+   "opens": null,
+   "km": 6.65,
+   "extends": "green",
+   "from_station_app_id": "salt_lake_sector_v",
+   "stations": [
+    {
+     "en": "Salt Lake Sector V",
+     "local": "সল্টলেক সেক্টর V",
+     "lat": 22.58094,
+     "lon": 88.42909,
+     "approx": false,
+     "app_id": "salt_lake_sector_v"
+    },
+    {
+     "en": "Krishnapur",
+     "local": "কৃষ্ণপুর",
+     "lat": 22.592,
+     "lon": 88.431,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Kestopur",
+     "local": "কেষ্টপুর",
+     "lat": 22.5973,
+     "lon": 88.4339,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Baguiati",
+     "local": "বাগুইআটি",
+     "lat": 22.6133,
+     "lon": 88.4246,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Raghunathpur",
+     "local": "রঘুনাথপুর",
+     "lat": 22.621,
+     "lon": 88.428,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Teghoria",
+     "local": "তেঘরিয়া",
+     "lat": 22.63098,
+     "lon": 88.43441,
+     "approx": true,
+     "app_id": "vip_road"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Green_Line_(Kolkata_Metro)",
+    "https://en.wikipedia.org/wiki/Kolkata_Metro"
+   ]
+  },
+  {
+   "name": "Green Line Howrah Maidan–Santragachi",
+   "short": "2 / Green",
+   "status": "proposed",
+   "approval": "Proposed (RITES study; route/stations finalised, not sanctioned)",
+   "opens": null,
+   "km": 9.1,
+   "extends": "green",
+   "from_station_app_id": "howrah_maidan",
+   "stations": [
+    {
+     "en": "Howrah Maidan",
+     "local": "হাওড়া ময়দান",
+     "lat": 22.58386,
+     "lon": 88.334,
+     "approx": false,
+     "app_id": "howrah_maidan"
+    },
+    {
+     "en": "Foreshore Road",
+     "local": "ফোরশোর রোড",
+     "lat": 22.5793,
+     "lon": 88.3361,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Coal Depot",
+     "local": "কোল ডিপো",
+     "lat": 22.572,
+     "lon": 88.325,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Shalimar",
+     "local": "শালিমার",
+     "lat": 22.5624,
+     "lon": 88.31,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Nabanna",
+     "local": "নবান্ন",
+     "lat": 22.5676,
+     "lon": 88.3137,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Belepole",
+     "local": "বেলেপোল",
+     "lat": 22.5781,
+     "lon": 88.3055,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Bakshara",
+     "local": "বাকসাড়া",
+     "lat": 22.5771,
+     "lon": 88.2892,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Santragachi",
+     "local": "সাঁতরাগাছি",
+     "lat": 22.5847,
+     "lon": 88.2831,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Santragachi Bus Terminus",
+     "local": "সাঁতরাগাছি বাস টার্মিনাস",
+     "lat": 22.589,
+     "lon": 88.2775,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Green_Line_(Kolkata_Metro)"
+   ]
+  }
+ ],
+ "kochi": [
+  {
+   "name": "Kochi Metro Phase 3 Aluva–CIAL Airport–Angamaly",
+   "short": "Blue (Phase III)",
+   "status": "dpr",
+   "approval": "DPR (RITES/KMRL) submitted to Kerala govt 1 Sep 2026; to go to MoHUA; hybrid alignment, ~3 km underground to an underground airport station; est. >₹8,000 cr",
+   "opens": "2031",
+   "km": 17.5,
+   "extends": "blue",
+   "from_station_app_id": "aluva",
+   "stations": [
+    {
+     "en": "Aluva",
+     "local": "ആലുവ",
+     "lat": 10.1101,
+     "lon": 76.34952,
+     "approx": false,
+     "app_id": "aluva"
+    },
+    {
+     "en": "Thottakkattukara",
+     "local": "തോട്ടക്കാട്ടുകര",
+     "lat": 10.1142,
+     "lon": 76.3464,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Kunnumpuram",
+     "local": "കുന്നുംപുറം",
+     "lat": 10.13,
+     "lon": 76.3453,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Parambayam",
+     "local": "പറമ്പയം",
+     "lat": 10.135,
+     "lon": 76.3537,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Nedumbassery",
+     "local": "നെടുമ്പാശ്ശേരി",
+     "lat": 10.148,
+     "lon": 76.357,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Athani",
+     "local": "അത്താണി",
+     "lat": 10.1596,
+     "lon": 76.3593,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Kariyad",
+     "local": "കരിയാട്",
+     "lat": 10.1624,
+     "lon": 76.3687,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Airport Railway Station",
+     "local": "എയർപോർട്ട് റെയിൽവേ സ്റ്റേഷൻ",
+     "lat": 10.163,
+     "lon": 76.377,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Airport (CIAL)",
+     "local": "വിമാനത്താവളം",
+     "lat": 10.1556,
+     "lon": 76.3906,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Nayathode",
+     "local": "നായത്തോട്",
+     "lat": 10.1795,
+     "lon": 76.3905,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Kavarapparambu",
+     "local": "കാവരപ്പറമ്പ്",
+     "lat": 10.1783,
+     "lon": 76.3981,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Arikkal Junction",
+     "local": "അരീക്കൽ ജംഗ്ഷൻ",
+     "lat": 10.1871,
+     "lon": 76.3958,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "LF Hospital",
+     "local": "എൽ.എഫ്. ആശുപത്രി",
+     "lat": 10.191,
+     "lon": 76.3896,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Angamaly Town",
+     "local": "അങ്കമാലി ടൗൺ",
+     "lat": 10.1905,
+     "lon": 76.387,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Kothakulangara",
+     "local": "കോതകുളങ്ങര",
+     "lat": 10.198,
+     "lon": 76.385,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Karayamparambu",
+     "local": "കറയാംപറമ്പ്",
+     "lat": 10.2084,
+     "lon": 76.3818,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://www.onmanorama.com/news/kerala/2026/09/01/kochi-metro-angamaly-extension.html",
+    "https://swarajyamag.com/news-brief/kochi-metro-phase-3-takes-airport-route-dpr-recommends-175-km-aluva-angamaly-hybrid-corridor",
+    "https://www.constructionworld.in/amp/transport-infrastructure/aviation-and-airport-infra/kochi-metro-phase-three-dpr-proposes-direct-airport-link/96993"
+   ]
+  }
+ ],
+ "ahmedabad": [
+  {
+   "name": "Phase 2A Koteshwar Road–SVPI Airport",
+   "short": "Y",
+   "status": "approved",
+   "approval": "Union Cabinet 10 Jun 2026; civil works contract (Rs 859.25 cr) awarded Oct 2026, works from after Diwali; 6 km (4.97 km elevated, 1.01 km underground to the airport terminals), Rs 2,169.04 cr",
+   "opens": "2030",
+   "km": 6.03,
+   "extends": "yellow",
+   "from_station_app_id": "koteshwar_road",
+   "stations": [
+    {
+     "en": "Koteshwar Road",
+     "local": "કોટેશ્વર રોડ",
+     "lat": 23.10311,
+     "lon": 72.60213,
+     "approx": false,
+     "app_id": "koteshwar_road"
+    },
+    {
+     "en": "Ashram Road",
+     "local": "આશ્રમ રોડ",
+     "lat": 23.099978,
+     "lon": 72.605369,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Koteshwar Prachin Mandir",
+     "local": "કોટેશ્વર પ્રાચીન મંદિર",
+     "lat": 23.094403,
+     "lon": 72.614922,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Sabarmati River",
+     "local": "સાબરમતી નદી",
+     "lat": 23.094592,
+     "lon": 72.622158,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Sardar Nagar",
+     "local": "સરદારનગર",
+     "lat": 23.084411,
+     "lon": 72.620817,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Airport",
+     "local": "એરપોર્ટ",
+     "lat": 23.073433,
+     "lon": 72.621911,
+     "approx": false,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://ssmb.in/2026/06/12/ahmedabad-metro-phase-2a-gets-cabinet-nod-for-airport-link/",
+    "https://mohua.gov.in/static/uploads/2026/06/52728434ab6add8396d4fb99556cc919.pdf",
+    "https://en.wikipedia.org/wiki/Ahmedabad_Metro",
+    "Ahmedabad Metro Rail route map (Google My Maps, supplied by @reclaimchennai, Oct 2026)",
+    "https://english.gujaratsamachar.com/news/ahmedabad/ahmedabad-metro-airport-link-rs-859-crore-contract-awarded-construction-to-begin-after-diwali-97204109305"
+   ],
+   "construction": true
+  },
+  {
+   "name": "Phase 2B GIFT City–Shahpur",
+   "short": "Violet extension",
+   "status": "approved",
+   "approval": "Union Cabinet 24 Feb 2026: 3.33 km, 3 elevated stations, Rs 1,067.35 cr; civil bids Jul 2026 (lowest: Ranjit Buildcon)",
+   "opens": "2030",
+   "km": 3.33,
+   "extends": "violet",
+   "from_station_app_id": "gift_city",
+   "stations": [
+    {
+     "en": "GIFT City",
+     "local": "ગિફ્ટ સિટી",
+     "lat": 23.15336,
+     "lon": 72.68555,
+     "approx": false,
+     "app_id": "gift_city"
+    },
+    {
+     "en": "GIFT City House",
+     "local": "ગિફ્ટ સિટી હાઉસ",
+     "lat": 23.16321,
+     "lon": 72.683247,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Gujarat Biotechnology University",
+     "local": "ગુજરાત બાયોટેકનોલોજી યુનિવર્સિટી",
+     "lat": 23.16821,
+     "lon": 72.67365,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Shahpur (GIFT City)",
+     "local": "શાહપુર (ગિફ્ટ સિટી)",
+     "lat": 23.17482,
+     "lon": 72.673594,
+     "approx": false,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ahmedabad_Metro",
+    "https://www.systra.com/india/?p=44780",
+    "Ahmedabad Metro Rail route map (Google My Maps, supplied by @reclaimchennai, Oct 2026)"
+   ]
+  },
+  {
+   "name": "Phase 3 Thaltej Gam–Godhavi",
+   "short": "B",
+   "status": "dpr",
+   "approval": "PIB cleared Aug 2026, DPR awaiting Union Cabinet; GMRC civil tenders Oct 2026 (7 packages, 58.5 km, 43 elevated stations); Thaltej Gam–Canal Road 3.31 km and Canal Road–Godhavi 7.5 km, planned as a hybrid metro–regional rail corridor (design consultancy May 2026). Station positions from the route map",
+   "opens": null,
+   "km": 10.26,
+   "extends": "blue",
+   "from_station_app_id": "thaltej_gam",
+   "stations": [
+    {
+     "en": "Thaltej Gam",
+     "local": "થલતેજ ગામ",
+     "lat": 23.05021,
+     "lon": 72.50701,
+     "approx": false,
+     "app_id": "thaltej_gam"
+    },
+    {
+     "en": "Shilaj Crossroads",
+     "local": "શીલજ ચાર રસ્તા",
+     "lat": 23.05021,
+     "lon": 72.47593,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Bopal Gam",
+     "local": "બોપલ ગામ",
+     "lat": 23.04259,
+     "lon": 72.45671,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Goraghuma",
+     "local": "ગોરાઘુમા",
+     "lat": 23.03598,
+     "lon": 72.44109,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Manipur",
+     "local": "મણિપુર",
+     "lat": 23.032,
+     "lon": 72.42581,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "SWASA Godhavi",
+     "local": "સ્વાસા ગોધાવી",
+     "lat": 23.03607,
+     "lon": 72.40778,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://deshgujarat.com/2026/10/02/ahmedabad-metro-phase-3-gmrc-begins-tender-process-for-58-5-km-elevated-network-with-43-stations/",
+    "https://indianinfrastructure.com/2026/08/11/public-investment-board-approves-ahmedabad-metro-project-phase-iii/",
+    "Times of India, 'Phase III at a glance' route map (2026)",
+    "Ahmedabad Mirror, 20 May 2026, p1/p4: Rs 2,825-cr rapid rail line to connect Thaltej & Godhavi"
+   ]
+  },
+  {
+   "name": "Phase 3 Shilaj–Badrabad",
+   "short": "",
+   "status": "dpr",
+   "color": "#e08a1e",
+   "approval": "PIB cleared Aug 2026, DPR awaiting Union Cabinet; GMRC civil tenders Oct 2026 (7 packages, 58.5 km, 43 elevated stations); 12.53 km, 7 stations; towards Dholera airport later. Station positions from the route map",
+   "opens": null,
+   "km": 12.53,
+   "extends": null,
+   "from_station_app_id": null,
+   "stations": [
+    {
+     "en": "Shilaj Crossroads",
+     "local": "શીલજ ચાર રસ્તા",
+     "lat": 23.05021,
+     "lon": 72.47593,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Ambli",
+     "local": "આંબલી",
+     "lat": 23.02934,
+     "lon": 72.47739,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Mumatpura",
+     "local": "મુમતપુરા",
+     "lat": 23.01174,
+     "lon": 72.47973,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Shantipura Crossroads",
+     "local": "શાંતિપુરા ચાર રસ્તા",
+     "lat": 22.99002,
+     "lon": 72.47281,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Sanathal Crossroads",
+     "local": "સનાથલ ચાર રસ્તા",
+     "lat": 22.96198,
+     "lon": 72.47699,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Badrabad",
+     "local": "બદ્રાબાદ",
+     "lat": 22.94687,
+     "lon": 72.48793,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://deshgujarat.com/2026/10/02/ahmedabad-metro-phase-3-gmrc-begins-tender-process-for-58-5-km-elevated-network-with-43-stations/",
+    "https://indianinfrastructure.com/2026/08/11/public-investment-board-approves-ahmedabad-metro-project-phase-iii/",
+    "Times of India, 'Phase III at a glance' route map (2026)",
+    "Ahmedabad Mirror, 20 May 2026, p1/p4: Rs 2,825-cr rapid rail line to connect Thaltej & Godhavi"
+   ]
+  },
+  {
+   "name": "Phase 3 Vadaj Circular",
+   "short": "",
+   "status": "dpr",
+   "color": "#e08a1e",
+   "loop": true,
+   "approval": "PIB cleared Aug 2026, DPR awaiting Union Cabinet; GMRC civil tenders Oct 2026 (7 packages, 58.5 km, 43 elevated stations); 35.74 km ring, 28 stations, interchanges Vadaj, Gujarat University, APMC, Amraiwadi. Named stations from the route map (a few unnamed ones left out)",
+   "opens": null,
+   "km": 35.74,
+   "extends": null,
+   "from_station_app_id": "vadaj",
+   "stations": [
+    {
+     "en": "Vadaj",
+     "local": "વાડજ",
+     "lat": 23.0677,
+     "lon": 72.56589,
+     "approx": false,
+     "app_id": "vadaj"
+    },
+    {
+     "en": "Dudheshwar",
+     "local": "દૂધેશ્વર",
+     "lat": 23.05594,
+     "lon": 72.58352,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Shahibaug",
+     "local": "શાહીબાગ",
+     "lat": 23.05003,
+     "lon": 72.58719,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Girdharnagar",
+     "local": "ગિરધરનગર",
+     "lat": 23.04976,
+     "lon": 72.59434,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Civil Hospital",
+     "local": "સિવિલ હોસ્પિટલ",
+     "lat": 23.05464,
+     "lon": 72.60035,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Kalapinagar",
+     "local": "કલાપીનગર",
+     "lat": 23.0516,
+     "lon": 72.61093,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Saijpur Bogha",
+     "local": "સૈજપુર બોઘા",
+     "lat": 23.05709,
+     "lon": 72.62309,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Memco",
+     "local": "મેમ્કો",
+     "lat": 23.05217,
+     "lon": 72.63065,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Bapunagar",
+     "local": "બાપુનગર",
+     "lat": 23.0342,
+     "lon": 72.63118,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Rakhial",
+     "local": "રખિયાલ",
+     "lat": 23.01999,
+     "lon": 72.63398,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Amraiwadi",
+     "local": "અમરાઈવાડી",
+     "lat": 23.00789,
+     "lon": 72.6284,
+     "approx": false,
+     "app_id": "amraiwadi"
+    },
+    {
+     "en": "Hatkeshwar",
+     "local": "હાટકેશ્વર",
+     "lat": 23.00078,
+     "lon": 72.62643,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Guruji Flyover",
+     "local": "ગુરુજી ફ્લાયઓવર",
+     "lat": 22.98987,
+     "lon": 72.61919,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Govindwadi",
+     "local": "ગોવિંદવાડી",
+     "lat": 22.98464,
+     "lon": 72.60073,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Hotel Cosy",
+     "local": "હોટલ કોઝી",
+     "lat": 22.97539,
+     "lon": 72.58449,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Pirana Crossroads",
+     "local": "પીરાણા ચાર રસ્તા",
+     "lat": 22.97695,
+     "lon": 72.56457,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "APMC",
+     "local": "એ પી એમ સી",
+     "lat": 22.9978,
+     "lon": 72.5371,
+     "approx": false,
+     "app_id": "apmc"
+    },
+    {
+     "en": "Shyamal Crossroads",
+     "local": "શ્યામલ ચાર રસ્તા",
+     "lat": 23.01524,
+     "lon": 72.53154,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Shivranjani Crossroads",
+     "local": "શિવરંજની ચાર રસ્તા",
+     "lat": 23.02505,
+     "lon": 72.53125,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "IIM-A",
+     "local": "આઈઆઈએમ-એ",
+     "lat": 23.03421,
+     "lon": 72.53658,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Gujarat University",
+     "local": "ગુજરાત યુનિવર્સિટી",
+     "lat": 23.04489,
+     "lon": 72.54353,
+     "approx": false,
+     "app_id": "gujarat_university"
+    },
+    {
+     "en": "Naranpura",
+     "local": "નારણપુરા",
+     "lat": 23.05265,
+     "lon": 72.54751,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Shastrinagar",
+     "local": "શાસ્ત્રીનગર",
+     "lat": 23.06043,
+     "lon": 72.55232,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://deshgujarat.com/2026/10/02/ahmedabad-metro-phase-3-gmrc-begins-tender-process-for-58-5-km-elevated-network-with-43-stations/",
+    "https://indianinfrastructure.com/2026/08/11/public-investment-board-approves-ahmedabad-metro-project-phase-iii/",
+    "Times of India, 'Phase III at a glance' route map (2026)",
+    "Ahmedabad Mirror, 20 May 2026, p1/p4: Rs 2,825-cr rapid rail line to connect Thaltej & Godhavi"
+   ]
+  }
+ ],
+ "surat": [],
+ "bhopal": [],
+ "indore": [
+  {
+   "name": "Indore–Ujjain Metro",
+   "short": "Indore–Ujjain (Phase 2)",
+   "status": "dpr",
+   "approval": "State in-principle approval Oct 2024; DMRC DPR submitted to MPMRCL Apr 2026 (revisions pending: more underground in Ujjain); CM approved 'second phase to Ujjain' Sep 2026; needs Centre; operation only after Simhastha 2028; ~₹10-12k cr",
+   "opens": null,
+   "km": 47,
+   "extends": null,
+   "from_station_app_id": null,
+   "stations": [
+    {
+     "en": "Lavkush Square",
+     "local": "लवकुश चौराहा",
+     "lat": 22.765,
+     "lon": 75.862,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Bhourasla",
+     "local": "भौंरासला",
+     "lat": 22.79,
+     "lon": 75.855,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Baroli",
+     "local": "बरोली",
+     "lat": 22.8252,
+     "lon": 75.8453,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Dharmpuri",
+     "local": "धरमपुरी",
+     "lat": 22.8783,
+     "lon": 75.8442,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Sanwer",
+     "local": "सांवेर",
+     "lat": 22.9779,
+     "lon": 75.8466,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Panth Piplai",
+     "local": "पंथपिपलई",
+     "lat": 23.0444,
+     "lon": 75.8268,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Ninora",
+     "local": "निनौरा",
+     "lat": 23.089,
+     "lon": 75.8266,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Triveni Ghat",
+     "local": "त्रिवेणी घाट",
+     "lat": 23.135,
+     "lon": 75.79,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Nanakheda",
+     "local": "नानाखेड़ा",
+     "lat": 23.1588,
+     "lon": 75.7885,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Ujjain Railway Station",
+     "local": "उज्जैन रेलवे स्टेशन",
+     "lat": 23.1795,
+     "lon": 75.782,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Mahakal Lok",
+     "local": "महाकाल लोक",
+     "lat": 23.179,
+     "lon": 75.7696,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://www.freepressjournal.in/amp/indore/indore-news-indore-ujjain-metro-only-after-simhastha-2028",
+    "https://develop.patrika.com/en/state-news/madhya-pradesh-to-expedite-rs-10000-crore-metro-project-to-ease-intercity-travel-20522444",
+    "https://indianinfrastructure.com/2024/10/24/madhya-pradesh-government-grants-in-principle-approval-indore-ujjain-metro-rail-project/",
+    "https://www.freepressjournal.in/indore/cm-mohan-yadav-sets-indore-metro-on-ujjain-pithampur-track-regional-expansion-plan-takes-shape"
+   ]
+  }
+ ],
+ "fixes": [
+  "kolkata: header comment says Purple 'Eden Gardens / Diamond Park extensions' and Green 'Teghoria extension' are not included — they are sanctioned (Eden Gardens Mar 2025, Diamond Park 2012-13, Teghoria 2016) and could be drawn as sanctioned/planned; Pink Line 5 is no longer fully dormant (KMC NOC Aug 2026).",
+  "kolkata: Wikipedia (2026) gives Purple Majerhat–Esplanade and Yellow Jai Hind–Michael Nagar 'expected 2030' (app: 2029) and lists Eden Gardens as part of the Phase-2 build; Orange Beleghata–Jai Hind as a whole 'expected 2031' (app: IT Centre Dec 2026, rest 2027) — check against Metro Railway news before changing.",
+  "kolkata: Teghoria on the Green extension = Orange 'VIP Road' (app alias Teghoria) — interchange should reuse app id vip_road.",
+  "ahmedabad: header comment lists Phase 2A as 5 stations ✔; Phase 2A got Union Cabinet approval 10 Jun 2026 (₹2,169 cr, 6.03 km, airport station underground); Phase 3 is now PIB-cleared (Aug 2026) with civil tenders out (Oct 2026), ~58.5 km/43 stations incl. Vadaj loop — update comment.",
+  "kochi: header says Phase III 'DPR stage, Sep 2026' ✔ — DPR now submitted (1 Sep 2026), 15 stations, 17.5 km; could be drawn as proposed.",
+  "indore: app's 13 under-construction stations match the Wikipedia/ADB list (underground IN-05 package: Indore Railway Station–Rajwada–Chhota Ganpati–Bada Ganpati–Ramchandra Nagar–BSF/Kalani Nagar–Airport, 8.62 km, HCC–Tata). The Khajrana–Bengali Sq–Palasia–Railway Station part is being re-planned underground (survey Feb 2026, 'Regal Square' station named, not yet cabinet-approved) — keep geoApprox and watch for renames (Patrakar Colony/High Court may become Regal/MG Road).",
+  "surat, bhopal: no corrections found for the sanctioned lines."
+ ],
+ "notes": "Today 2026-10-13. All new-station coordinates are approximate (approx:true) — Photon/Nominatim (OSM) geocoding of the locality/landmark or hand-estimated along the reported road alignment; none of these planned stations exist as OSM station nodes. Nominatim was rate-limited (429) so Photon (komoot, OSM data) was used. Hand-estimated (lowest confidence): Kolkata Dr Rajendra Prasad, Coal Depot, Santragachi Bus Terminus, Krishnapur, Raghunathpur, Ramchandrapur, Panchanantala, Uttar Seethi/Jaypur/Suripukur; Kochi Nedumbassery, Airport Railway Station, Kothakulangara; Ahmedabad Ashram Road, Sabarmati River, GIFT City House, GBU, Badrabad, Ghuma; Indore Lavkush Square, Bhourasla, Triveni Ghat. Ahmedabad Phase 3 has no published station list — entries are route localities from GMRC tender/PIB reports and the Thaltej–Godhavi and Shilaj–Badrabad legs are merged in one entry (order Thaltej Gam→Shilaj→Bopal→Shantipura→Badrabad, with Ghuma/Godhavi as the Godhavi spur; real geometry unknown). Ahmedabad Phase 2A station order is as listed by MoHUA/PIB; their exact sequence on the ground is uncertain. NOT included as lines (no formal approval or no station data): Kolkata Orange continuation to Barasat, 2012 RITES survey routes (Joka–Diamond Harbour, Barasat–Barrackpore, Barrackpore–Kalyani, Howrah Maidan–Dankuni/Belur, Majerhat–Ruby…), New Garia–Airport (built as Orange); Kochi Ayyampuzha/Karukutty extension demands and MG Road–Thevara light-tram loop; Ahmedabad GIFT City elevated loop (proposal sent to MoHUA), Violet extension to IIT Gandhinagar (7 km/6 stns, proposal), Thaltej Gam–Sanathal, RTO–Jivraj–Narol–Naroda, Paldi–Apparel Park (under study), Sanand only as onward SWASA link; Surat: no Phase 2 proposal found (only Phase 1 Red/Green, both in app); Bhopal: rest of the 6-line master plan (2016 DPR, e.g. Bairagarh–Awadhpuri, Habibganj–Mandideep) and CM's 2023 Mandideep/Sehore announcement plus a Bhopal Metropolitan Region DPR in preparation (Feb 2026) — none sanctioned, no station lists; Indore: Indore–Pithampur corridor (DMRC DPR commissioned Jul 2024, CM named it in Sep 2026; no km/stations published), Maksi/Avantikapuri mentions, other master-plan lines (~124 km total, 4 more corridors) unsanctioned. Indore Yellow 'ring' 31.5 km = the app's Yellow line (Phase 1, sanctioned) — no missing segment."
+}

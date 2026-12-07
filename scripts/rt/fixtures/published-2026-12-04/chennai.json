@@ -1,0 +1,91 @@
+{
+ "operator": "CMRL",
+ "source": "https://x.com/cmrlofficial",
+ "fetchedAt": "2026-12-04T10:24:39+05:30",
+ "notices": [
+  {
+   "id": "2125874783841636407",
+   "operator": "CMRL",
+   "title": "Chennai Metro Rail Update: Yellow Line - The technical glitch has been rectified, paper QR ticketing options are now functioning…",
+   "date": "2026-11-26",
+   "url": "https://x.com/cmrlofficial/status/2125874783841636407",
+   "text": "Chennai Metro Rail Update: Yellow Line -\n\n\n\nThe technical glitch has been rectified, paper QR  ticketing options are now functioning normally in yellow Line.\n\n\n\nFor any further queries or assistance, passengers may contact our helpline at 1860 425 1515 or email us at customercare@cmrl.in \n\n\n\nYour journey matters to us. Thank you for choosing CMRL!",
+   "kind": "reopen",
+   "affects": "tickets",
+   "lines": [
+    "yellow"
+   ],
+   "from": null,
+   "until": null,
+   "seenAt": "2026-11-26T14:20:19+05:30"
+  },
+  {
+   "id": "2125866557523787943",
+   "operator": "CMRL",
+   "title": "Chennai Metro Rail Update: Yellow Line - Due to a technical glitch, paper QR tickets cannot be purchased at Metro Stations in the Yellow…",
+   "date": "2026-11-26",
+   "url": "https://x.com/cmrlofficial/status/2125866557523787943",
+   "text": "Chennai Metro Rail Update: Yellow Line -\n\n\n\nDue to a technical glitch, paper QR tickets cannot be purchased at Metro Stations in the Yellow Line.\n\n\n\nPassengers are requested to purchase tickets from the CMRL Mobile app, NCMC cards and others digital modes.\n\n\n\nRectification works are in progress. \n\n\n\nCMRL regrets the inconvenience caused.",
+   "kind": "disruption",
+   "affects": "tickets",
+   "lines": [
+    "yellow"
+   ],
+   "from": "2026-11-26T13:47:38+05:30",
+   "until": "2026-11-26T14:20:19+05:30",
+   "seenAt": "2026-11-26T13:47:38+05:30",
+   "endedBy": "2125874783841636407"
+  },
+  {
+   "id": "2125851157197394358",
+   "operator": "CMRL",
+   "title": "Yellow line services have resumed and are now operating normally.",
+   "date": "2026-11-26",
+   "url": "https://x.com/cmrlofficial/status/2125851157197394358",
+   "text": "Yellow line services have resumed and are now operating normally. \n\n\n\nCMRL regrets the inconvenience caused",
+   "kind": "reopen",
+   "affects": "trains",
+   "lines": [
+    "yellow"
+   ],
+   "from": null,
+   "until": null,
+   "seenAt": "2026-11-26T12:46:26+05:30"
+  },
+  {
+   "id": "2125848021237895171",
+   "operator": "CMRL",
+   "title": "Due to technical issues, train services on the Yellow Line are currently experiencing delays.",
+   "date": "2026-11-26",
+   "url": "https://x.com/cmrlofficial/status/2125848021237895171",
+   "text": "Due to technical issues, train services on the Yellow Line are currently experiencing delays. Further updates will be issued,  Further updates will be issued shortly.",
+   "kind": "disruption",
+   "affects": "trains",
+   "lines": [
+    "yellow"
+   ],
+   "from": "2026-11-26T12:33:59+05:30",
+   "until": "2026-11-26T12:46:26+05:30",
+   "seenAt": "2026-11-26T12:33:59+05:30",
+   "endedBy": "2125851157197394358"
+  },
+  {
+   "id": "2124518267368698025",
+   "operator": "CMRL",
+   "title": "Temporary revisions to morning train service timings on the Yellow Line from Poonamallee Bypass to Porur Junction via Vadapalani will…",
+   "date": "2026-11-22",
+   "url": "https://x.com/cmrlofficial/status/2124518267368698025",
+   "text": "Travel Update! 🚇\n\n\n\nTemporary revisions to morning train service timings on the Yellow Line from Poonamallee Bypass to Porur Junction via Vadapalani will come into effect from 24 November 2026 (Tuesday). Passengers are requested to take note and plan their journeys accordingly.\n\n\n\n#ChennaiMetro #CMRL #YellowLine #MetroUpdate #TravelAdvisory",
+   "kind": "notice",
+   "affects": "trains",
+   "lines": [
+    "yellow"
+   ],
+   "from": "2026-11-24T00:00:00+05:30",
+   "until": null,
+   "seenAt": "2026-11-22T20:30:01+05:30",
+   "imageText": "Service Update - Yellow Line\nTemporary Revision in\nMorning Train Service Timings\nL Morning train services\nWith effect from on the Yellow Line will\ncommence at\n0-0 24.11.2026 8 7500 AM\n(instead of the existing 6:00 AM)\nPoonamallee Porur Vadapalani\nBypass Junction\n\nTemporary Revision in Morning Train Service Timings on Yellow Line from\nPoonamallee bypass to Porur Junction connecting Vadapalani\nfrom 24-11-2026 (Tuesday).\nChennai Metro Rail Limited (CMRL) commenced the passenger services on the\nYellow Line between Poonamallee Bypass Metro Station and Porur Junction\nconnecting Vadapalani Metro Station in Oct 2026.\nTo facilitate the works related to the remaining seven Metro stations in this\nsection, CMRL has decided to temporarily revise the morning train service timings on\nthe Yellow Line as follows;\nWith effect from 24-11-2026 (Tuesday), morning train services on Yellow Line\nwill commence at 7:00 AM instead of the existing 6:00 AM.\nConsidering passenger demand, train services on Yellow Line are presently\noperated from 6:00 AM onwards. However, to expedite the commissioning of the\nupcoming seven metro stations between Porur Junction and Vadapalani for public\nuse, CMRL has decided to temporarily revise the morning train service timings on the\nYellow Line.\nWith effect from 24-11-2026 (Tuesday), morning train services on Yellow Line\nwill commence at 7:00 AM instead of the existing 6:00 AM. This temporary revision\nwill facilitate extended block hours in the section between Porur Junction and\nVadapalani, enabling CMRL to undertake and expedite the required train testing\nactivities, including testing of the Automatic Signalling System for Unattended Train\nOperations (UTO).\nCMRL understands that this temporary change may cause some\ninconvenience to passengers. However, this measure is essential to accelerate the\ncommissioning process and facilitate the early opening of the remaining stations in\nthe Porur—Vadapalani section, னர enhancing Metro connectivity and providing\ngreater convenience to the travelling public.\nPassengers are requested to kindly take note of the revised morning train\nservice timings and plan their journeys accordingly.",
+   "text_ta": "🚇 பயணிகள் கவனத்திற்கு!\n\n\n\nபூவிருந்தவல்லி புறவழிச்சாலை – போரூர் சந்திப்பு வழியாக வடபழனி மெட்ரோ நிலையத்தை இணைக்கும் மஞ்சள் வழித்தடத்தில், 24.11.2026 (செவ்வாய்க்கிழமை) முதல் காலை நேர மெட்ரோ இரயில் சேவை நேரங்களில் தற்காலிக மாற்றம் செய்யப்படுகிறது. பயணிகள் மாற்றியமைக்கப்பட்ட நேரங்களைக் கவனத்தில் கொள்ளுமாறு கேட்டுக் கொள்ளப்படுகிறது. \n\n\n\n#chennaimetro #CMRL #yellowline #metroupdate"
+  }
+ ]
+}

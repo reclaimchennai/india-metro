@@ -1,0 +1,18 @@
+{
+ "pune": {
+  "r.t.o. pune": "mangalwar_peth",
+  "pmc": "pmc_bhavan"
+ },
+ "nagpur": {
+  "south airport": "airport_south",
+  "airport": "airport",
+  "sitabuldi (n-s)": "sitabuldi",
+  "sitabuldi (e-w)": "sitabuldi",
+  "gaddi godam": "gaddi_godam_square",
+  "kadvi chowk": "kadvi_square",
+  "automative square": "automotive_square",
+  "chitaroli chowk": "chitar_oli_square",
+  "vaishno devi chowk": "vaishnodevi_square",
+  "lad chowk": "lad_square"
+ }
+}

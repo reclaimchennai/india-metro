@@ -1,0 +1,16 @@
+node_modules/
+.gradle/
+build/
+app/build/
+local.properties
+*.keystore
+*.jks
+keystore.properties
+*.apk
+*.aab
+*.idsig
+manifest-checksum.txt
+upload.jks
+.kotlin/
+app/src/main/assets/bundles/
+app/src/main/assets/engine/

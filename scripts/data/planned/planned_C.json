@@ -1,0 +1,1447 @@
+{
+ "mumbai": [
+  {
+   "name": "Line 8 (Gold) – CSMIA T2 to Navi Mumbai International Airport",
+   "short": "8",
+   "status": "approved",
+   "approval": "Maharashtra Cabinet Infrastructure Committee, Jan 2026 (Rs 22,862 cr; earlier state nod Jan 2025); PPP, CIDCO nodal agency; 9.25 km underground (T2–Ghatkopar) + 24.63 km elevated",
+   "opens": "2029",
+   "km": 35,
+   "extends": null,
+   "from_station_app_id": "csmia_t2",
+   "stations": [
+    {
+     "en": "CSMIA Terminal 2",
+     "local": "छत्रपती शिवाजी महाराज आंतरराष्ट्रीय विमानतळ टी२",
+     "lat": 19.10233,
+     "lon": 72.8744,
+     "approx": false,
+     "app_id": "csmia_t2"
+    },
+    {
+     "en": "Phoenix Mall (Kurla)",
+     "local": "फिनिक्स मॉल",
+     "lat": 19.08628,
+     "lon": 72.88922,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "S.G. Barve Marg",
+     "local": "एस.जी. बर्वे मार्ग",
+     "lat": 19.0758,
+     "lon": 72.877,
+     "approx": false,
+     "app_id": "sg_barve_marg"
+    },
+    {
+     "en": "Kurla",
+     "local": "कुर्ला",
+     "lat": 19.06582,
+     "lon": 72.88028,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Lokmanya Tilak Terminus",
+     "local": "लोकमान्य टिळक टर्मिनस",
+     "lat": 19.06947,
+     "lon": 72.89198,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Garodia Nagar",
+     "local": "गरोडिया नगर",
+     "lat": 19.07257,
+     "lon": 72.90232,
+     "approx": false,
+     "app_id": "garodia_nagar"
+    },
+    {
+     "en": "Baiganwadi",
+     "local": "बैगनवाडी",
+     "lat": 19.06278,
+     "lon": 72.92938,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Mankhurd",
+     "local": "मानखुर्द",
+     "lat": 19.04922,
+     "lon": 72.93123,
+     "approx": false,
+     "app_id": "mankhurd"
+    },
+    {
+     "en": "ISBT (Vashi)",
+     "local": "आयएसबीटी",
+     "lat": 19.068,
+     "lon": 72.99,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Vashi",
+     "local": "वाशी",
+     "lat": 19.06372,
+     "lon": 73.00025,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Sanpada",
+     "local": "सानपाडा",
+     "lat": 19.067,
+     "lon": 73.00923,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Juinagar",
+     "local": "जुईनगर",
+     "lat": 19.05595,
+     "lon": 73.01825,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "L.P. (Nerul)",
+     "local": "एल.पी.",
+     "lat": 19.04641,
+     "lon": 73.02544,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Nerul",
+     "local": "नेरुळ",
+     "lat": 19.03414,
+     "lon": 73.01968,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Seawoods",
+     "local": "सीवूड्स",
+     "lat": 19.02219,
+     "lon": 73.01874,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Apollo (CBD Belapur)",
+     "local": "अपोलो",
+     "lat": 19.0186,
+     "lon": 73.0289,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Sagar Sangam",
+     "local": "सागर संगम",
+     "lat": 19.005,
+     "lon": 73.033,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Targhar",
+     "local": "तरघर",
+     "lat": 18.99013,
+     "lon": 73.0344,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "NMIA West",
+     "local": "नवी मुंबई आंतरराष्ट्रीय विमानतळ पश्चिम",
+     "lat": 18.995,
+     "lon": 73.05,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "NMIA Terminal 2",
+     "local": "नवी मुंबई आंतरराष्ट्रीय विमानतळ टर्मिनल २",
+     "lat": 18.985,
+     "lon": 73.07,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gold_Line_(Mumbai_Metro)",
+    "https://ssmb.in/?p=27848",
+    "https://swarajyamag.com/amp/story/news-brief/maharashtra-govt-approves-metro-8-gold-line-to-seamlessly-connect-mumbai-and-navi-mumbai-airports"
+   ],
+   "color": "#b8860b"
+  },
+  {
+   "name": "Line 10 – Gaimukh to Shivaji Chowk (Mira Road)",
+   "short": "10",
+   "status": "approved",
+   "approval": "Maharashtra UDD revised GR 20 Aug 2026: Rs 8,535 cr incl. Ghodbunder Rd widening; 9.676 km fully elevated, 5 stations; MMRDA; 5-yr implementation (to Mar 2030)",
+   "opens": "2030",
+   "km": 9.676,
+   "extends": "l4",
+   "from_station_app_id": "gaimukh",
+   "stations": [
+    {
+     "en": "Gaimukh",
+     "local": "गायमुख",
+     "lat": 19.28443,
+     "lon": 72.94681,
+     "approx": false,
+     "app_id": "gaimukh"
+    },
+    {
+     "en": "Gaimukh Reti Bandar",
+     "local": "गायमुख रेती बंदर",
+     "lat": 19.288,
+     "lon": 72.93,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Chene Gaon",
+     "local": "चेने गाव",
+     "lat": 19.293,
+     "lon": 72.905,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Varsave Gaon (Versova Char Phata)",
+     "local": "वर्सावे गाव",
+     "lat": 19.2876,
+     "lon": 72.8907,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Kashimira",
+     "local": "काशिमिरा",
+     "lat": 19.27554,
+     "lon": 72.88419,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Shivaji Chowk (Mira Road) / Miragaon",
+     "local": "छत्रपती शिवाजी महाराज चौक (मिरा रोड)",
+     "lat": 19.27101,
+     "lon": 72.8807,
+     "approx": true,
+     "app_id": "miragaon"
+    }
+   ],
+   "sources": [
+    "https://www.freepressjournal.in/mumbai/maharashtra-approves-8535-crore-mumbai-metro-line-10-project-with-ghodbunder-road-widening",
+    "https://en.wikipedia.org/wiki/Green_Line_(Mumbai_Metro)"
+   ]
+  },
+  {
+   "name": "Line 11 – Anik Nagar (Wadala) to Gateway of India (underground)",
+   "short": "10",
+   "status": "approved",
+   "approval": "State cabinet infrastructure committee Aug 2025; UDD GR Sep 2025 (equity Centre/State Rs 3,137 cr each, JICA loan); budget 2026-27 lists Rs 23,487 cr; MMRCL; Centre's final sanction not confirmed; GPR survey tender May 2026",
+   "opens": "2031",
+   "km": 17.5,
+   "extends": null,
+   "from_station_app_id": "anik_nagar_bus_depot",
+   "stations": [
+    {
+     "en": "Anik Nagar Bus Depot",
+     "local": "आणिक नगर बस डेपो",
+     "lat": 19.04583,
+     "lon": 72.87863,
+     "approx": false,
+     "app_id": "anik_nagar_bus_depot"
+    },
+    {
+     "en": "Wadala Depot",
+     "local": "वडाळा डेपो",
+     "lat": 19.03948,
+     "lon": 72.87623,
+     "approx": false,
+     "app_id": "wadala_depot"
+    },
+    {
+     "en": "CGS Colony",
+     "local": "सीजीएस कॉलनी",
+     "lat": 19.02912,
+     "lon": 72.86886,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Ganesh Nagar",
+     "local": "गणेश नगर",
+     "lat": 19.01853,
+     "lon": 72.86599,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "BPT Hospital",
+     "local": "बीपीटी हॉस्पिटल",
+     "lat": 19.01187,
+     "lon": 72.86227,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Sewri",
+     "local": "शिवडी",
+     "lat": 18.99852,
+     "lon": 72.85505,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Hay Bunder",
+     "local": "गवत बंदर",
+     "lat": 18.99028,
+     "lon": 72.85432,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Darukhana",
+     "local": "दारुखाना",
+     "lat": 18.978,
+     "lon": 72.846,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Byculla",
+     "local": "भायखळा",
+     "lat": 18.97662,
+     "lon": 72.83279,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Nagpada Junction",
+     "local": "नागपाडा जंक्शन",
+     "lat": 18.96668,
+     "lon": 72.82874,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Bhendi Bazaar",
+     "local": "भेंडी बाजार",
+     "lat": 18.95731,
+     "lon": 72.83186,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "CSMT",
+     "local": "छत्रपती शिवाजी महाराज टर्मिनस",
+     "lat": 18.94083,
+     "lon": 72.83186,
+     "approx": false,
+     "app_id": "csmt"
+    },
+    {
+     "en": "Horniman Circle",
+     "local": "हॉर्निमन सर्कल",
+     "lat": 18.93212,
+     "lon": 72.83429,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Gateway of India",
+     "local": "गेटवे ऑफ इंडिया",
+     "lat": 18.92197,
+     "lon": 72.83457,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Line_11_(Mumbai_Metro)",
+    "https://swarajyamag.com/amp/story/news-brief/maharashtra-clears-rs-23487-crore-mumbai-metro-line-11-from-wadala-to-gateway-of-india",
+    "https://ssmb.in/2026/05/21/mmrc-floats-gpr-survey-tender-as-groundwork-begins-for-₹23487-crore-mumbai-metro-line-11/"
+   ],
+   "color": "#2e9e47"
+  },
+  {
+   "name": "Line 11 north extension – Bandra Terminus to Anik Nagar via Dharavi, Sion",
+   "short": "11",
+   "status": "proposed",
+   "approval": "State directive Mar 2026 (line made independent of Line 4, extended to Bandra Terminus); MMRC GPR survey tender May 2026 for ~6.9 km Wadala–Bandra Terminus; alignment not final",
+   "opens": null,
+   "km": 6.9,
+   "extends": null,
+   "from_station_app_id": "anik_nagar_bus_depot",
+   "stations": [
+    {
+     "en": "Bandra Terminus",
+     "local": "वांद्रे टर्मिनस",
+     "lat": 19.06239,
+     "lon": 72.84092,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Bandra",
+     "local": "वांद्रे",
+     "lat": 19.05507,
+     "lon": 72.84014,
+     "approx": true,
+     "app_id": "bandra"
+    },
+    {
+     "en": "Central Dharavi",
+     "local": "मध्य धारावी",
+     "lat": 19.0446,
+     "lon": 72.8586,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Sion",
+     "local": "सायन",
+     "lat": 19.048,
+     "lon": 72.86428,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Chunabhatti",
+     "local": "चुनाभट्टी",
+     "lat": 19.05177,
+     "lon": 72.8691,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Anik Nagar Bus Depot",
+     "local": "आणिक नगर बस डेपो",
+     "lat": 19.04583,
+     "lon": 72.87863,
+     "approx": false,
+     "app_id": "anik_nagar_bus_depot"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Line_11_(Mumbai_Metro)",
+    "https://ssmb.in/2026/05/21/mmrc-floats-gpr-survey-tender-as-groundwork-begins-for-₹23487-crore-mumbai-metro-line-11/"
+   ],
+   "color": "#2e9e47"
+  },
+  {
+   "name": "Line 13 (Purple) – Mira Road (SCB Stadium) to Virar",
+   "short": "13",
+   "status": "approved",
+   "approval": "State Cabinet Infrastructure Committee 18 Aug 2026; DPR GR (UDD) 3 Sep 2026; Rs 17,725 cr; 25.03 km, 16 stations (13 elevated, 3 underground); MMRDA; 4.92 km road-cum-metro bridge over Vasai Creek via Panju; depot Chikhal Dongri; 5 years",
+   "opens": "2031",
+   "km": 25.03,
+   "from_station_app_id": "subhash_chandra_bose_stadium",
+   "stations": [
+    {
+     "en": "Netaji Subhash Chandra Bose Stadium",
+     "local": "नेताजी सुभाषचंद्र बोस स्टेडियम",
+     "lat": 19.29424,
+     "lon": 72.84313,
+     "approx": false,
+     "app_id": "subhash_chandra_bose_stadium"
+    },
+    {
+     "en": "Naigaon",
+     "local": "नायगाव",
+     "lat": 19.35109,
+     "lon": 72.84652,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Vasai",
+     "local": "वसई",
+     "lat": 19.38267,
+     "lon": 72.83202,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Nalasopara",
+     "local": "नालासोपारा",
+     "lat": 19.4179,
+     "lon": 72.81857,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Virar",
+     "local": "विरार",
+     "lat": 19.45531,
+     "lon": 72.81182,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://www.freepressjournal.in/mumbai/mumbai-metro-line-13-17725-crore-corridor-connecting-mira-bhayandar-with-vasai-virar-gets-maharashtra-govt-nod",
+    "https://indianinfrastructure.com/2026/08/19/maharashtra-government-approves-mumbai-metro-line-13-project/"
+   ],
+   "color": "#8e44ad"
+  },
+  {
+   "name": "Line 14 (Magenta) – Kanjurmarg to Badlapur",
+   "short": "14",
+   "status": "dpr",
+   "approval": "Earlier DPR (Milan Metro) vetted by IIT Bombay but found deficient; MMRDA re-tendered DPR/feasibility consultancy Apr–Jun 2026 (~43.7 km); no state approval yet",
+   "opens": null,
+   "km": 43.7,
+   "extends": null,
+   "from_station_app_id": "kanjurmarg",
+   "stations": [
+    {
+     "en": "Kanjurmarg",
+     "local": "कांजूरमार्ग",
+     "lat": 19.1293,
+     "lon": 72.9283,
+     "approx": true,
+     "app_id": "kanjurmarg"
+    },
+    {
+     "en": "Ghansoli",
+     "local": "घणसोली",
+     "lat": 19.11627,
+     "lon": 73.00808,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Mahape",
+     "local": "महापे",
+     "lat": 19.1093,
+     "lon": 73.02357,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Shil Phata",
+     "local": "शीळ फाटा",
+     "lat": 19.14304,
+     "lon": 73.04679,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Nilje",
+     "local": "निळजे",
+     "lat": 19.16388,
+     "lon": 73.08012,
+     "approx": true,
+     "app_id": "nilje_gaon"
+    },
+    {
+     "en": "Ambernath",
+     "local": "अंबरनाथ",
+     "lat": 19.21015,
+     "lon": 73.18447,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Badlapur",
+     "local": "बदलापूर",
+     "lat": 19.16665,
+     "lon": 73.24,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://swarajyamag.com/news-brief/mmrda-revives-437-km-metro-line-14-project-floats-fresh-tender-for-feasibility-study-on-kanjurmargbadlapur-corridor",
+    "https://navbharatlive.com/maharashtra/mumbai/mmrda-metro-line-14-new-dpr-kanjurmarg-badlapur-project-1824308.html"
+   ],
+   "color": "#c2185b"
+  },
+  {
+   "name": "Line 5 Phase 2 – Dhamankar Naka (Bhiwandi) to Durgadi (Kalyan)",
+   "short": "5",
+   "status": "sanctioned",
+   "approval": "Revised alignment (3 km underground at Bhiwandi) – state approval Apr 2026; Union Government approval 29 Aug 2026 (integrated Line 5 Ph-2 + 5A, 34.2 km/19 stations, Rs 18,131 cr); MMRDA civil bids invited 11 Jul 2026, 48-month contract",
+   "opens": "2030",
+   "km": 10.47,
+   "extends": "l5",
+   "from_station_app_id": "dhamankar_naka",
+   "stations": [
+    {
+     "en": "Dhamankar Naka",
+     "local": "धामणकर नाका",
+     "lat": 19.288,
+     "lon": 73.0545,
+     "approx": true,
+     "app_id": "dhamankar_naka"
+    },
+    {
+     "en": "Bhiwandi (underground)",
+     "local": "भिवंडी",
+     "lat": 19.2985,
+     "lon": 73.0625,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Gopal Nagar",
+     "local": "गोपाळ नगर",
+     "lat": 19.29761,
+     "lon": 73.06424,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Temghar",
+     "local": "टेमघर",
+     "lat": 19.27872,
+     "lon": 73.07796,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Rajnoli Village",
+     "local": "रांजणोली गाव",
+     "lat": 19.266,
+     "lon": 73.087,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Govegaon MIDC",
+     "local": "गोवेगाव एमआयडीसी",
+     "lat": 19.26,
+     "lon": 73.093,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Kongaon",
+     "local": "कोनगाव",
+     "lat": 19.2529,
+     "lon": 73.0987,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Durgadi",
+     "local": "दुर्गाडी",
+     "lat": 19.2453,
+     "lon": 73.11868,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Orange_Line_(Mumbai_Metro)",
+    "https://indianinfrastructure.com/2026/09/03/union-government-approves-mumbai-metro-line-5-5a-project/",
+    "https://www.freepressjournal.in/mumbai/mumbai-metro-line-5-extension-to-ulhasnagar-to-be-completed-in-48-months-mmrda-invites-bids-for-next-phases"
+   ]
+  },
+  {
+   "name": "Line 5A – Durgadi to Ulhasnagar (with Kalyan spur)",
+   "short": "5A",
+   "status": "sanctioned",
+   "approval": "State approval Apr 2026; Union Government 29 Aug 2026; 11.83 km, 7 elevated stations, Rs 4,063 cr; MMRDA GC tender 2026",
+   "opens": "2031",
+   "km": 11.83,
+   "extends": "l5",
+   "from_station_app_id": null,
+   "stations": [
+    {
+     "en": "Durgadi",
+     "local": "दुर्गाडी",
+     "lat": 19.2453,
+     "lon": 73.11868,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Khadakpada",
+     "local": "खडकपाडा",
+     "lat": 19.2525,
+     "lon": 73.13738,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Bhoirwadi",
+     "local": "भोईरवाडी",
+     "lat": 19.25086,
+     "lon": 73.14349,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Chhatrapati Shivaji Path",
+     "local": "छत्रपती शिवाजी पथ",
+     "lat": 19.242,
+     "lon": 73.152,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Shanti Nagar",
+     "local": "शांती नगर",
+     "lat": 19.233,
+     "lon": 73.156,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Chhatrapati Shivaji Chowk",
+     "local": "छत्रपती शिवाजी चौक",
+     "lat": 19.225,
+     "lon": 73.159,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Ulhasnagar",
+     "local": "उल्हासनगर",
+     "lat": 19.21764,
+     "lon": 73.16363,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Kalyan (spur)",
+     "local": "कल्याण",
+     "lat": 19.23522,
+     "lon": 73.13449,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://swarajyamag.com/news-brief/big-push-for-mumbai-metro-5-as-centre-approves-durgadi-kalyan-extension-ulhasnagar-spur",
+    "https://swarajyamag.com/news-brief/mmrda-advances-mumbai-metro-line-5-extension-to-ulhasnagar-with-fresh-tender-invitations",
+    "https://indianinfrastructure.com/2026/09/03/union-government-approves-mumbai-metro-line-5-5a-project/"
+   ]
+  },
+  {
+   "name": "Navi Mumbai Metro Line 2 – Pendhar to NMIA via Taloja MIDC, Kalamboli, Kamothe, Khandeshwar",
+   "short": "NM2",
+   "status": "approved",
+   "approval": "Maharashtra Cabinet Infrastructure Committee 2026 (Lines 1A+2, Rs 5,575 cr; budget Mar 2026); TOD in-principle Jun 2026; CIDCO; merges old Lines 2 (MIDC–Khandeshwar), 3 (Pendhar–MIDC), 4 (Khandeshwar–NMIA); 14.07 km",
+   "opens": null,
+   "km": 14.07,
+   "extends": "nm1",
+   "from_station_app_id": "pendhar",
+   "stations": [
+    {
+     "en": "Pendhar",
+     "local": "पेंढार",
+     "lat": 19.07221,
+     "lon": 73.09784,
+     "approx": false,
+     "app_id": "pendhar"
+    },
+    {
+     "en": "MIDC Taloja 1",
+     "local": "एमआयडीसी तळोजा १",
+     "lat": 19.068,
+     "lon": 73.106,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "MIDC Taloja 2",
+     "local": "एमआयडीसी तळोजा २",
+     "lat": 19.06149,
+     "lon": 73.11614,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Kasadi",
+     "local": "कासाडी",
+     "lat": 19.05,
+     "lon": 73.118,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Sector 13 Kalamboli",
+     "local": "सेक्टर १३ कळंबोली",
+     "lat": 19.04,
+     "lon": 73.112,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Sector 7E Kalamboli",
+     "local": "सेक्टर ७ई कळंबोली",
+     "lat": 19.033,
+     "lon": 73.105,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Sector 2E Kalamboli",
+     "local": "सेक्टर २ई कळंबोली",
+     "lat": 19.028,
+     "lon": 73.099,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Sector 10 Kamothe",
+     "local": "सेक्टर १० कामोठे",
+     "lat": 19.0196,
+     "lon": 73.0955,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Khandeshwar",
+     "local": "खांदेश्वर",
+     "lat": 19.00735,
+     "lon": 73.09528,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "NMIA (Terminal 4)",
+     "local": "नवी मुंबई आंतरराष्ट्रीय विमानतळ",
+     "lat": 18.995,
+     "lon": 73.075,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://www.freepressjournal.in/mumbai/maharashtra-clears-tod-plan-for-navi-mumbai-metro-lines-1a-2-cidco-takes-over-planning-role",
+    "https://curlytales.com/india/trending/after-years-navi-mumbai-metros-nd-corridor-gets-approved-stations-areas-budget-more/",
+    "https://www.aurumproptech.in/pulse/media/maharashtra-approves-5575-crore-navi-mumbai-metro-expansion"
+   ]
+  },
+  {
+   "name": "Navi Mumbai Metro Line 1A – CBD Belapur to Sagar Sangam",
+   "short": "NM1A",
+   "status": "approved",
+   "approval": "Maharashtra Cabinet Infrastructure Committee 2026 with Line 2 (Rs 5,575 cr combined); CIDCO; 3.02 km; links Line 1 with Line 8 at Sagar Sangam",
+   "opens": null,
+   "km": 3.02,
+   "extends": "nm1",
+   "from_station_app_id": "cbd_belapur",
+   "stations": [
+    {
+     "en": "CBD Belapur",
+     "local": "सी.बी.डी. बेलापूर",
+     "lat": 19.0206,
+     "lon": 73.04027,
+     "approx": false,
+     "app_id": "cbd_belapur"
+    },
+    {
+     "en": "Sagar Sangam",
+     "local": "सागर संगम",
+     "lat": 19.005,
+     "lon": 73.033,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://www.freepressjournal.in/mumbai/maharashtra-clears-tod-plan-for-navi-mumbai-metro-lines-1a-2-cidco-takes-over-planning-role"
+   ]
+  }
+ ],
+ "pune": [
+  {
+   "name": "Nigdi (Bhakti Shakti) – Wakad – Nashik Phata – Chakan",
+   "short": "Nigdi–Chakan",
+   "status": "dpr",
+   "approval": "Maha Metro revised DPR Jul 2026 (45.3 km, 34 stations, ~Rs 12,937 cr, six-coach); PCMC General Body approved DPR with conditions 5 Sep 2026; to state govt next",
+   "opens": null,
+   "km": 45.3,
+   "extends": null,
+   "from_station_app_id": "bhakti_shakti",
+   "stations": [
+    {
+     "en": "Bhakti Shakti Chowk",
+     "local": "भक्ती शक्ती चौक",
+     "lat": 18.66256,
+     "lon": 73.77457,
+     "approx": false,
+     "app_id": "bhakti_shakti"
+    },
+    {
+     "en": "Transport Nagar",
+     "local": "ट्रान्सपोर्ट नगर",
+     "lat": 18.6585,
+     "lon": 73.766,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Ganesh Nagar",
+     "local": "गणेश नगर",
+     "lat": 18.66,
+     "lon": 73.756,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Adarsh Nagar",
+     "local": "आदर्श नगर",
+     "lat": 18.661,
+     "lon": 73.745,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Mukai Chowk",
+     "local": "मुकाई चौक",
+     "lat": 18.66038,
+     "lon": 73.73157,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Ravet",
+     "local": "रावेत",
+     "lat": 18.64327,
+     "lon": 73.74506,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Punawale Gaon",
+     "local": "पुनावळे गाव",
+     "lat": 18.6395,
+     "lon": 73.742,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Punawale",
+     "local": "पुनावळे",
+     "lat": 18.63,
+     "lon": 73.745,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Tathawade Gaon",
+     "local": "ताथवडे गाव",
+     "lat": 18.623,
+     "lon": 73.748,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Tathawade",
+     "local": "ताथवडे",
+     "lat": 18.6154,
+     "lon": 73.75019,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Bhumkar Chowk",
+     "local": "भूमकर चौक",
+     "lat": 18.61221,
+     "lon": 73.75204,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Bhujbal Chowk",
+     "local": "भुजबळ चौक",
+     "lat": 18.592,
+     "lon": 73.75721,
+     "approx": true,
+     "app_id": "wakad_chowk"
+    },
+    {
+     "en": "Wakad",
+     "local": "वाकड",
+     "lat": 18.598,
+     "lon": 73.77,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Vishal Nagar Corner",
+     "local": "विशाल नगर कॉर्नर",
+     "lat": 18.58,
+     "lon": 73.785,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Kokane Chowk",
+     "local": "कोकणे चौक",
+     "lat": 18.59725,
+     "lon": 73.79037,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Pimple Saudagar",
+     "local": "पिंपळे सौदागर",
+     "lat": 18.59816,
+     "lon": 73.79777,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Pimple Gurav",
+     "local": "पिंपळे गुरव",
+     "lat": 18.58745,
+     "lon": 73.82131,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Nashik Phata",
+     "local": "नाशिक फाटा",
+     "lat": 18.6093,
+     "lon": 73.8201,
+     "approx": false,
+     "app_id": "nashik_phata"
+    },
+    {
+     "en": "Sant Tukaram Nagar",
+     "local": "संत तुकाराम नगर",
+     "lat": 18.61452,
+     "lon": 73.81575,
+     "approx": false,
+     "app_id": "sant_tukaram_nagar"
+    },
+    {
+     "en": "Vallabh Nagar",
+     "local": "वल्लभ नगर",
+     "lat": 18.61609,
+     "lon": 73.81426,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Gawli Matha Chowk",
+     "local": "गवळी माथा चौक",
+     "lat": 18.625,
+     "lon": 73.826,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Century Enka Corner",
+     "local": "सेंच्युरी एन्का कॉर्नर",
+     "lat": 18.63,
+     "lon": 73.833,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Landewadi",
+     "local": "लांडेवाडी",
+     "lat": 18.628,
+     "lon": 73.84,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Bhosari Gaon",
+     "local": "भोसरी गाव",
+     "lat": 18.632,
+     "lon": 73.846,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Bhosari Sector 1",
+     "local": "भोसरी सेक्टर १",
+     "lat": 18.642,
+     "lon": 73.845,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Godown Chowk",
+     "local": "गोडाऊन चौक",
+     "lat": 18.652,
+     "lon": 73.843,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "PIECC (Moshi)",
+     "local": "पुणे आंतरराष्ट्रीय प्रदर्शन व संमेलन केंद्र",
+     "lat": 18.66188,
+     "lon": 73.84181,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Bharat Mata Chowk Moshi",
+     "local": "भारत माता चौक मोशी",
+     "lat": 18.675,
+     "lon": 73.845,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Chimbli Phata",
+     "local": "चिंबळी फाटा",
+     "lat": 18.695,
+     "lon": 73.848,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Barge Wasti",
+     "local": "बर्गे वस्ती",
+     "lat": 18.708,
+     "lon": 73.85,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Kuruli",
+     "local": "कुरुळी",
+     "lat": 18.723,
+     "lon": 73.852,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Alandi Phata",
+     "local": "आळंदी फाटा",
+     "lat": 18.738,
+     "lon": 73.855,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Nanekarwadi",
+     "local": "नाणेकरवाडी",
+     "lat": 18.75,
+     "lon": 73.858,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Chakan",
+     "local": "चाकण",
+     "lat": 18.76231,
+     "lon": 73.86254,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://indianinfrastructure.com/2026/07/29/maha-metro-submits-revised-dpr-for-nigdi-chakan-metro-project/",
+    "https://www.thebridgechronicle.com/pune/pune-bhakti-shakti-chakan-metro-dpr-approved-land-acquisition-conditions-agn97",
+    "https://www.punekarnews.in/?p=240958"
+   ],
+   "color": "#7f8c3a"
+  },
+  {
+   "name": "Purple Line extension Katraj – Khed Shivapur",
+   "short": "1",
+   "status": "proposed",
+   "approval": "PMC General Body resolution Apr 2026 (with other suburban extensions, ~20 km total), sent to state govt",
+   "opens": null,
+   "km": null,
+   "extends": "purple",
+   "from_station_app_id": "katraj",
+   "stations": [
+    {
+     "en": "Katraj",
+     "local": "कात्रज",
+     "lat": 18.44657,
+     "lon": 73.85901,
+     "approx": false,
+     "app_id": "katraj"
+    },
+    {
+     "en": "Khed Shivapur",
+     "local": "खेड शिवापूर",
+     "lat": 18.33911,
+     "lon": 73.83927,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://navbharatlive.com/maharashtra/pune/pune-metro-expansion-new-routes-approval-20km-extension-1697473.html"
+   ]
+  },
+  {
+   "name": "Line 4 extension Khadakwasla – Donje",
+   "short": "4",
+   "status": "proposed",
+   "approval": "Raised in PMC General Body Apr 2026 (approval of this item unclear)",
+   "opens": null,
+   "km": null,
+   "extends": "l4",
+   "from_station_app_id": "khadakwasla",
+   "stations": [
+    {
+     "en": "Khadakwasla",
+     "local": "खडकवासला",
+     "lat": 18.4445,
+     "lon": 73.7853,
+     "approx": true,
+     "app_id": "khadakwasla"
+    },
+    {
+     "en": "Donje",
+     "local": "डोणजे",
+     "lat": 18.41218,
+     "lon": 73.76659,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://navbharatlive.com/maharashtra/pune/pune-metro-expansion-new-routes-approval-20km-extension-1697473.html"
+   ]
+  },
+  {
+   "name": "Khadakwasla – Hinjewadi corridor",
+   "short": null,
+   "status": "proposed",
+   "approval": "Union MoS / Pune MP Murlidhar Mohol directed DPR preparation, Mar 2026 (replacing earlier Chandani Chowk–Hinjewadi idea)",
+   "opens": null,
+   "km": null,
+   "extends": null,
+   "from_station_app_id": "khadakwasla",
+   "stations": [
+    {
+     "en": "Khadakwasla",
+     "local": "खडकवासला",
+     "lat": 18.4445,
+     "lon": 73.7853,
+     "approx": true,
+     "app_id": "khadakwasla"
+    },
+    {
+     "en": "Hinjewadi",
+     "local": "हिंजवडी",
+     "lat": 18.59275,
+     "lon": 73.73822,
+     "approx": true,
+     "app_id": "shivaji_chowk_hinjawadi"
+    }
+   ],
+   "sources": [
+    "https://swarajyamag.com/amp/story/news-brief/direct-metro-link-to-pune-airport-cleared-khadakwaslahinjewadi-corridor-dpr-to-be-prepared"
+   ],
+   "color": "#8d6e63"
+  },
+  {
+   "name": "Pune Airport metro link",
+   "short": null,
+   "status": "proposed",
+   "approval": "Alignment finalised after evaluating six options, announced by M. Mohol 4 Mar 2026; route/stations not published",
+   "opens": null,
+   "km": null,
+   "extends": "aqua",
+   "from_station_app_id": "ramwadi",
+   "stations": [
+    {
+     "en": "Ramwadi / Viman Nagar (link point, assumed)",
+     "local": "रामवाडी",
+     "lat": 18.55703,
+     "lon": 73.90856,
+     "approx": true,
+     "app_id": "ramwadi"
+    },
+    {
+     "en": "Pune Airport",
+     "local": "पुणे आंतरराष्ट्रीय विमानतळ",
+     "lat": 18.58037,
+     "lon": 73.91823,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://swarajyamag.com/amp/story/news-brief/direct-metro-link-to-pune-airport-cleared-khadakwaslahinjewadi-corridor-dpr-to-be-prepared"
+   ]
+  },
+  {
+   "name": "Aqua Line extension Chandani Chowk – Pirangut",
+   "short": "2",
+   "status": "proposed",
+   "approval": "PMC proposal (2026) sent for review; no approval",
+   "opens": null,
+   "km": null,
+   "extends": "aqua",
+   "from_station_app_id": "chandani_chowk",
+   "stations": [
+    {
+     "en": "Chandani Chowk",
+     "local": "चांदणी चौक",
+     "lat": 18.50764,
+     "lon": 73.7867,
+     "approx": false,
+     "app_id": "chandani_chowk"
+    },
+    {
+     "en": "Pirangut",
+     "local": "पिरंगुट",
+     "lat": 18.51128,
+     "lon": 73.67901,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://propnewstime.com/latestnewsstories/MjkyMjU=/pune-corporators-push-for-metro-expansion-to-pirangut-dehu-road-and-alandi-road"
+   ]
+  }
+ ],
+ "nagpur": [
+  {
+   "name": "Phase 3: Sitabuldi (Kasturchand Park) – Koradi",
+   "short": null,
+   "status": "proposed",
+   "approval": "CMP 2025 corridor; Maha Metro feasibility study Oct 2025; Phase 3 DPR contract (RITES) 2026; ~11.5 km (3 km underground), 10 stations, ~Rs 3,500 cr",
+   "opens": null,
+   "km": 11.5,
+   "extends": null,
+   "from_station_app_id": "kasturchand_park",
+   "stations": [
+    {
+     "en": "Kasturchand Park",
+     "local": "कस्तुरचंद पार्क",
+     "lat": 21.15436,
+     "lon": 79.08148,
+     "approx": false,
+     "app_id": "kasturchand_park"
+    },
+    {
+     "en": "Koradi",
+     "local": "कोराडी",
+     "lat": 21.247,
+     "lon": 79.105,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://indianinfrastructure.com/2025/10/23/maha-metro-commences-feasibility-study-for-sitabuldi-koradi-corridor-under-nagpur-metro-phase-iii-project/",
+    "https://www.thehitavada.com/Encyc/2026/2/12/nagpur-metro-to-get-129-km-network-largest-among-indian-tier-2-cities.html"
+   ],
+   "color": "#7f8c3a"
+  },
+  {
+   "name": "Phase 3: Mankapur Square – Rachana Junction (Inner Ring Road)",
+   "short": null,
+   "status": "proposed",
+   "approval": "CMP 2025; Phase 3 DPR under preparation (RITES) 2026; ~25 km",
+   "opens": null,
+   "km": 25,
+   "extends": null,
+   "from_station_app_id": null,
+   "stations": [
+    {
+     "en": "Mankapur Square",
+     "local": "मानकापूर चौक",
+     "lat": 21.18781,
+     "lon": 79.07909,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Rachana Ring Road Junction",
+     "local": "रचना रिंग रोड जंक्शन",
+     "lat": 21.12152,
+     "lon": 79.02941,
+     "approx": false,
+     "app_id": "rachana_ring_road"
+    }
+   ],
+   "sources": [
+    "https://www.thehitavada.com/Encyc/2026/2/12/nagpur-metro-to-get-129-km-network-largest-among-indian-tier-2-cities.html"
+   ]
+  },
+  {
+   "name": "Phase 3: MIDC ESR – CEAT (Butibori)",
+   "short": null,
+   "status": "proposed",
+   "approval": "CMP 2025; Phase 3 DPR under preparation; ~3 km",
+   "opens": null,
+   "km": 3,
+   "extends": "orange",
+   "from_station_app_id": "midc_esr",
+   "stations": [
+    {
+     "en": "MIDC ESR",
+     "local": "एमआयडीसी ईएसआर",
+     "lat": 20.905,
+     "lon": 78.97,
+     "approx": true,
+     "app_id": "midc_esr"
+    },
+    {
+     "en": "CEAT (Butibori)",
+     "local": "सिएट बुटीबोरी",
+     "lat": 20.9,
+     "lon": 78.945,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://www.thehitavada.com/Encyc/2026/2/12/nagpur-metro-to-get-129-km-network-largest-among-indian-tier-2-cities.html"
+   ]
+  },
+  {
+   "name": "Phase 3: Khapri / Metro City – New Nagpur",
+   "short": null,
+   "status": "proposed",
+   "approval": "CMP 2025; Phase 3 DPR under preparation; ~15 km; branch point (Khapri vs Metro City) not final",
+   "opens": null,
+   "km": 15,
+   "extends": "orange",
+   "from_station_app_id": "metro_city",
+   "stations": [
+    {
+     "en": "Metro City",
+     "local": "मेट्रो सिटी",
+     "lat": 21.01473,
+     "lon": 79.03619,
+     "approx": true,
+     "app_id": "metro_city"
+    },
+    {
+     "en": "New Nagpur",
+     "local": "नवीन नागपूर",
+     "lat": 21.06,
+     "lon": 78.99,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://swarajyamag.com/amp/story/news-brief/nagpur-metro-phase-3-set-for-major-expansion-network-may-extend-to-new-nagpur-and-deeper-into-butibori",
+    "https://www.constructionworld.in/amp/transport-infrastructure/metro-rail-and-railways-infrastructure/rites-awarded-dpr-contract-for-nagpur-metro-phase-three/94573"
+   ]
+  }
+ ],
+ "fixes": [
+  "Mumbai Line 5 (l5): app ends at Dhamankar Naka. Phase 2 Dhamankar Naka–Durgadi (Bhiwandi section partly underground) and Line 5A Durgadi–Ulhasnagar (+Kalyan spur) were approved by the state (Apr 2026) and the Centre (29 Aug 2026); add as planned sections. Old alignment to Kalyan APMC via Sahajanand Chowk/Kalyan station is superseded.",
+  "Mumbai Line 11 is no longer a Line 4 (Green) branch: MMRCL announced in Mar 2026 it will be an independent line (Bandra Terminus–Gateway of India); model it as its own line, not a section of l4.",
+  "Mumbai Navi Mumbai: CIDCO's old Lines 2/3/4 (MIDC–Khandeshwar, Pendhar–MIDC, Khandeshwar–NMIA) are now one 'Line 2' Pendhar–NMIA (14.07 km) plus 'Line 1A' Belapur–Sagar Sangam (3.02 km).",
+  "Mumbai Line 12 (l12) opens '2027-12' in app; Wikipedia's construction table says Dec 2032 – verify (likely wiki error; MMRDA has cited 2027).",
+  "Mumbai Line 2B: Wikipedia lists the western terminus as 'ESIC Nagar' beyond Prem Nagar – check app's westernmost 2B station naming (hrhk_mandir_juhu/andheri_west).",
+  "Pune Line 3 (pink): CMRS cleared the whole 23 km by late Sep 2026; PMRDA now plans to open 17 of 23 stations first; inauguration held up by the Legislative Council election code (counting 27 Oct 2026) – app's 'maan→rk_laxman_museum 2026-11' section is roughly right but the first phase may run beyond RK Laxman Museum.",
+  "Nagpur: Phase 2 (Kanhan/Kanhan Town, Butibori MIDC ESR, Transport Nagar, Hingna) is already complete in the app; no corrections found."
+ ],
+ "notes": "Line 13 and Line 14 station lists are not published (16 stations / DPR being redone); only corridor anchor points given, all approx. Line 10 station names from Swarajya (Gaimukh Reti Bandar, Chena Gaon, Varsova Gaon, Kashimira, Miragaon); GR says terminus 'Chhatrapati Shivaji Maharaj Chowk, Mira Road' – mapped to app 'miragaon' tentatively. Line 8 station list is from Wikipedia (pre-Jan-2026 alignment); the Jan 2026 approval describes 9.25 km underground T2–Ghatkopar + 24.63 km elevated, so stations may change; coords for ISBT, Sagar Sangam, NMIA West/T2 are guesses. Line 11 core-station coords are OSM 'proposed' station nodes (approx:false); Darukhana estimated. Nigdi–Chakan: 34-station order from Indian Infrastructure (Jul 2026 revised DPR); most coords are locality geocodes/interpolations (approx). It meets Line 3 near Wakad/Bhujbal Chowk (wakad_chowk) – exact interchange station unclear. Not included (no formal proposal found in 2026): Hinjewadi–Chakan, Wagholi–Shirur, Pune–Talegaon metro, HCMTR (a PMC elevated road/transit corridor, not metro), Mumbai Monorail extensions. Thane ring (app 'construction 2029') and Monorail not re-verified. Geocoding: Photon (OSM) and Nominatim; all non-app station coords marked approx except OSM proposed-station nodes."
+}

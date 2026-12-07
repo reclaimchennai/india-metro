@@ -1,0 +1,2448 @@
+{
+ "delhi": [
+  {
+   "name": "Rithala–Narela–Nathupur (Kundli)",
+   "short": "1 (Red Line extension, Phase 4)",
+   "status": "sanctioned",
+   "approval": "Union Cabinet, 6 Dec 2024 (Rs 6,230 cr; 4-year schedule); tenders/early works 2025–26",
+   "opens": "2029",
+   "km": 26.463,
+   "extends": "red",
+   "from_station_app_id": "rithala",
+   "stations": [
+    {
+     "en": "Rithala",
+     "local": "रिठाला",
+     "lat": 28.72081,
+     "lon": 77.10718,
+     "approx": false,
+     "app_id": "rithala"
+    },
+    {
+     "en": "Rohini Sector 25",
+     "local": "रोहिणी सेक्टर 25",
+     "lat": 28.72732,
+     "lon": 77.09816,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Rohini Sector 26",
+     "local": "रोहिणी सेक्टर 26",
+     "lat": 28.73285,
+     "lon": 77.09011,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Rohini Sector 31",
+     "local": "रोहिणी सेक्टर 31",
+     "lat": 28.73938,
+     "lon": 77.07999,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Rohini Sector 32",
+     "local": "रोहिणी सेक्टर 32",
+     "lat": 28.74324,
+     "lon": 77.07082,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Rohini Sector 36",
+     "local": "रोहिणी सेक्टर 36",
+     "lat": 28.74789,
+     "lon": 77.06174,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Barwala",
+     "local": "बरवाला",
+     "lat": 28.76072,
+     "lon": 77.05898,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Rohini Sector 35",
+     "local": "रोहिणी सेक्टर 35",
+     "lat": 28.77378,
+     "lon": 77.05577,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Rohini Sector 34",
+     "local": "रोहिणी सेक्टर 34",
+     "lat": 28.77871,
+     "lon": 77.04946,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Bawana Industrial Area-1 Sector 3, 4",
+     "local": "बवाना औद्योगिक क्षेत्र-1 सेक्टर 3, 4",
+     "lat": 28.78577,
+     "lon": 77.04138,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Bawana Industrial Area-1 Sector 1, 2",
+     "local": "बवाना औद्योगिक क्षेत्र-1 सेक्टर 1, 2",
+     "lat": 28.79552,
+     "lon": 77.04214,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Bawana JJ Colony",
+     "local": "बवाना जेजे कॉलोनी",
+     "lat": 28.8043,
+     "lon": 77.04691,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Sanoth",
+     "local": "सनोठ",
+     "lat": 28.81837,
+     "lon": 77.06218,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "New Sanoth",
+     "local": "न्यू सनोठ",
+     "lat": 28.82854,
+     "lon": 77.07304,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Depot Station",
+     "local": "डिपो स्टेशन",
+     "lat": 28.832,
+     "lon": 77.084,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Bhorgarh Village",
+     "local": "भोरगढ़ गाँव",
+     "lat": 28.833,
+     "lon": 77.091,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Anaj Mandi Narela",
+     "local": "अनाज मंडी नरेला",
+     "lat": 28.83643,
+     "lon": 77.09485,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Narela DDA Sports Complex",
+     "local": "नरेला डीडीए स्पोर्ट्स कॉम्प्लेक्स",
+     "lat": 28.844,
+     "lon": 77.096,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Narela",
+     "local": "नरेला",
+     "lat": 28.85297,
+     "lon": 77.09779,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Narela Sector 5",
+     "local": "नरेला सेक्टर 5",
+     "lat": 28.86,
+     "lon": 77.106,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Kundli",
+     "local": "कुंडली",
+     "lat": 28.86967,
+     "lon": 77.11982,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Nathupur",
+     "local": "नाथूपुर",
+     "lat": 28.883,
+     "lon": 77.113,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://www.narendramodi.in/cabinet-approves-rithala-kundli-corridor-of-delhi-metro-phase-iv-project",
+    "https://www.tribuneindia.com/news/delhi/rithala-narela-nathupur-corridor-gets-cabinet-nod-for-metro-project",
+    "https://en.wikipedia.org/wiki/Red_Line_(Delhi_Metro)",
+    "OpenStreetMap construction:railway=station nodes (DMRC) for Rohini–Narela stations"
+   ],
+   "note": "Names per Cabinet release; Wikipedia's table uses a different provisional naming (Narela Sector A-7/G-8 etc.). OSM construction nodes give coords for Rohini 25/26/31/32/36, Barwala, Bawana JJ Colony, Sanoth, New Sanoth, Anaj Mandi, Narela; the Rohini 34/35/Bawana IA entries are mapped onto OSM nodes named Puth Khurd/Bawana Ind. Area I/II/Bawana and are approx."
+  },
+  {
+   "name": "R.K. Ashram Marg–Indraprastha (Central Vista)",
+   "short": "8 (Magenta Line extension, Phase 5A)",
+   "status": "sanctioned",
+   "approval": "Union Cabinet, 24 Dec 2025 (Phase 5A, Rs 9,570 cr for this corridor; 3-year schedule); Yuge Yugeen package EC-01 bid Aug 2025",
+   "opens": "2028",
+   "km": 9.913,
+   "extends": "magenta",
+   "from_station_app_id": "rk_ashram_marg",
+   "stations": [
+    {
+     "en": "Ramakrishna Ashram Marg",
+     "local": "आरके आश्रम मार्ग",
+     "lat": 28.63958,
+     "lon": 77.20795,
+     "approx": false,
+     "app_id": "rk_ashram_marg"
+    },
+    {
+     "en": "Shivaji Stadium",
+     "local": "शिवाजी स्टेडियम",
+     "lat": 28.6289,
+     "lon": 77.21132,
+     "approx": false,
+     "app_id": "shivaji_stadium"
+    },
+    {
+     "en": "Yuge Yugeen",
+     "local": "युगे युगीन",
+     "lat": 28.615,
+     "lon": 77.2048,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Central Secretariat",
+     "local": "केंद्रीय सचिवालय",
+     "lat": 28.61588,
+     "lon": 77.21228,
+     "approx": false,
+     "app_id": "central_secretariat"
+    },
+    {
+     "en": "Kartavya Bhawan",
+     "local": "कर्तव्य भवन",
+     "lat": 28.6118,
+     "lon": 77.215,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "India Gate",
+     "local": "इंडिया गेट",
+     "lat": 28.6145,
+     "lon": 77.2265,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "War Memorial – High Court",
+     "local": "वॉर मेमोरियल – हाई कोर्ट",
+     "lat": 28.6098,
+     "lon": 77.2345,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Baroda House",
+     "local": "बड़ौदा हाउस",
+     "lat": 28.62,
+     "lon": 77.231,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Bharat Mandapam",
+     "local": "भारत मंडपम",
+     "lat": 28.61962,
+     "lon": 77.24243,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Indraprastha",
+     "local": "इंद्रप्रस्थ",
+     "lat": 28.61905,
+     "lon": 77.24953,
+     "approx": false,
+     "app_id": "indraprastha"
+    }
+   ],
+   "sources": [
+    "https://themetrorailguy.com/2026/01/02/delhi-metros-phase-5a-approved-by-indias-central-government/",
+    "https://www.newsonair.gov.in/cabinet-approves-delhi-metro-phase-5a-worth-%e2%82%b912015-crore",
+    "https://swarajyamag.com/amp/story/news-brief/cabinet-clears-rs-12015-crore-delhi-metro-phase-5a-13-new-stations-to-be-built-in-three-years"
+   ],
+   "note": "Underground. RK Ashram Marg, Shivaji Stadium, Central Secretariat and Indraprastha are new boxes at existing interchanges (Shivaji Stadium = Airport Express; Indraprastha = Blue Line and Inderlok–Indraprastha corridor). Station coords are geocoded landmarks."
+  },
+  {
+   "name": "Delhi Aerocity–IGI Airport Terminal 1",
+   "short": "10 (Golden Line extension, Phase 5A)",
+   "status": "sanctioned",
+   "approval": "Union Cabinet, 24 Dec 2025 (Phase 5A, Rs 1,419.6 cr)",
+   "opens": "2028",
+   "km": 2.263,
+   "extends": "golden",
+   "from_station_app_id": "delhi_aerocity",
+   "stations": [
+    {
+     "en": "Delhi Aerocity",
+     "local": "दिल्ली एरोसिटी",
+     "lat": 28.54878,
+     "lon": 77.12079,
+     "approx": false,
+     "app_id": "delhi_aerocity"
+    },
+    {
+     "en": "Terminal 1 IGI Airport",
+     "local": "टर्मिनल 1 आईजीआई एयरपोर्ट",
+     "lat": 28.56483,
+     "lon": 77.12266,
+     "approx": false,
+     "app_id": "terminal_1_igi_airport"
+    }
+   ],
+   "sources": [
+    "https://themetrorailguy.com/2026/01/02/delhi-metros-phase-5a-approved-by-indias-central-government/",
+    "https://www.newsonair.gov.in/cabinet-approves-delhi-metro-phase-5a-worth-%e2%82%b912015-crore",
+    "https://swarajyamag.com/amp/story/news-brief/cabinet-clears-rs-12015-crore-delhi-metro-phase-5a-13-new-stations-to-be-built-in-three-years"
+   ],
+   "note": "Underground; new box at Terminal 1 = interchange with Magenta 'terminal_1_igi_airport'. Wikipedia labels it an Airport-line link; Cabinet/DMRC call it a Golden Line (Line 10) extension."
+  },
+  {
+   "name": "Tughlakabad–Kalindi Kunj",
+   "short": "10 (Golden Line extension, Phase 5A)",
+   "status": "sanctioned",
+   "approval": "Union Cabinet, 24 Dec 2025 (Phase 5A, Rs 1,024.8 cr)",
+   "opens": "2028",
+   "km": 3.9,
+   "extends": "golden",
+   "from_station_app_id": "tughlakabad_station",
+   "stations": [
+    {
+     "en": "Tughlakabad",
+     "local": "तुग़लकाबाद",
+     "lat": 28.50244,
+     "lon": 77.29931,
+     "approx": false,
+     "app_id": "tughlakabad_station"
+    },
+    {
+     "en": "Sarita Vihar Depot",
+     "local": "सरिता विहार डिपो",
+     "lat": 28.5175,
+     "lon": 77.3035,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Madanpur Khadar",
+     "local": "मदनपुर खादर",
+     "lat": 28.53493,
+     "lon": 77.30052,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Kalindi Kunj",
+     "local": "कालिंदी कुंज",
+     "lat": 28.54292,
+     "lon": 77.31011,
+     "approx": false,
+     "app_id": "kalindi_kunj"
+    }
+   ],
+   "sources": [
+    "https://themetrorailguy.com/2026/01/02/delhi-metros-phase-5a-approved-by-indias-central-government/",
+    "https://www.newsonair.gov.in/cabinet-approves-delhi-metro-phase-5a-worth-%e2%82%b912015-crore",
+    "https://swarajyamag.com/amp/story/news-brief/cabinet-clears-rs-12015-crore-delhi-metro-phase-5a-13-new-stations-to-be-built-in-three-years"
+   ],
+   "note": "Elevated. Kalindi Kunj = new box at the Magenta station."
+  },
+  {
+   "name": "Samaypur Badli–Narela DDA Sports Complex",
+   "short": "2 (Yellow Line extension, Phase 5B)",
+   "status": "approved",
+   "approval": "Delhi Government, 2 May 2026 (Phase 5B, 7 corridors, ~Rs 48,000 cr); DPR with Centre, Union Cabinet approval pending",
+   "opens": "2029",
+   "km": 12.89,
+   "extends": "yellow",
+   "from_station_app_id": "samaypur_badli",
+   "stations": [
+    {
+     "en": "Samaypur Badli",
+     "local": "समयपुर बादली",
+     "lat": 28.74464,
+     "lon": 77.13827,
+     "approx": false,
+     "app_id": "samaypur_badli"
+    },
+    {
+     "en": "Siraspur",
+     "local": "सिरसपुर",
+     "lat": 28.75805,
+     "lon": 77.1298,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Khera Kalan",
+     "local": "खेड़ा कलां",
+     "lat": 28.76969,
+     "lon": 77.11586,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Alipur",
+     "local": "अलीपुर",
+     "lat": 28.7963,
+     "lon": 77.1338,
+     "approx": true
+    },
+    {
+     "en": "Holambi Kalan",
+     "local": "होलंबी कलां",
+     "lat": 28.80703,
+     "lon": 77.0968,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Narela DDA Sports Complex",
+     "local": "नरेला डीडीए स्पोर्ट्स कॉम्प्लेक्स",
+     "lat": 28.844,
+     "lon": 77.096,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Delhi_Metro",
+    "https://swarajyamag.com/news-brief/delhi-metro-phase-vb-seven-new-corridors-await-centres-nod-as-97-km-expansion-targets-najafgarh-narela-and-outer-delhi-growth-zones",
+    "https://togetherbuying.in/articles/delhi-metro-phase-v-b-7-new-corridors-65-stations-cost-timeline-and-route-details",
+    "https://www.republicworld.com/india/delhi-metro-phase-vb-cleared-narela-najafgarh-rohini-mithapur-to-get-97-km-lines-65-new-stations-by-2029"
+   ],
+   "note": "8 stations, elevated. Supersedes 2024 DPR Samaypur Badli–Siraspur–Khera Kalan. Ends at the Red Line extension's Narela DDA Sports Complex station. Official station names not yet published: only termini and named interchanges are firm; other entries are indicative localities from reports (approx)."
+  },
+  {
+   "name": "Dhansa Bus Stand–Nangloi",
+   "short": "Phase 5B (new corridor; Wikipedia lists as new line, linked to Grey Line)",
+   "status": "approved",
+   "approval": "Delhi Government, 2 May 2026 (Phase 5B, 7 corridors, ~Rs 48,000 cr); DPR with Centre, Union Cabinet approval pending",
+   "opens": "2029",
+   "km": 11.859,
+   "extends": null,
+   "from_station_app_id": "dhansa_bus_stand",
+   "stations": [
+    {
+     "en": "Dhansa Bus Stand",
+     "local": "ढांसा बस स्टैंड",
+     "lat": 28.61191,
+     "lon": 76.97853,
+     "approx": false,
+     "app_id": "dhansa_bus_stand"
+    },
+    {
+     "en": "Bakkarwala",
+     "local": "बक्करवाला",
+     "lat": 28.66707,
+     "lon": 77.01918,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Ranhola",
+     "local": "रनहोला",
+     "lat": 28.658,
+     "lon": 77.03592,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Nangloi",
+     "local": "नांगलोई",
+     "lat": 28.6824,
+     "lon": 77.06473,
+     "approx": false,
+     "app_id": "nangloi"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Delhi_Metro",
+    "https://swarajyamag.com/news-brief/delhi-metro-phase-vb-seven-new-corridors-await-centres-nod-as-97-km-expansion-targets-najafgarh-narela-and-outer-delhi-growth-zones",
+    "https://togetherbuying.in/articles/delhi-metro-phase-v-b-7-new-corridors-65-stations-cost-timeline-and-route-details",
+    "https://www.republicworld.com/india/delhi-metro-phase-vb-cleared-narela-najafgarh-rohini-mithapur-to-get-97-km-lines-65-new-stations-by-2029"
+   ],
+   "note": "9 stations, elevated; could be run as a Grey Line extension (Dwarka–Dhansa) — line identity not yet fixed. Official station names not yet published: only termini and named interchanges are firm; other entries are indicative localities from reports (approx).",
+   "color": "#9c8a4a"
+  },
+  {
+   "name": "Central Secretariat–Kishangarh",
+   "short": "Phase 5B (new corridor)",
+   "status": "approved",
+   "approval": "Delhi Government, 2 May 2026 (Phase 5B, 7 corridors, ~Rs 48,000 cr); DPR with Centre, Union Cabinet approval pending",
+   "opens": "2029",
+   "km": 15.969,
+   "extends": null,
+   "from_station_app_id": "central_secretariat",
+   "stations": [
+    {
+     "en": "Central Secretariat",
+     "local": "केंद्रीय सचिवालय",
+     "lat": 28.61588,
+     "lon": 77.21228,
+     "approx": false,
+     "app_id": "central_secretariat"
+    },
+    {
+     "en": "Teen Murti / PM Museum",
+     "local": "तीन मूर्ति / प्रधानमंत्री संग्रहालय",
+     "lat": 28.60279,
+     "lon": 77.19877,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "New Moti Bagh",
+     "local": "न्यू मोती बाग़",
+     "lat": 28.588,
+     "lon": 77.183,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Sir M. Vishweshwaraiah Moti Bagh",
+     "local": "मोती बाग़",
+     "lat": 28.57853,
+     "lon": 77.17574,
+     "approx": false,
+     "app_id": "moti_bagh"
+    },
+    {
+     "en": "RK Puram",
+     "local": "आरके पुरम",
+     "lat": 28.55038,
+     "lon": 77.18552,
+     "approx": false,
+     "app_id": "rk_puram"
+    },
+    {
+     "en": "JNU",
+     "local": "जेएनयू",
+     "lat": 28.54017,
+     "lon": 77.16456,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Kishangarh",
+     "local": "किशनगढ़",
+     "lat": 28.52198,
+     "lon": 77.168,
+     "approx": false,
+     "app_id": "kishangarh"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Delhi_Metro",
+    "https://swarajyamag.com/news-brief/delhi-metro-phase-vb-seven-new-corridors-await-centres-nod-as-97-km-expansion-targets-najafgarh-narela-and-outer-delhi-growth-zones",
+    "https://togetherbuying.in/articles/delhi-metro-phase-v-b-7-new-corridors-65-stations-cost-timeline-and-route-details",
+    "https://www.republicworld.com/india/delhi-metro-phase-vb-cleared-narela-najafgarh-rohini-mithapur-to-get-97-km-lines-65-new-stations-by-2029"
+   ],
+   "note": "10 stations (9 underground, 1 elevated); interchanges Central Secretariat, Moti Bagh (Pink), RK Puram (Magenta), Kishangarh (Golden). Official station names not yet published: only termini and named interchanges are firm; other entries are indicative localities from reports (approx).",
+   "color": "#2f6f6f"
+  },
+  {
+   "name": "Kirti Nagar–Palam",
+   "short": "Phase 5B (Wikipedia: Green Line extension)",
+   "status": "approved",
+   "approval": "Delhi Government, 2 May 2026 (Phase 5B, 7 corridors, ~Rs 48,000 cr); DPR with Centre, Union Cabinet approval pending; CM announced Rs 6,200 cr line May 2026",
+   "opens": "2029",
+   "km": 9.967,
+   "extends": "green_branch",
+   "from_station_app_id": "kirti_nagar",
+   "stations": [
+    {
+     "en": "Kirti Nagar",
+     "local": "कीर्ति नगर",
+     "lat": 28.65422,
+     "lon": 77.15056,
+     "approx": false,
+     "app_id": "kirti_nagar"
+    },
+    {
+     "en": "Palam",
+     "local": "पालम",
+     "lat": 28.58891,
+     "lon": 77.08308,
+     "approx": false,
+     "app_id": "palam"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Delhi_Metro",
+    "https://swarajyamag.com/news-brief/delhi-metro-phase-vb-seven-new-corridors-await-centres-nod-as-97-km-expansion-targets-najafgarh-narela-and-outer-delhi-growth-zones",
+    "https://togetherbuying.in/articles/delhi-metro-phase-v-b-7-new-corridors-65-stations-cost-timeline-and-route-details",
+    "https://www.republicworld.com/india/delhi-metro-phase-vb-cleared-narela-najafgarh-rohini-mithapur-to-get-97-km-lines-65-new-stations-by-2029"
+   ],
+   "note": "6 stations; intermediate stations not published."
+  },
+  {
+   "name": "Jor Bagh–Mithapur",
+   "short": "Phase 5B (new corridor)",
+   "status": "approved",
+   "approval": "Delhi Government, 2 May 2026 (Phase 5B, 7 corridors, ~Rs 48,000 cr); DPR with Centre, Union Cabinet approval pending",
+   "opens": null,
+   "km": 16.991,
+   "extends": null,
+   "from_station_app_id": "jor_bagh",
+   "stations": [
+    {
+     "en": "Jor Bagh",
+     "local": "जोर बाग़",
+     "lat": 28.58651,
+     "lon": 77.21253,
+     "approx": false,
+     "app_id": "jor_bagh"
+    },
+    {
+     "en": "Lodhi Colony",
+     "local": "लोधी कॉलोनी",
+     "lat": 28.5862,
+     "lon": 77.22686,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Lajpat Nagar",
+     "local": "लाजपत नगर",
+     "lat": 28.57026,
+     "lon": 77.23703,
+     "approx": false,
+     "app_id": "lajpat_nagar"
+    },
+    {
+     "en": "Okhla NSIC",
+     "local": "ओखला एनएसआईसी",
+     "lat": 28.55449,
+     "lon": 77.26488,
+     "approx": false,
+     "app_id": "okhla_nsic"
+    },
+    {
+     "en": "Jasola Apollo",
+     "local": "जसोला अपोलो",
+     "lat": 28.53818,
+     "lon": 77.28327,
+     "approx": false,
+     "app_id": "jasola_apollo"
+    },
+    {
+     "en": "Madanpur Khadar",
+     "local": "मदनपुर खादर",
+     "lat": 28.53493,
+     "lon": 77.30052,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Jaitpur",
+     "local": "जैतपुर",
+     "lat": 28.50043,
+     "lon": 77.31551,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Mithapur",
+     "local": "मीठापुर",
+     "lat": 28.49,
+     "lon": 77.32,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Delhi_Metro",
+    "https://swarajyamag.com/news-brief/delhi-metro-phase-vb-seven-new-corridors-await-centres-nod-as-97-km-expansion-targets-najafgarh-narela-and-outer-delhi-growth-zones",
+    "https://togetherbuying.in/articles/delhi-metro-phase-v-b-7-new-corridors-65-stations-cost-timeline-and-route-details",
+    "https://www.republicworld.com/india/delhi-metro-phase-vb-cleared-narela-najafgarh-rohini-mithapur-to-get-97-km-lines-65-new-stations-by-2029"
+   ],
+   "note": "12 stations (7 underground); Madanpur Khadar shared with the Phase 5A Golden extension. Official station names not yet published: only termini and named interchanges are firm; other entries are indicative localities from reports (approx).",
+   "color": "#7f8c3a"
+  },
+  {
+   "name": "Shastri Park–Mayur Vihar Phase III",
+   "short": "Phase 5B (new corridor)",
+   "status": "approved",
+   "approval": "Delhi Government, 2 May 2026 (Phase 5B, 7 corridors, ~Rs 48,000 cr); DPR with Centre, Union Cabinet approval pending",
+   "opens": null,
+   "km": 13.197,
+   "extends": null,
+   "from_station_app_id": "shastri_park",
+   "stations": [
+    {
+     "en": "Shastri Park",
+     "local": "शास्त्री पार्क",
+     "lat": 28.66843,
+     "lon": 77.25053,
+     "approx": false,
+     "app_id": "shastri_park"
+    },
+    {
+     "en": "Gandhi Nagar",
+     "local": "गांधी नगर",
+     "lat": 28.65879,
+     "lon": 77.27159,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Geeta Colony",
+     "local": "गीता कॉलोनी",
+     "lat": 28.65109,
+     "lon": 77.275,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Nirman Vihar",
+     "local": "निर्माण विहार",
+     "lat": 28.63646,
+     "lon": 77.28681,
+     "approx": false,
+     "app_id": "nirman_vihar"
+    },
+    {
+     "en": "Patparganj",
+     "local": "पटपड़गंज",
+     "lat": 28.62,
+     "lon": 77.295,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Trilokpuri Sanjay Lake",
+     "local": "त्रिलोकपुरी संजय झील",
+     "lat": 28.61345,
+     "lon": 77.30885,
+     "approx": false,
+     "app_id": "trilokpuri"
+    },
+    {
+     "en": "Mayur Vihar Phase III",
+     "local": "मयूर विहार फेज़ 3",
+     "lat": 28.60187,
+     "lon": 77.32598,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Delhi_Metro",
+    "https://swarajyamag.com/news-brief/delhi-metro-phase-vb-seven-new-corridors-await-centres-nod-as-97-km-expansion-targets-najafgarh-narela-and-outer-delhi-growth-zones",
+    "https://togetherbuying.in/articles/delhi-metro-phase-v-b-7-new-corridors-65-stations-cost-timeline-and-route-details",
+    "https://www.republicworld.com/india/delhi-metro-phase-vb-cleared-narela-najafgarh-rohini-mithapur-to-get-97-km-lines-65-new-stations-by-2029"
+   ],
+   "note": "8 stations. Official station names not yet published: only termini and named interchanges are firm; other entries are indicative localities from reports (approx)."
+  },
+  {
+   "name": "Keshav Puram–Rohini Sector 34",
+   "short": "Phase 5B (new corridor; double-decker flyover-cum-metro study Jul 2026)",
+   "status": "approved",
+   "approval": "Delhi Government, 2 May 2026 (Phase 5B, 7 corridors, ~Rs 48,000 cr); DPR with Centre, Union Cabinet approval pending",
+   "opens": null,
+   "km": 16.285,
+   "extends": null,
+   "from_station_app_id": "keshav_puram",
+   "stations": [
+    {
+     "en": "Keshav Puram",
+     "local": "केशव पुरम",
+     "lat": 28.68893,
+     "lon": 77.16168,
+     "approx": false,
+     "app_id": "keshav_puram"
+    },
+    {
+     "en": "Shalimar Bagh West",
+     "local": "पश्चिमी शालीमार बाग़",
+     "lat": 28.705,
+     "lon": 77.155,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Uttari Pitampura–Prashant Vihar",
+     "local": "उत्तरी पीतमपुरा–प्रशांत विहार",
+     "lat": 28.71307,
+     "lon": 77.13873,
+     "approx": false,
+     "app_id": "uttari_pitampura"
+    },
+    {
+     "en": "Rohini Sector 16",
+     "local": "रोहिणी सेक्टर 16",
+     "lat": 28.73798,
+     "lon": 77.12354,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "DTU",
+     "local": "डीटीयू",
+     "lat": 28.75082,
+     "lon": 77.11628,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Rohini Sector 29",
+     "local": "रोहिणी सेक्टर 29",
+     "lat": 28.757,
+     "lon": 77.09,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Rohini Sector 34",
+     "local": "रोहिणी सेक्टर 34",
+     "lat": 28.77871,
+     "lon": 77.04946,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Delhi_Metro",
+    "https://swarajyamag.com/news-brief/delhi-metro-phase-vb-seven-new-corridors-await-centres-nod-as-97-km-expansion-targets-najafgarh-narela-and-outer-delhi-growth-zones",
+    "https://togetherbuying.in/articles/delhi-metro-phase-v-b-7-new-corridors-65-stations-cost-timeline-and-route-details",
+    "https://www.republicworld.com/india/delhi-metro-phase-vb-cleared-narela-najafgarh-rohini-mithapur-to-get-97-km-lines-65-new-stations-by-2029",
+    "https://swarajyamag.com/news-brief/dmrc-explores-innovative-double-decker-design-for-165-kilometre-keshav-puram-rohini-corridor"
+   ],
+   "note": "12 stations; ends at Rohini Sector 34 on the Red Line Narela extension. Official station names not yet published: only termini and named interchanges are firm; other entries are indicative localities from reports (approx)."
+  },
+  {
+   "name": "Noida Sector 142–Botanical Garden",
+   "short": "Aqua Line extension (NMRC)",
+   "status": "sanctioned",
+   "approval": "Union Cabinet, Feb 2026 (Rs 2,254.35 cr); UP Cabinet DPR approval earlier; GC/civil tenders mid-2026",
+   "opens": "2030",
+   "km": 11.56,
+   "extends": "aqua",
+   "from_station_app_id": "botanical_garden",
+   "stations": [
+    {
+     "en": "Botanical Garden",
+     "local": "बोटैनिकल गार्डन",
+     "lat": 28.56392,
+     "lon": 77.33412,
+     "approx": false,
+     "app_id": "botanical_garden"
+    },
+    {
+     "en": "Noida Sector 44",
+     "local": "नोएडा सेक्टर 44",
+     "lat": 28.55128,
+     "lon": 77.33525,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Noida Office",
+     "local": "नोएडा ऑफिस",
+     "lat": 28.54538,
+     "lon": 77.33771,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Noida Sector 97",
+     "local": "नोएडा सेक्टर 97",
+     "lat": 28.54046,
+     "lon": 77.35407,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Noida Sector 105",
+     "local": "नोएडा सेक्टर 105",
+     "lat": 28.53157,
+     "lon": 77.36918,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Noida Sector 108",
+     "local": "नोएडा सेक्टर 108",
+     "lat": 28.52829,
+     "lon": 77.37752,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Noida Sector 93",
+     "local": "नोएडा सेक्टर 93",
+     "lat": 28.52295,
+     "lon": 77.38612,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Panchsheel Balak Inter College",
+     "local": "पंचशील बालक इंटर कॉलेज",
+     "lat": 28.50975,
+     "lon": 77.39269,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Noida Sector 142",
+     "local": "नोएडा सेक्टर 142",
+     "lat": 28.504,
+     "lon": 77.409,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://swarajyamag.com/amp/story/news-brief/union-cabinet-greenlights-1156-km-noida-metro-extension-from-sector-142-to-botanical-garden",
+    "https://housing.com/news/noidas-aqua-line-extension-gets-pib-nod/",
+    "OpenStreetMap proposed stations (Aqua Line)"
+   ],
+   "note": "Elevated, 8 new stations. Extends the operational NMRC Aqua Line (Noida Sector 51–Depot), which is NOT in the app; Sector 142 is an existing Aqua station."
+  },
+  {
+   "name": "Depot–Bodaki",
+   "short": "Aqua Line extension (NMRC)",
+   "status": "sanctioned",
+   "approval": "Union Government, 24 Jul 2025 (Rs 416.34 cr; 3 years); tenders mid-2026",
+   "opens": "2028",
+   "km": 2.6,
+   "extends": "aqua",
+   "from_station_app_id": null,
+   "stations": [
+    {
+     "en": "Depot (Greater Noida)",
+     "local": "डिपो (ग्रेटर नोएडा)",
+     "lat": 28.48683,
+     "lon": 77.55203,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Junpat",
+     "local": "जुनपत",
+     "lat": 28.49523,
+     "lon": 77.55484,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Bodaki",
+     "local": "बोड़ाकी",
+     "lat": 28.50759,
+     "lon": 77.56353,
+     "approx": false,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://indianinfrastructure.com/2025/07/25/union-government-approves-extension-of-noida-metro-from-depot-station-to-bodaki-in-uttar-pradesh/",
+    "https://swarajyamag.com/amp/story/news-brief/noida-aqua-line-set-to-expand-with-two-new-corridors-tenders-expected-in-june",
+    "OpenStreetMap proposed stations"
+   ],
+   "note": "Extends Aqua Line (not in app) to Bodaki multimodal hub."
+  },
+  {
+   "name": "Noida Sector 51–Greater Noida Sector 4 (Aqua Line extension)",
+   "short": "Aqua Line extension / Greater Noida West Metro (NMRC)",
+   "status": "approved",
+   "approval": "Union Cabinet, 11 Nov 2026: 8.449 km, 5 elevated stations, Rs 2,390 crore; Blue Line interchange at Sector 61",
+   "opens": null,
+   "km": 8.449,
+   "extends": "aqua",
+   "from_station_app_id": "noida_sector_52",
+   "stations": [
+    {
+     "en": "Noida Sector 51",
+     "local": "नोएडा सेक्टर 51",
+     "lat": 28.58687,
+     "lon": 77.37302,
+     "approx": false,
+     "app_id": "noida_sector_52"
+    },
+    {
+     "en": "Noida Sector 61",
+     "local": "नोएडा सेक्टर 61",
+     "lat": 28.59758,
+     "lon": 77.37237,
+     "approx": false,
+     "app_id": "noida_sector_61"
+    },
+    {
+     "en": "Noida Sector 70",
+     "local": "नोएडा सेक्टर 70",
+     "lat": 28.60073,
+     "lon": 77.38324,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Noida Sector 122",
+     "local": "नोएडा सेक्टर 122",
+     "lat": 28.59482,
+     "lon": 77.38958,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Noida Sector 123",
+     "local": "नोएडा सेक्टर 123",
+     "lat": 28.59947,
+     "lon": 77.40823,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Greater Noida Sector 4 (Gaur Chowk)",
+     "local": "ग्रेटर नोएडा सेक्टर 4 (गौर चौक)",
+     "lat": 28.60567,
+     "lon": 77.42963,
+     "approx": false,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://www.tribuneindia.com/news/india/cabinet-approves-rs-2390-crore-metro-rail-link-from-noida-sector-51-to-greater-noida-sector-4",
+    "https://www.business-standard.com/amp/india-news/cabinet-clears-aqua-line-extension-from-noida-sec-51-to-greater-noida-sec-4-126111100859_1.html",
+    "Union Cabinet project map (Noida Sec-51 to Greater Noida Sec-04, 8.449 km, 5 stations)",
+    "https://swarajyamag.com/news-brief/rs-2000-crore-greater-noida-west-metro-moves-closer-as-pib-approves-project",
+    "https://indianinfrastructure.com/2026/07/24/pib-approves-noida-sector-61-greater-noida-west-sector-4-metro-project/",
+    "OpenStreetMap proposed/construction stations"
+   ],
+   "note": "Elevated, 5 stations from the Aqua Line at Sector 51; interchange with the Blue Line at Sector 61. Noida and Greater Noida network 71.878 km when open. Earlier: UP Govt approved 17.4 km Sector 51–Knowledge Park V (Nov 2024), Public Investment Board cleared the 8.4 km first part (22 Jul 2026). OSM node for Sector 122 is tagged 'Noida Sector 112 Station' (likely typo)."
+  },
+  {
+   "name": "Greater Noida Sector 4–Knowledge Park V",
+   "short": "Aqua Line extension, remainder of 2024 plan (NMRC)",
+   "status": "proposed",
+   "approval": "Part of UP-approved 17.43 km Sector 51–Knowledge Park V DPR (Nov 2024); deferred from the revised Phase 1",
+   "opens": null,
+   "km": 9.0,
+   "extends": "aqua",
+   "from_station_app_id": null,
+   "stations": [
+    {
+     "en": "Greater Noida Sector 4 (Gaur Chowk)",
+     "local": "ग्रेटर नोएडा सेक्टर 4 (गौर चौक)",
+     "lat": 28.60567,
+     "lon": 77.42963,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Ecotech 12",
+     "local": "इकोटेक 12",
+     "lat": 28.60147,
+     "lon": 77.45097,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Greater Noida Sector 2",
+     "local": "ग्रेटर नोएडा सेक्टर 2",
+     "lat": 28.59121,
+     "lon": 77.45978,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Greater Noida Sector 3",
+     "local": "ग्रेटर नोएडा सेक्टर 3",
+     "lat": 28.57987,
+     "lon": 77.46573,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Greater Noida Sector 10",
+     "local": "ग्रेटर नोएडा सेक्टर 10",
+     "lat": 28.56938,
+     "lon": 77.47227,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Greater Noida Sector 12",
+     "local": "ग्रेटर नोएडा सेक्टर 12",
+     "lat": 28.55836,
+     "lon": 77.48174,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Knowledge Park V",
+     "local": "नॉलेज पार्क 5",
+     "lat": 28.5488,
+     "lon": 77.48956,
+     "approx": false,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://www.business-standard.com/india-news/noida-metro-govt-approves-aqua-line-extension-from-sector-51-greater-noida-124112500413_1.html",
+    "OpenStreetMap proposed stations"
+   ],
+   "note": "km approximate."
+  },
+  {
+   "name": "Noida Electronic City–Sahibabad",
+   "short": "3 (Blue Line extension, Phase 5C)",
+   "status": "dpr",
+   "approval": "DMRC DPR (revised Dec 2023, Rs ~1,517 cr+); GDA/UP Housing Board approval; state funding not yet sanctioned; DMRC sought GDA nod Jul 2025",
+   "opens": null,
+   "km": 5.1,
+   "extends": "blue",
+   "from_station_app_id": "noida_electronic_city",
+   "stations": [
+    {
+     "en": "Noida Electronic City",
+     "local": "नोएडा इलेक्ट्रॉनिक सिटी",
+     "lat": 28.62826,
+     "lon": 77.375,
+     "approx": false,
+     "app_id": "noida_electronic_city"
+    },
+    {
+     "en": "Vaibhav Khand",
+     "local": "वैभव खंड",
+     "lat": 28.6365,
+     "lon": 77.369,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "DPS Indirapuram",
+     "local": "डीपीएस इंदिरापुरम",
+     "lat": 28.644,
+     "lon": 77.365,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Shakti Khand",
+     "local": "शक्ति खंड",
+     "lat": 28.6515,
+     "lon": 77.3625,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Vasundhara Sector 5",
+     "local": "वसुंधरा सेक्टर 5",
+     "lat": 28.661,
+     "lon": 77.36,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Sahibabad (Namo Bharat)",
+     "local": "साहिबाबाद",
+     "lat": 28.6727,
+     "lon": 77.3577,
+     "approx": true,
+     "app_id": "sahibabad"
+    }
+   ],
+   "sources": [
+    "https://indianinfrastructure.com/2023/12/23/dmrc-submits-revised-route-plan-for-extension-of-blue-line/",
+    "https://indiainfrahub.com/metrorail/metro-link-to-sahibabad-delhi-metros-revised-dpr-sees-rs-356-crore-cost-surge/",
+    "https://www.indiatvnews.com/business/news/good-news-for-passengers-metro-boost-for-ghaziabad-dmrc-proposes-blue-line-expansion-from-noida-delhi-metro-rail-corporation-seeks-gda-approval-2025-07-26-1000635"
+   ],
+   "note": "Ends next to Sahibabad Namo Bharat (RRTS) station. One source says Vasundhara Sector 7 instead of 5."
+  },
+  {
+   "name": "Vaishali–Mohan Nagar",
+   "short": "4 (Blue Line branch extension, Phase 5C)",
+   "status": "proposed",
+   "approval": "DMRC Phase 5C proposal; GDA approved concept 2018",
+   "opens": null,
+   "km": 5.04,
+   "extends": "blue_branch",
+   "from_station_app_id": "vaishali",
+   "stations": [
+    {
+     "en": "Vaishali",
+     "local": "वैशाली",
+     "lat": 28.64967,
+     "lon": 77.33957,
+     "approx": false,
+     "app_id": "vaishali"
+    },
+    {
+     "en": "Mohan Nagar",
+     "local": "मोहन नगर",
+     "lat": 28.67854,
+     "lon": 77.384,
+     "approx": false,
+     "app_id": "mohan_nagar"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Delhi_Metro",
+    "https://themetrorailguy.com/2018/02/21/gda-approves-delhi-metros-extn-to-sahibabad-mohan-nagar/"
+   ],
+   "note": "5 stations planned; names not published. Mohan Nagar = Red Line interchange."
+  },
+  {
+   "name": "Shaheed Sthal–Ghaziabad Junction",
+   "short": "1 (Red Line extension, Phase 5C)",
+   "status": "proposed",
+   "approval": "DMRC draft route plan, Jul 2025",
+   "opens": null,
+   "km": 3.0,
+   "extends": "red",
+   "from_station_app_id": "shaheed_sthal",
+   "stations": [
+    {
+     "en": "Shaheed Sthal",
+     "local": "शहीद स्थल",
+     "lat": 28.67064,
+     "lon": 77.41547,
+     "approx": false,
+     "app_id": "shaheed_sthal"
+    },
+    {
+     "en": "Ghaziabad Junction",
+     "local": "ग़ाज़ियाबाद जंक्शन",
+     "lat": 28.65286,
+     "lon": 77.42824,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Red_Line_(Delhi_Metro)"
+   ],
+   "note": "Elevated, 1 new station."
+  },
+  {
+   "name": "Gokulpuri–Arthala",
+   "short": "7 (Pink Line branch, Phase 5C)",
+   "status": "proposed",
+   "approval": "DMRC Phase 5C proposal (via Hindon airport)",
+   "opens": null,
+   "km": 12.0,
+   "extends": null,
+   "from_station_app_id": "gokulpuri",
+   "stations": [
+    {
+     "en": "Gokulpuri",
+     "local": "गोकुलपुरी",
+     "lat": 28.70248,
+     "lon": 77.28613,
+     "approx": false,
+     "app_id": "gokulpuri"
+    },
+    {
+     "en": "Arthala",
+     "local": "अर्थला",
+     "lat": 28.677,
+     "lon": 77.39189,
+     "approx": false,
+     "app_id": "arthala"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Delhi_Metro"
+   ],
+   "note": "8 stations; names not published.",
+   "color": "#8d6e63"
+  },
+  {
+   "name": "Raja Nahar Singh (Ballabhgarh)–Palwal",
+   "short": "6 (Violet Line extension)",
+   "status": "dpr",
+   "approval": "Haryana Govt approved final feasibility report/DPR 6 Oct 2026, sent to MoHUA (central approval pending; one report claims Centre nod)",
+   "opens": "2029",
+   "km": 24.0,
+   "extends": "violet",
+   "from_station_app_id": "raja_nahar_singh",
+   "stations": [
+    {
+     "en": "Raja Nahar Singh",
+     "local": "राजा नाहर सिंह",
+     "lat": 28.34,
+     "lon": 77.31645,
+     "approx": false,
+     "app_id": "raja_nahar_singh"
+    },
+    {
+     "en": "Sector 58–59",
+     "local": "सेक्टर 58–59",
+     "lat": 28.3155,
+     "lon": 77.3012,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Sikri",
+     "local": "सीकरी",
+     "lat": 28.29,
+     "lon": 77.306,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Softa",
+     "local": "सोफ्ता",
+     "lat": 28.265,
+     "lon": 77.305,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Prithla",
+     "local": "पृथला",
+     "lat": 28.23279,
+     "lon": 77.29056,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Baghola",
+     "local": "बघौला",
+     "lat": 28.20888,
+     "lon": 77.30631,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Alhapur",
+     "local": "अलहापुर",
+     "lat": 28.175,
+     "lon": 77.318,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Palwal Bus Stand",
+     "local": "पलवल बस स्टैंड",
+     "lat": 28.144,
+     "lon": 77.327,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://swarajyamag.com/news-brief/haryana-approves-ballabgarh-palwal-metro-extension-feasibility-report-dpr-sent-to-centre",
+    "https://housing.com/news/palwal-ballabhgarh-metro/"
+   ],
+   "note": "Elevated, ~10 stations (only 7 localities named; locations not final)."
+  },
+  {
+   "name": "Brigadier Hoshiyar Singh–Asaudha",
+   "short": "5 (Green Line extension)",
+   "status": "proposed",
+   "approval": "Listed by Wikipedia as approved with DPR; Rajya Sabha reply (Dec 2024) said not under consideration — unverified",
+   "opens": "2030",
+   "km": 8.0,
+   "extends": "green",
+   "from_station_app_id": "brigadier_hoshiyar_singh",
+   "stations": [
+    {
+     "en": "Brigadier Hoshiyar Singh",
+     "local": "ब्रिगेडियर होशियार सिंह",
+     "lat": 28.69746,
+     "lon": 76.9192,
+     "approx": false,
+     "app_id": "brigadier_hoshiyar_singh"
+    },
+    {
+     "en": "Asaudha",
+     "local": "असौदा",
+     "lat": 28.75073,
+     "lon": 76.87153,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Delhi_Metro",
+    "https://rsdebate.nic.in/bitstream/123456789/751829/1/PQ_266_09122024_U1492_p256_p256.pdf"
+   ],
+   "note": "~6 stations; low confidence."
+  },
+  {
+   "name": "Millennium City Centre–Cyber City (Gurugram Metro)",
+   "short": "GMRL Line (Old Gurugram loop)",
+   "status": "sanctioned",
+   "approval": "Union Cabinet Jun 2023 (Rs 5,452 cr); Phase 1 MCC–Sector 9 under construction (DBL–RBL JV, first pile Feb 2026); Phase 2 Sector 9–Cyber City Rs 1,662 cr civil tender cleared Oct 2026",
+   "opens": "2028 (Ph1) / TBD (Ph2)",
+   "km": 26.65,
+   "extends": null,
+   "from_station_app_id": "millennium_city_centre",
+   "stations": [
+    {
+     "en": "Millennium City Centre",
+     "local": "मिलेनियम सिटी सेंटर",
+     "lat": 28.45934,
+     "lon": 77.07266,
+     "approx": false,
+     "app_id": "millennium_city_centre"
+    },
+    {
+     "en": "Sector 45",
+     "local": "सेक्टर 45",
+     "lat": 28.4482,
+     "lon": 77.0655,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Cyber Park",
+     "local": "साइबर पार्क",
+     "lat": 28.442,
+     "lon": 77.058,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Sector 47",
+     "local": "सेक्टर 47",
+     "lat": 28.4345,
+     "lon": 77.052,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Subhash Chowk",
+     "local": "सुभाष चौक",
+     "lat": 28.429,
+     "lon": 77.0385,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Sector 48",
+     "local": "सेक्टर 48",
+     "lat": 28.4245,
+     "lon": 77.031,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Sector 33",
+     "local": "सेक्टर 33",
+     "lat": 28.425,
+     "lon": 77.019,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Hero Honda Chowk",
+     "local": "हीरो होंडा चौक",
+     "lat": 28.4268,
+     "lon": 77.0085,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Udyog Vihar Phase 6",
+     "local": "उद्योग विहार फेज़ 6",
+     "lat": 28.433,
+     "lon": 77.001,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Sector 10",
+     "local": "सेक्टर 10",
+     "lat": 28.442,
+     "lon": 76.995,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Sector 37",
+     "local": "सेक्टर 37",
+     "lat": 28.4475,
+     "lon": 76.9905,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Basai",
+     "local": "बसई",
+     "lat": 28.456,
+     "lon": 76.9965,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Sector 9",
+     "local": "सेक्टर 9",
+     "lat": 28.464,
+     "lon": 76.999,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Sector 7",
+     "local": "सेक्टर 7",
+     "lat": 28.4715,
+     "lon": 77.001,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Sector 4",
+     "local": "सेक्टर 4",
+     "lat": 28.476,
+     "lon": 77.009,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Sector 5",
+     "local": "सेक्टर 5",
+     "lat": 28.48,
+     "lon": 77.015,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Ashok Vihar",
+     "local": "अशोक विहार",
+     "lat": 28.487,
+     "lon": 77.02,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Sector 3",
+     "local": "सेक्टर 3",
+     "lat": 28.493,
+     "lon": 77.017,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Bajghera Road",
+     "local": "बजघेड़ा रोड",
+     "lat": 28.499,
+     "lon": 77.024,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Palam Vihar Extension",
+     "local": "पालम विहार एक्सटेंशन",
+     "lat": 28.50077,
+     "lon": 77.0399,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Palam Vihar",
+     "local": "पालम विहार",
+     "lat": 28.50547,
+     "lon": 77.03816,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Sector 23A",
+     "local": "सेक्टर 23ए",
+     "lat": 28.5085,
+     "lon": 77.056,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Sector 22",
+     "local": "सेक्टर 22",
+     "lat": 28.5075,
+     "lon": 77.068,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Udyog Vihar Phase 4",
+     "local": "उद्योग विहार फेज़ 4",
+     "lat": 28.49717,
+     "lon": 77.08135,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Udyog Vihar Phase 5",
+     "local": "उद्योग विहार फेज़ 5",
+     "lat": 28.501,
+     "lon": 77.089,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Cyber City",
+     "local": "साइबर सिटी",
+     "lat": 28.495,
+     "lon": 77.089,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gurgaon_Metro",
+    "https://indianinfrastructure.com/2026/02/12/gurugram-metro-rail-limited-casts-first-pile-under-millennium-city-centre-cyber-city-metro-rail-project/",
+    "https://www.business-standard.com/india-news/gurugram-metro-phase-2-haryana-clears-rs-1662-crore-tender-126100100358_1.html",
+    "https://swarajyamag.com/news-brief/gurugram-metro-to-feature-five-interchange-stations-for-seamless-connectivity"
+   ],
+   "note": "Elevated, 26 main-line stations + Sector 101 on the spur (27 total). Interchanges: MCC (Yellow), Sector 5 (Gurugram rly stn), Cyber City (Rapid Metro, not in app). All coords approximate (no OSM nodes); ordering per Wikipedia/GMRL. Separate GMRL line starting at the Yellow Line terminus.",
+   "color": "#7f8c3a"
+  },
+  {
+   "name": "Basai–Sector 101 spur (Dwarka Expressway)",
+   "short": "GMRL Line spur",
+   "status": "sanctioned",
+   "approval": "Part of the Jun 2023 Union Cabinet sanction; in Phase 1 works",
+   "opens": "2028",
+   "km": 1.85,
+   "extends": null,
+   "from_station_app_id": null,
+   "stations": [
+    {
+     "en": "Basai",
+     "local": "बसई",
+     "lat": 28.456,
+     "lon": 76.9965,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Sector 101",
+     "local": "सेक्टर 101",
+     "lat": 28.47,
+     "lon": 76.985,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gurgaon_Metro",
+    "https://indianinfrastructure.com/2026/02/12/gurugram-metro-rail-limited-casts-first-pile-under-millennium-city-centre-cyber-city-metro-rail-project/",
+    "https://www.business-standard.com/india-news/gurugram-metro-phase-2-haryana-clears-rs-1662-crore-tender-126100100358_1.html",
+    "https://swarajyamag.com/news-brief/gurugram-metro-to-feature-five-interchange-stations-for-seamless-connectivity"
+   ],
+   "note": "Spur alignment approximate.",
+   "color": "#7f8c3a"
+  },
+  {
+   "name": "Yashobhoomi Dwarka Sector 25–Rezang La Chowk (Palam Vihar)",
+   "short": "Airport Express extension into Gurugram (HMRTC/DMRC)",
+   "status": "dpr",
+   "approval": "HMRTC DPR submitted to MoHUA Jun 2026, under review",
+   "opens": null,
+   "km": 8.2,
+   "extends": "airport",
+   "from_station_app_id": "yashobhoomi_dwarka_sector_25",
+   "stations": [
+    {
+     "en": "Yashobhoomi Dwarka Sec. 25",
+     "local": "यशोभूमि द्वारका सेक्टर 25",
+     "lat": 28.55083,
+     "lon": 77.04531,
+     "approx": false,
+     "app_id": "yashobhoomi_dwarka_sector_25"
+    },
+    {
+     "en": "Bamnoli Chowk",
+     "local": "बामनोली चौक",
+     "lat": 28.54456,
+     "lon": 77.0318,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Bijwasan Railway Station",
+     "local": "बिजवासन रेलवे स्टेशन",
+     "lat": 28.5345,
+     "lon": 77.042,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Rezang La Chowk",
+     "local": "रेज़ांग ला चौक",
+     "lat": 28.51014,
+     "lon": 77.04182,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gurgaon_Metro"
+   ],
+   "note": "Alternative/companion DMRC DPR (Jun 2026): Yashobhoomi–Rajiv Chowk/Subhash Chowk Gurugram ~17.5–20 km, 5–7 stations (names unpublished)."
+  },
+  {
+   "name": "Sector 56–Pachgaon (Manesar)",
+   "short": "Gurugram Metro (HMRTC/GMRL)",
+   "status": "dpr",
+   "approval": "DPR prepared (35.5 km); approvals pending",
+   "opens": "2029+",
+   "km": 35.5,
+   "extends": null,
+   "from_station_app_id": null,
+   "stations": [
+    {
+     "en": "Sector 56",
+     "local": "सेक्टर 56",
+     "lat": 28.425,
+     "lon": 77.1005,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Vatika Chowk",
+     "local": "वाटिका चौक",
+     "lat": 28.4065,
+     "lon": 77.0425,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Kherki Daula",
+     "local": "खेड़की दौला",
+     "lat": 28.3955,
+     "lon": 76.981,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Pachgaon",
+     "local": "पचगांव",
+     "lat": 28.36,
+     "lon": 76.895,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gurgaon_Metro"
+   ],
+   "note": "~28 stations (Sectors 61, 62, 66, 69, 70, 75, 36A, 84–91, Manesar M-sectors); only key nodes given. Sector 56 = Rapid Metro (not in app)."
+  }
+ ],
+ "jaipur": [
+  {
+   "name": "Prahladpura–Todi Mod (Orange Line, Phase 2)",
+   "short": "2",
+   "status": "sanctioned",
+   "approval": "Union Cabinet 8 Apr 2026; foundation stone 4 Jul 2026, first civil package awarded",
+   "opens": "2031-09",
+   "km": 41.0,
+   "extends": null,
+   "from_station_app_id": null,
+   "stations": [
+    {
+     "en": "Todi Mod",
+     "local": "टोडी मोड़",
+     "lat": 27.0289,
+     "lon": 75.7688,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Harmada Ghati",
+     "local": "हरमाड़ा घाटी",
+     "lat": 27.0215,
+     "lon": 75.77,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Harmada",
+     "local": "हरमाड़ा",
+     "lat": 27.0154,
+     "lon": 75.7693,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "VKIA Road No. 14",
+     "local": "वीकेआईए रोड नं. 14",
+     "lat": 26.99715,
+     "lon": 75.7709,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "VKIA Road No. 9",
+     "local": "वीकेआईए रोड नं. 9",
+     "lat": 26.98699,
+     "lon": 75.77855,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "VKIA Road No. 5",
+     "local": "वीकेआईए रोड नं. 5",
+     "lat": 26.97935,
+     "lon": 75.77552,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Vidhyadhar Nagar",
+     "local": "विद्याधर नगर",
+     "lat": 26.964,
+     "lon": 75.774,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Vidhyadhar Nagar Sector-2",
+     "local": "विद्याधर नगर सेक्टर-2",
+     "lat": 26.955,
+     "lon": 75.775,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Chomu Puliya (Bhawani Niketan)",
+     "local": "चौमूं पुलिया (भवानी निकेतन)",
+     "lat": 26.9485,
+     "lon": 75.7765,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Ambabari",
+     "local": "अंबाबाड़ी",
+     "lat": 26.94465,
+     "lon": 75.77832,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Pani Pech",
+     "local": "पानीपेच",
+     "lat": 26.936,
+     "lon": 75.788,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Collectorate",
+     "local": "कलेक्ट्रेट",
+     "lat": 26.92614,
+     "lon": 75.79288,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Khasa Kothi",
+     "local": "ख़ासा कोठी",
+     "lat": 26.92171,
+     "lon": 75.79691,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Government Hostel",
+     "local": "गवर्नमेंट हॉस्टल",
+     "lat": 26.9155,
+     "lon": 75.7965,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Ashok Marg",
+     "local": "अशोक मार्ग",
+     "lat": 26.912,
+     "lon": 75.8015,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "SMS Hospital",
+     "local": "एसएमएस अस्पताल",
+     "lat": 26.90515,
+     "lon": 75.81469,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Narayan Singh Circle",
+     "local": "नारायण सिंह सर्किल",
+     "lat": 26.89959,
+     "lon": 75.81252,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Rambagh Circle",
+     "local": "रामबाग सर्किल",
+     "lat": 26.8948,
+     "lon": 75.80866,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Nehru Place",
+     "local": "नेहरू प्लेस",
+     "lat": 26.889,
+     "lon": 75.806,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Gandhinagar Station",
+     "local": "गांधीनगर स्टेशन",
+     "lat": 26.8835,
+     "lon": 75.804,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Gopalpura",
+     "local": "गोपालपुरा",
+     "lat": 26.869,
+     "lon": 75.799,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Durgapura",
+     "local": "दुर्गापुरा",
+     "lat": 26.83555,
+     "lon": 75.79364,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "B-2 Bypass Circle",
+     "local": "बी-2 बाईपास सर्किल",
+     "lat": 26.8388,
+     "lon": 75.794,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Jaipur Airport",
+     "local": "जयपुर एयरपोर्ट",
+     "lat": 26.829,
+     "lon": 75.801,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Sanganer Police Station",
+     "local": "सांगानेर पुलिस थाना",
+     "lat": 26.8185,
+     "lon": 75.8015,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Pinjrapol Gaushala",
+     "local": "पिंजरापोल गौशाला",
+     "lat": 26.81025,
+     "lon": 75.80323,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Haldighati Gate",
+     "local": "हल्दीघाटी गेट",
+     "lat": 26.803,
+     "lon": 75.812,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Kumbha Marg",
+     "local": "कुंभा मार्ग",
+     "lat": 26.796,
+     "lon": 75.82,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "JECC",
+     "local": "जेईसीसी",
+     "lat": 26.78404,
+     "lon": 75.82776,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Sitapura",
+     "local": "सीतापुरा",
+     "lat": 26.779,
+     "lon": 75.832,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Goner Mod",
+     "local": "गोनेर मोड़",
+     "lat": 26.771,
+     "lon": 75.837,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Bilwa",
+     "local": "बीलवा",
+     "lat": 26.76,
+     "lon": 75.843,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Bilwa Kalan",
+     "local": "बीलवा कलां",
+     "lat": 26.75,
+     "lon": 75.848,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Sahara City",
+     "local": "सहारा सिटी",
+     "lat": 26.74117,
+     "lon": 75.86577,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Manpura",
+     "local": "मानपुरा",
+     "lat": 26.734,
+     "lon": 75.856,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Prahladpura",
+     "local": "प्रहलादपुरा",
+     "lat": 26.73,
+     "lon": 75.864,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2250040",
+    "https://en.wikipedia.org/wiki/Orange_Line_(Jaipur_Metro)",
+    "https://www.patrika.com/en/jaipur-news/jaipur-pm-modi-likely-to-launch-metros-second-phase-36-new-stations-planned-20357390",
+    "https://themetrorailguy.com/2026/01/18/ceigall-sam-jv-wins-jaipur-metro-phase-2s-first-civil-contract-2c-01/",
+    "https://ianslive.in/pm-modi-to-lay-foundation-stone-for-jaipur-metro-phase-2-a-rs-13037-crore-project-tomorrow--20260703191638"
+   ],
+   "note": "36 stations north→south. PIB gives no station list. Wikipedia lists 35 (with Manpura, no Sahara City); Patrika lists 35 (with Sahara City, no Manpura; 'Bhavani Niketan' for Chomu Puliya). The union of both = 36, used here, but Sahara City vs Manpura may be one station under two names — the Sahara City/Manpura order is unverified. Package 2C-01 names Manpura. Airport-area stations (B-2 Bypass, Airport, Sanganer PS) underground. No interchange with Pink Line is in the station list (Khasa Kothi ~350 m from app 'sindhi_camp'; Wikipedia map shows Sindhi Camp as interchange). Coords: Durgapura from an OSM construction node; others geocoded/estimated along Sikar Rd–MI Rd–Tonk Rd (approx).",
+   "color": "#e8772e",
+   "construction": true
+  }
+ ],
+ "meerut": [
+  {
+   "name": "Shraddhapuri Phase 2–Jagriti Vihar Extension (Meerut Metro Line 2)",
+   "short": "Line 2 / Phase 2",
+   "status": "proposed",
+   "approval": "UPMRC proposal (2016 RITES DPR, re-floated Sep 2026); no state/central approval",
+   "opens": null,
+   "km": 15.0,
+   "extends": null,
+   "from_station_app_id": "begumpul",
+   "stations": [
+    {
+     "en": "Shraddhapuri Phase 2",
+     "local": "श्रद्धापुरी फेज़ 2",
+     "lat": 29.03226,
+     "lon": 77.67541,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Kanker Khera",
+     "local": "कंकरखेड़ा",
+     "lat": 29.02498,
+     "lon": 77.68597,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Meerut Cantt Railway Station",
+     "local": "मेरठ छावनी रेलवे स्टेशन",
+     "lat": 29.01653,
+     "lon": 77.68769,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Rajban Bazar",
+     "local": "रजबन बाज़ार",
+     "lat": 29.00491,
+     "lon": 77.6976,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Begumpul",
+     "local": "बेगमपुल",
+     "lat": 28.99674,
+     "lon": 77.7056,
+     "approx": false,
+     "app_id": "begumpul"
+    },
+    {
+     "en": "Bachcha Park",
+     "local": "बच्चा पार्क",
+     "lat": 28.98882,
+     "lon": 77.70615,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Shahpeer Gate",
+     "local": "शाहपीर गेट",
+     "lat": 28.97864,
+     "lon": 77.71145,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Hapur Adda Chauraha",
+     "local": "हापुड़ अड्डा चौराहा",
+     "lat": 28.9731,
+     "lon": 77.71463,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Gandhi Ashram",
+     "local": "गांधी आश्रम",
+     "lat": 28.97088,
+     "lon": 77.72056,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Mangal Pandey Nagar",
+     "local": "मंगल पांडे नगर",
+     "lat": 28.97248,
+     "lon": 77.73204,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Tejgarhi",
+     "local": "तेजगढ़ी",
+     "lat": 28.9644,
+     "lon": 77.73837,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Medical College",
+     "local": "मेडिकल कॉलेज",
+     "lat": 28.96113,
+     "lon": 77.75081,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Jagriti Vihar Extension",
+     "local": "जागृति विहार एक्सटेंशन",
+     "lat": 28.94687,
+     "lon": 77.76555,
+     "approx": false,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://news24online.com/india/meerut-metro-to-get-19-new-stations-delhi-ncr-connectivity-set-for-major-boost-check-routes-and-station-names/917070/",
+    "https://en.wikipedia.org/wiki/Meerut_Metro",
+    "OpenStreetMap proposed stations (Line-2)"
+   ],
+   "note": "13 stations, ~10.7 km elevated + 4.3 km underground; interchange with Line 1 at Begumpul.",
+   "color": "#7f8c3a"
+  },
+  {
+   "name": "CCS University–Begumpul via Ganga Nagar (Meerut Metro Phase 3)",
+   "short": "Phase 3",
+   "status": "proposed",
+   "approval": "UPMRC proposal reported Sep 2026; no approval",
+   "opens": null,
+   "km": 9.0,
+   "extends": null,
+   "from_station_app_id": "begumpul",
+   "stations": [
+    {
+     "en": "CCS University",
+     "local": "चौधरी चरण सिंह विश्वविद्यालय",
+     "lat": 28.96702,
+     "lon": 77.73886,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Ganga Nagar",
+     "local": "गंगा नगर",
+     "lat": 28.99972,
+     "lon": 77.75936,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Begumpul",
+     "local": "बेगमपुल",
+     "lat": 28.99674,
+     "lon": 77.7056,
+     "approx": false,
+     "app_id": "begumpul"
+    }
+   ],
+   "sources": [
+    "https://news24online.com/india/meerut-metro-to-get-19-new-stations-delhi-ncr-connectivity-set-for-major-boost-check-routes-and-station-names/917070/"
+   ],
+   "note": "6 stations; names not published."
+  }
+ ],
+ "lucknow": [
+  {
+   "name": "Charbagh–SGPGI",
+   "short": "proposed corridor",
+   "status": "proposed",
+   "approval": "UPMRC planned corridor (Mar 2025, DPR stage); also in draft CMP (Jun 2026) awaiting state decision",
+   "opens": null,
+   "km": 8.85,
+   "extends": null,
+   "from_station_app_id": "charbagh",
+   "stations": [
+    {
+     "en": "Charbagh",
+     "local": "चारबाग़",
+     "lat": 26.8324,
+     "lon": 80.92311,
+     "approx": false,
+     "app_id": "charbagh"
+    },
+    {
+     "en": "SGPGI",
+     "local": "एसजीपीजीआई",
+     "lat": 26.74642,
+     "lon": 80.93606,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://indianinfrastructure.com/2025/03/07/upmrc-plans-new-corridors-for-lucknow-metro-project/",
+    "https://swarajyamag.com/amp/story/news-brief/lucknow-eyes-massive-metro-network-expansion-with-12-new-corridors-under-comprehensive-mobility-plan-report"
+   ],
+   "note": "Stations not published. In the 2026 draft CMP it appears as CG City–SGPGI.",
+   "color": "#6b8e23"
+  },
+  {
+   "name": "IIM–Rajajipuram",
+   "short": "proposed corridor",
+   "status": "proposed",
+   "approval": "UPMRC planned corridor (Mar 2025, DPR stage); also in draft CMP (Jun 2026) awaiting state decision",
+   "opens": null,
+   "km": 17.16,
+   "extends": null,
+   "from_station_app_id": null,
+   "stations": [
+    {
+     "en": "IIM Lucknow",
+     "local": "आईआईएम लखनऊ",
+     "lat": 26.93634,
+     "lon": 80.89803,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Rajajipuram",
+     "local": "राजाजीपुरम",
+     "lat": 26.84524,
+     "lon": 80.87919,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://indianinfrastructure.com/2025/03/07/upmrc-plans-new-corridors-for-lucknow-metro-project/",
+    "https://swarajyamag.com/amp/story/news-brief/lucknow-eyes-massive-metro-network-expansion-with-12-new-corridors-under-comprehensive-mobility-plan-report"
+   ],
+   "note": "Stations not published."
+  },
+  {
+   "name": "Munshipulia–Jankipuram",
+   "short": "proposed corridor",
+   "status": "proposed",
+   "approval": "UPMRC planned corridor (Mar 2025, DPR stage); also in draft CMP (Jun 2026) awaiting state decision",
+   "opens": null,
+   "km": 6.45,
+   "extends": null,
+   "from_station_app_id": "munshipulia",
+   "stations": [
+    {
+     "en": "Munshipulia",
+     "local": "मुंशी पुलिया",
+     "lat": 26.88797,
+     "lon": 80.99599,
+     "approx": false,
+     "app_id": "munshipulia"
+    },
+    {
+     "en": "Jankipuram",
+     "local": "जानकीपुरम",
+     "lat": 26.93268,
+     "lon": 80.93964,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://indianinfrastructure.com/2025/03/07/upmrc-plans-new-corridors-for-lucknow-metro-project/",
+    "https://swarajyamag.com/amp/story/news-brief/lucknow-eyes-massive-metro-network-expansion-with-12-new-corridors-under-comprehensive-mobility-plan-report"
+   ],
+   "note": "Stations not published."
+  },
+  {
+   "name": "Indira Nagar–Ekana Stadium",
+   "short": "proposed corridor",
+   "status": "proposed",
+   "approval": "UPMRC planned corridor (Mar 2025, DPR stage); also in draft CMP (Jun 2026) awaiting state decision",
+   "opens": null,
+   "km": 3.8,
+   "extends": null,
+   "from_station_app_id": "indira_nagar",
+   "stations": [
+    {
+     "en": "Indira Nagar",
+     "local": "इंदिरा नगर",
+     "lat": 26.87277,
+     "lon": 80.99097,
+     "approx": false,
+     "app_id": "indira_nagar"
+    },
+    {
+     "en": "Ekana Stadium",
+     "local": "इकाना स्टेडियम",
+     "lat": 26.81126,
+     "lon": 81.01789,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://indianinfrastructure.com/2025/03/07/upmrc-plans-new-corridors-for-lucknow-metro-project/",
+    "https://swarajyamag.com/amp/story/news-brief/lucknow-eyes-massive-metro-network-expansion-with-12-new-corridors-under-comprehensive-mobility-plan-report"
+   ],
+   "note": "Stations not published."
+  }
+ ],
+ "kanpur": [
+  {
+   "name": "Naubasta–Barra-8",
+   "short": "new corridor linking Orange and Blue lines",
+   "status": "dpr",
+   "approval": "DPR (RITES, for KDA) approved by UP Govt 2026; central approval pending; construction expected 2027",
+   "opens": null,
+   "km": 8.078,
+   "extends": null,
+   "from_station_app_id": "naubasta",
+   "stations": [
+    {
+     "en": "Naubasta",
+     "local": "नौबस्ता",
+     "lat": 26.40188,
+     "lon": 80.31435,
+     "approx": false,
+     "app_id": "naubasta"
+    },
+    {
+     "en": "Barra-8",
+     "local": "बर्रा-8",
+     "lat": 26.42946,
+     "lon": 80.2904,
+     "approx": false,
+     "app_id": "barra_8"
+    }
+   ],
+   "sources": [
+    "https://www.constructionworld.in/amp/transport-infrastructure/metro-rail-and-railways-infrastructure/uttar-pradesh-approves-barra-8-to-naubasta-kanpur-metro-line/93471",
+    "https://en.wikipedia.org/wiki/Kanpur_Metro"
+   ],
+   "note": "Elevated; intermediate stations not published.",
+   "color": "#6b8e23"
+  },
+  {
+   "name": "Naubasta–Chakeri (Kanpur Airport)",
+   "short": "proposed corridor (CMP 2026)",
+   "status": "proposed",
+   "approval": "UPMRC CMP proposal Jun 2026",
+   "opens": null,
+   "km": 14.6,
+   "extends": null,
+   "from_station_app_id": "naubasta",
+   "stations": [
+    {
+     "en": "Naubasta",
+     "local": "नौबस्ता",
+     "lat": 26.40188,
+     "lon": 80.31435,
+     "approx": false,
+     "app_id": "naubasta"
+    },
+    {
+     "en": "Kanpur Airport (Chakeri)",
+     "local": "कानपुर एयरपोर्ट (चकेरी)",
+     "lat": 26.43888,
+     "lon": 80.36795,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kanpur_Metro"
+   ],
+   "note": "Underground per CMP; stations not published."
+  }
+ ],
+ "agra": [],
+ "patna": [],
+ "fixes": [
+  "delhi: Inderlok–Indraprastha ('ii', shown as separate line 'II'): reported Feb 2026 that DMRC will run it as part of the Magenta Line (not Green); with the Phase 5A RK Ashram–Indraprastha section, Magenta would run Botanical Garden–…–RK Ashram Marg–Central Vista–Indraprastha–Inderlok (self-interchange at Nabi Karim). Wikipedia's Phase IV table lists it under Golden — line identity unsettled; target ~2029.",
+  "delhi: Golden Line will get two Phase 5A extensions (Aerocity–T1, Tughlakabad–Kalindi Kunj) — the app's 'golden' ends at tughlakabad_station/delhi_aerocity.",
+  "delhi: Red Line Rithala–Narela–Nathupur is sanctioned (Dec 2024) but missing (file header notes it as 'not shown yet').",
+  "delhi: NMRC Aqua Line (Noida Sector 51–Greater Noida Depot, 29.7 km, operational) and Rapid Metro Gurugram (operational) are not in the app, so the Aqua extensions and the GMRL Cyber City interchange have nothing to attach to.",
+  "jaipur: Phase 2 Orange Line should be status construction (foundation stone 4 Jul 2026; package 2C-01 awarded), target Sep 2031.",
+  "lucknow: Blue (Charbagh–Vasant Kunj) matches Phase 1B (11.165 km, 12 stations, Union Cabinet Aug 2025). Elevated Thakurganj–Vasant Kunj package awarded Jun 2026 (24 months); underground Charbagh–Chowk package only tendered Jul 2026 — 'opens 2029' is plausible."
+ ],
+ "notes": "Status key: sanctioned = Union Cabinet/Centre sanction (some under construction); approved = state/PIB approval, Centre pending; dpr = DPR prepared/submitted; proposed = operator/govt proposal. approx:true = geocoded (Photon/OSM) or hand-estimated; non-approx coords come from the repo or OSM station nodes. Agra: no Phase 2 corridor has an approved/submitted DPR (only the 1,575 km UP 2047 vision). Patna: only a RITES feasibility study for a Patna Junction–Airport link (2025) and a stated Patna Airport–Bihta idea; nothing approved. Kanpur also proposed: Unnao–Namak Factory via Gumti No.5 (35.81 km) and 4 more CMP corridors (Jun 2026), stations unpublished — left out. Lucknow draft CMP (Jun 2026) lists 12 corridors (Rajajipuram–IIM, CCS Airport–Kalli Paschim, Indira Nagar–Anora Kala, Indira Nagar–CG City, CG City–SGPGI, Rajajipuram–Musabagh, Vasant Kunj–IIM, Munshipulia–Jankipuram, Anora Kala–Barabanki, Kalli Paschim–Mohanlalganj, Vasant Kunj–Kalli Paschim, Anora Kala–Kalli Paschim) awaiting state decision; only the 4 from UPMRC's 2025 DPR list are included. Other NCR items not included (weak status): Faridabad (Bata Chowk)–Gurugram (Vatika Chowk) metro, 32 km, 12 stations, DPR done but superseded by Gurugram–Faridabad–Noida Namo Bharat RRTS; Tughlakabad–Noida Sector 142, Mayapuri–Kashmere Gate, Dwarka Sec 21–Udyog Vihar (Phase 5C wish-list); Bhondsi–Gurugram Rly Stn (DPR underway); Delhi IGI–Noida airport metro (DPR with YEIDA/UP); Yamuna Bank–Loni, Shiv Vihar–Loni. Meerut Line 1 in the app (Meerut South–Modipuram Depot) matches; no other formal Meerut approvals."
+}

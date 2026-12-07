@@ -1,0 +1,37 @@
+{
+ "gandhinagar_station": [
+  {
+   "alias": "Gandhi Nagar Railway Station",
+   "kind": "official",
+   "source": "https://themetrorailguy.com/jaipur-metro-phase-2-information-stations-route-maps-tenders-updates/"
+  }
+ ],
+ "pani_pech": [
+  {
+   "alias": "Pani Petch",
+   "kind": "spelling",
+   "source": "https://themetrorailguy.com/jaipur-metro-phase-2-information-stations-route-maps-tenders-updates/"
+  }
+ ],
+ "prahladpura": [
+  {
+   "alias": "Prahaladpura",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Orange_Line_(Jaipur_Metro)"
+  }
+ ],
+ "ramganj_chaupar": [
+  {
+   "alias": "Galtaji Gate",
+   "kind": "official",
+   "source": "https://en.wikipedia.org/wiki/Pink_Line_(Jaipur_Metro)"
+  }
+ ],
+ "sindhi_camp": [
+  {
+   "alias": "Sindhi Camp Bus Stand",
+   "kind": "nickname",
+   "source": "local usage"
+  }
+ ]
+}

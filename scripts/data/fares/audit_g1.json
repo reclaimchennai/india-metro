@@ -1,0 +1,2540 @@
+{
+ "delhi": {
+  "fares": {
+   "mode": "distance",
+   "slabs": [
+    {
+     "upTo": 2,
+     "fare": 11
+    },
+    {
+     "upTo": 5,
+     "fare": 21
+    },
+    {
+     "upTo": 12,
+     "fare": 32
+    },
+    {
+     "upTo": 21,
+     "fare": 43
+    },
+    {
+     "upTo": 32,
+     "fare": 54
+    },
+    {
+     "upTo": 999,
+     "fare": 64
+    }
+   ],
+   "slabsSundayHoliday": [
+    {
+     "upTo": 2,
+     "fare": 11
+    },
+    {
+     "upTo": 5,
+     "fare": 11
+    },
+    {
+     "upTo": 12,
+     "fare": 21
+    },
+    {
+     "upTo": 21,
+     "fare": 32
+    },
+    {
+     "upTo": 32,
+     "fare": 43
+    },
+    {
+     "upTo": 999,
+     "fare": 54
+    }
+   ],
+   "holidays": "Sundays plus the national holidays 26 Jan, 15 Aug and 2 Oct",
+   "distanceBasis": "Distance of the shortest route between the two stations (DMRC FAQ Q29)",
+   "card": {
+    "discount": 0.1,
+    "appliesTo": "Delhi Metro Smart Card, Virtual Smart Card, NCMC, on every journey",
+    "offPeakExtra": 0.1,
+    "offPeakWindows": [
+     [
+      "start",
+      "08:00"
+     ],
+     [
+      "12:00",
+      "17:00"
+     ],
+     [
+      "21:00",
+      "close"
+     ]
+    ],
+    "offPeakBasis": "time of ENTRY",
+    "offPeakDays": "Mon-Sat except 26 Jan, 15 Aug, 2 Oct (so no extra 10% on Sundays)",
+    "notAvailable": "on entry/exit at the same station or for entry/exit mismatch adjustments",
+    "qr": "Single-journey QR (Sarthi app, Paytm, etc.) is charged the token fare; no discount found"
+   },
+   "timeLimitMin": {
+    "upTo5km": 65,
+    "upTo21km": 100,
+    "over21km": 180
+   },
+   "airportExpress": {
+    "mode": "matrix",
+    "stations": [
+     "new_delhi",
+     "shivaji_stadium",
+     "dhaula_kuan",
+     "delhi_aerocity",
+     "igi_airport",
+     "dwarka_sector_21",
+     "yashobhoomi_dwarka_sector_25"
+    ],
+    "matrix": [
+     [
+      11,
+      21,
+      43,
+      54,
+      64,
+      64,
+      75
+     ],
+     [
+      21,
+      11,
+      21,
+      32,
+      54,
+      64,
+      75
+     ],
+     [
+      43,
+      21,
+      11,
+      21,
+      32,
+      54,
+      64
+     ],
+     [
+      54,
+      32,
+      21,
+      11,
+      21,
+      32,
+      43
+     ],
+     [
+      64,
+      54,
+      32,
+      21,
+      11,
+      21,
+      32
+     ],
+     [
+      64,
+      64,
+      54,
+      32,
+      21,
+      11,
+      21
+     ],
+     [
+      75,
+      75,
+      64,
+      43,
+      32,
+      21,
+      11
+     ]
+    ],
+    "pairs": [
+     {
+      "from": "new_delhi",
+      "to": "shivaji_stadium",
+      "fare": 21
+     },
+     {
+      "from": "new_delhi",
+      "to": "dhaula_kuan",
+      "fare": 43
+     },
+     {
+      "from": "new_delhi",
+      "to": "delhi_aerocity",
+      "fare": 54
+     },
+     {
+      "from": "new_delhi",
+      "to": "igi_airport",
+      "fare": 64
+     },
+     {
+      "from": "new_delhi",
+      "to": "dwarka_sector_21",
+      "fare": 64
+     },
+     {
+      "from": "new_delhi",
+      "to": "yashobhoomi_dwarka_sector_25",
+      "fare": 75
+     },
+     {
+      "from": "shivaji_stadium",
+      "to": "dhaula_kuan",
+      "fare": 21
+     },
+     {
+      "from": "shivaji_stadium",
+      "to": "delhi_aerocity",
+      "fare": 32
+     },
+     {
+      "from": "shivaji_stadium",
+      "to": "igi_airport",
+      "fare": 54
+     },
+     {
+      "from": "shivaji_stadium",
+      "to": "dwarka_sector_21",
+      "fare": 64
+     },
+     {
+      "from": "shivaji_stadium",
+      "to": "yashobhoomi_dwarka_sector_25",
+      "fare": 75
+     },
+     {
+      "from": "dhaula_kuan",
+      "to": "delhi_aerocity",
+      "fare": 21
+     },
+     {
+      "from": "dhaula_kuan",
+      "to": "igi_airport",
+      "fare": 32
+     },
+     {
+      "from": "dhaula_kuan",
+      "to": "dwarka_sector_21",
+      "fare": 54
+     },
+     {
+      "from": "dhaula_kuan",
+      "to": "yashobhoomi_dwarka_sector_25",
+      "fare": 64
+     },
+     {
+      "from": "delhi_aerocity",
+      "to": "igi_airport",
+      "fare": 21
+     },
+     {
+      "from": "delhi_aerocity",
+      "to": "dwarka_sector_21",
+      "fare": 32
+     },
+     {
+      "from": "delhi_aerocity",
+      "to": "yashobhoomi_dwarka_sector_25",
+      "fare": 43
+     },
+     {
+      "from": "igi_airport",
+      "to": "dwarka_sector_21",
+      "fare": 21
+     },
+     {
+      "from": "igi_airport",
+      "to": "yashobhoomi_dwarka_sector_25",
+      "fare": 32
+     },
+     {
+      "from": "dwarka_sector_21",
+      "to": "yashobhoomi_dwarka_sector_25",
+      "fare": 21
+     }
+    ],
+    "note": "Separate station-to-station QR fare table, Sunday/holiday reduction not shown. Also 10/30/45-trip cards (e.g. New Delhi-Yashobhoomi 640/1980/2570).",
+    "source": "https://www.delhimetrorail.com/fare-for-airport-express-line"
+   },
+   "rapidMetroGurugram": {
+    "fare": 20,
+    "note": "DMRC fare page says 'Rs. 20/- only'. The DMRC route API returns 20 for Phase-3->Sector 55-56 and Phase-1->Sector 55-56, but 31 for Sikanderpur->Cyber City and 35 for Cyber City->Sector 55-56, so the API's pricing of trips via Sikanderpur is not explained (unverified). Not in app.",
+    "source": "https://www.delhimetrorail.com/fare"
+   },
+   "effective": "2025-08-25",
+   "matrixSource": {
+    "url": "https://backend.delhimetrorail.com/api/v2/en/station_route/{FROM_CODE}/{TO_CODE}/least-distance/{YYYY-MM-DD}%20{HH:MM}:00.000000",
+    "method": "GET, no credentials. Cloudflare returns 403 to bare curl: send a browser User-Agent plus 'Origin: https://www.delhimetrorail.com' and 'Referer: https://www.delhimetrorail.com/'. It fails intermittently (non-JSON response), so retry. The alternative route type is 'minimum-interchange'. Station codes: GET https://backend.delhimetrorail.com/api/v2/en/station_list (255 stations, e.g. RCK=Rajiv Chowk, HCC=Millennium City Centre, NDI=New Delhi, IICC=Yashobhoomi, DL3=Rapid Phase-3, S55=Sector 55-56). Lines: /api/v2/en/line_list. Station detail (with gates and a first_last_train block, which is empty at most stations): /api/v2/en/station/{CODE}.",
+    "sample": {
+     "request": "GET .../station_route/RCK/HCC/least-distance/2026-10-12%2010:00:00.000000",
+     "response": {
+      "stations": 22,
+      "from": "RAJIV CHOWK",
+      "to": "MILLENNIUM CITY CENTRE GURUGRAM",
+      "total_time": "0:50:04",
+      "fare": 54,
+      "route": [
+       {
+        "line": "Yellow Line",
+        "line_no": 2,
+        "path": [
+         {
+          "name": "RAJIV CHOWK",
+          "status": ""
+         },
+         "..."
+        ],
+        "path_time": "0:50:04",
+        "map-path": [
+         "RCK-PTCK",
+         "..."
+        ],
+        "direction": "down",
+        "towards_station": "MILLENNIUM CITY CENTRE GURUGRAM",
+        "platform_name": "Platform No. 1",
+        "new_start_time": null,
+        "new_end_time": null
+       }
+      ],
+      "message": ""
+     }
+    },
+    "notes": "'fare' is the token/QR fare. It depends on the date: RCK->HCC is 54 on Mon 2026-10-12 and 43 on Sun 2026-10-11. It ignores national holidays (RCK->NCC on Fri 2 Oct 2026 returned 43, not the holiday 32) and gives no distance. Verified AEL: NDI->IICC 75, NDI->DSTO 64, NDI->DACY 54, DACY->IICC 43, all matching the official table."
+   },
+   "sources": [
+    "https://www.delhimetrorail.com/fare",
+    "https://www.delhimetrorail.com/fare-for-airport-express-line",
+    "https://www.delhimetrorail.com/faq-tickets-fare",
+    "https://www.theweek.in/news/india/2025/08/25/delhi-metro-fare-hike-minimum-ticket-price-now-is-11-check-full-details-here.amp.html (news, for the 25 Aug 2025 effective date)",
+    "https://backend.delhimetrorail.com/api/v2/en/station_route/RCK/HCC/least-distance/2026-10-12%2010:00:00.000000"
+   ]
+  },
+  "lines": {
+   "red": {
+    "first": {
+     "Rithala": {
+      "weekday": "06:00",
+      "saturday": "06:00",
+      "sunday": "06:00"
+     },
+     "Shaheed Sthal (New Bus Adda)": {
+      "weekday": "06:00",
+      "saturday": "06:00",
+      "sunday": "06:00"
+     }
+    },
+    "last": {
+     "Rithala": {
+      "weekday": "23:00",
+      "saturday": "23:00",
+      "sunday": "23:00"
+     },
+     "Shaheed Sthal (New Bus Adda)": {
+      "weekday": "23:00",
+      "saturday": "23:00",
+      "sunday": "23:00"
+     }
+    },
+    "bands": {
+     "weekday": [
+      {
+       "from": "06:00",
+       "to": "08:00",
+       "every": 4.17
+      },
+      {
+       "from": "08:00",
+       "to": "12:00",
+       "every": 3.5
+      },
+      {
+       "from": "12:00",
+       "to": "17:00",
+       "every": 4.17
+      },
+      {
+       "from": "17:00",
+       "to": "21:00",
+       "every": 3.5
+      },
+      {
+       "from": "21:00",
+       "to": "23:00",
+       "every": 4.17
+      }
+     ],
+     "saturday": [
+      {
+       "from": "06:00",
+       "to": "08:00",
+       "every": 4.5
+      },
+      {
+       "from": "08:00",
+       "to": "12:00",
+       "every": 3.83
+      },
+      {
+       "from": "12:00",
+       "to": "17:00",
+       "every": 4.5
+      },
+      {
+       "from": "17:00",
+       "to": "21:00",
+       "every": 3.83
+      },
+      {
+       "from": "21:00",
+       "to": "23:00",
+       "every": 4.5
+      }
+     ],
+     "sunday": [
+      {
+       "from": "06:00",
+       "to": "23:00",
+       "every": 5.25
+      }
+     ]
+    },
+    "departures": null,
+    "sections": [
+     {
+      "section": "Dilshad Garden-Rithala",
+      "peak": {
+       "weekday": "3:30",
+       "saturday": "3:50",
+       "sunday": "5:15"
+      },
+      "offPeak": {
+       "weekday": "4:10",
+       "saturday": "4:30",
+       "sunday": "5:15"
+      }
+     },
+     {
+      "section": "Shaheed Sthal (New Bus Adda)-Dilshad Garden",
+      "peak": {
+       "weekday": "7:00",
+       "saturday": "7:40",
+       "sunday": "10:30"
+      },
+      "offPeak": {
+       "weekday": "8:20",
+       "saturday": "9:00",
+       "sunday": "10:30"
+      }
+     }
+    ],
+    "effective": "2026-08-31",
+    "sources": [
+     "https://www.delhimetrorail.com/train-frequency",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug metro-services-to-start-from-0400-am-on-5th-and-8t, dated 03.02.2025, table \"Regular Last Train Timing\")",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug delhi-metro-to-extend-its-last-train-timings-on-5, dated 11.04.2025, column \"Normal Last Train Timings\")",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug to-facilitate-civil-services-prelims-examination-c, dated 21.05.2026: Pink/Magenta/Grey \"generally commence at 7:00 AM\" on Sundays; other lines \"normal Sunday time table, beginning from 6:00 AM\")",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug timings-for-commencement-of-sunday-services-on-pha, dated 23.08.2024)",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slugs metro-rail-services-to-start-from-0400-am-on-mcd-b 28.11.2025 and metro-services-to-commence-from-0500-am-on-indepen 12.08.2023: special early trains \"till 06:00 AM, followed by the regular weekday time table\")"
+    ]
+   },
+   "yellow": {
+    "first": {
+     "Samaypur Badli": {
+      "weekday": "06:00",
+      "saturday": "06:00",
+      "sunday": "06:00"
+     },
+     "Millennium City Centre Gurugram": {
+      "weekday": "06:00",
+      "saturday": "06:00",
+      "sunday": "06:00"
+     }
+    },
+    "last": {
+     "Samaypur Badli": {
+      "weekday": "23:00",
+      "saturday": "23:00",
+      "sunday": "23:00"
+     },
+     "Millennium City Centre Gurugram": {
+      "weekday": "23:00",
+      "saturday": "23:00",
+      "sunday": "23:00"
+     }
+    },
+    "bands": {
+     "weekday": [
+      {
+       "from": "06:00",
+       "to": "08:00",
+       "every": 3.5
+      },
+      {
+       "from": "08:00",
+       "to": "12:00",
+       "every": 2.9
+      },
+      {
+       "from": "12:00",
+       "to": "17:00",
+       "every": 3.5
+      },
+      {
+       "from": "17:00",
+       "to": "21:00",
+       "every": 2.9
+      },
+      {
+       "from": "21:00",
+       "to": "23:00",
+       "every": 3.5
+      }
+     ],
+     "saturday": [
+      {
+       "from": "06:00",
+       "to": "08:00",
+       "every": 3.58
+      },
+      {
+       "from": "08:00",
+       "to": "12:00",
+       "every": 3.08
+      },
+      {
+       "from": "12:00",
+       "to": "17:00",
+       "every": 3.58
+      },
+      {
+       "from": "17:00",
+       "to": "21:00",
+       "every": 3.08
+      },
+      {
+       "from": "21:00",
+       "to": "23:00",
+       "every": 3.58
+      }
+     ],
+     "sunday": [
+      {
+       "from": "06:00",
+       "to": "23:00",
+       "every": 4.0
+      }
+     ]
+    },
+    "departures": null,
+    "sections": [
+     {
+      "section": "Vishwavidyalaya-Sultanpur-Millennium City Centre",
+      "peak": {
+       "weekday": "2:54 (peak of peak 2:18 Kashmere Gate-Sultanpur; 2:30 Sultanpur-MCC)",
+       "saturday": "3:05",
+       "sunday": "4:00"
+      },
+      "offPeak": {
+       "weekday": "3:30",
+       "saturday": "3:35",
+       "sunday": "4:00"
+      }
+     },
+     {
+      "section": "Samaypur Badli-Jahangirpuri-Vishwavidyalaya",
+      "peak": {
+       "weekday": "5:48",
+       "saturday": "6:10",
+       "sunday": "8:00"
+      },
+      "offPeak": {
+       "weekday": "7:00",
+       "saturday": "7:10",
+       "sunday": "8:00"
+      }
+     }
+    ],
+    "effective": "2026-08-31",
+    "sources": [
+     "https://www.delhimetrorail.com/train-frequency",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug metro-services-to-start-from-0400-am-on-5th-and-8t, dated 03.02.2025, table \"Regular Last Train Timing\")",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug delhi-metro-to-extend-its-last-train-timings-on-5, dated 11.04.2025, column \"Normal Last Train Timings\")",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug to-facilitate-civil-services-prelims-examination-c, dated 21.05.2026: Pink/Magenta/Grey \"generally commence at 7:00 AM\" on Sundays; other lines \"normal Sunday time table, beginning from 6:00 AM\")",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug timings-for-commencement-of-sunday-services-on-pha, dated 23.08.2024)",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slugs metro-rail-services-to-start-from-0400-am-on-mcd-b 28.11.2025 and metro-services-to-commence-from-0500-am-on-indepen 12.08.2023: special early trains \"till 06:00 AM, followed by the regular weekday time table\")"
+    ]
+   },
+   "blue": {
+    "first": {
+     "Dwarka Sector 21": {
+      "weekday": "06:00",
+      "saturday": "06:00",
+      "sunday": "06:00"
+     },
+     "Noida Electronic City": {
+      "weekday": "06:00",
+      "saturday": "06:00",
+      "sunday": "06:00"
+     }
+    },
+    "last": {
+     "Dwarka Sector 21": {
+      "weekday": "22:50",
+      "saturday": "22:50",
+      "sunday": "22:50"
+     },
+     "Noida Electronic City": {
+      "weekday": "23:00",
+      "saturday": "23:00",
+      "sunday": "23:00"
+     }
+    },
+    "bands": {
+     "weekday": [
+      {
+       "from": "06:00",
+       "to": "08:00",
+       "every": 3.5
+      },
+      {
+       "from": "08:00",
+       "to": "12:00",
+       "every": 2.85
+      },
+      {
+       "from": "12:00",
+       "to": "17:00",
+       "every": 3.5
+      },
+      {
+       "from": "17:00",
+       "to": "21:00",
+       "every": 2.85
+      },
+      {
+       "from": "21:00",
+       "to": "23:00",
+       "every": 3.5
+      }
+     ],
+     "saturday": [
+      {
+       "from": "06:00",
+       "to": "08:00",
+       "every": 3.5
+      },
+      {
+       "from": "08:00",
+       "to": "12:00",
+       "every": 3.25
+      },
+      {
+       "from": "12:00",
+       "to": "17:00",
+       "every": 3.5
+      },
+      {
+       "from": "17:00",
+       "to": "21:00",
+       "every": 3.25
+      },
+      {
+       "from": "21:00",
+       "to": "23:00",
+       "every": 3.5
+      }
+     ],
+     "sunday": [
+      {
+       "from": "06:00",
+       "to": "23:00",
+       "every": 4.5
+      }
+     ]
+    },
+    "departures": null,
+    "sections": [
+     {
+      "section": "Dwarka-Yamuna Bank",
+      "peak": {
+       "weekday": "2:51",
+       "saturday": "3:15",
+       "sunday": "4:30"
+      },
+      "offPeak": {
+       "weekday": "3:30",
+       "saturday": "3:30",
+       "sunday": "4:30"
+      }
+     },
+     {
+      "section": "Dwarka Sector 21-Dwarka",
+      "peak": {
+       "weekday": "4:16",
+       "saturday": "4:53",
+       "sunday": "6:45"
+      },
+      "offPeak": {
+       "weekday": "5:15",
+       "saturday": "5:15",
+       "sunday": "6:45"
+      }
+     },
+     {
+      "section": "Yamuna Bank-Noida Electronic City",
+      "peak": {
+       "weekday": "5:42",
+       "saturday": "6:30",
+       "sunday": "9:00"
+      },
+      "offPeak": {
+       "weekday": "7:00",
+       "saturday": "7:00",
+       "sunday": "9:00"
+      }
+     }
+    ],
+    "effective": "2026-08-31",
+    "sources": [
+     "https://www.delhimetrorail.com/train-frequency",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug metro-services-to-start-from-0400-am-on-5th-and-8t, dated 03.02.2025, table \"Regular Last Train Timing\")",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug delhi-metro-to-extend-its-last-train-timings-on-5, dated 11.04.2025, column \"Normal Last Train Timings\")",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug to-facilitate-civil-services-prelims-examination-c, dated 21.05.2026: Pink/Magenta/Grey \"generally commence at 7:00 AM\" on Sundays; other lines \"normal Sunday time table, beginning from 6:00 AM\")",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug timings-for-commencement-of-sunday-services-on-pha, dated 23.08.2024)",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slugs metro-rail-services-to-start-from-0400-am-on-mcd-b 28.11.2025 and metro-services-to-commence-from-0500-am-on-indepen 12.08.2023: special early trains \"till 06:00 AM, followed by the regular weekday time table\")"
+    ],
+    "notes": "Bands give the Dwarka-Yamuna Bank trunk. Last train Dwarka Sec 21 -> Noida 22:50, -> Vaishali 23:00 (PR 03.02.2025)."
+   },
+   "blue_branch": {
+    "first": {
+     "Yamuna Bank": {
+      "weekday": "06:00",
+      "saturday": "06:00",
+      "sunday": "06:00"
+     },
+     "Vaishali": {
+      "weekday": "06:00",
+      "saturday": "06:00",
+      "sunday": "06:00"
+     }
+    },
+    "last": {
+     "Vaishali": {
+      "weekday": "23:00",
+      "saturday": "23:00",
+      "sunday": "23:00"
+     },
+     "Dwarka Sector 21 (towards Vaishali)": {
+      "weekday": "23:00",
+      "saturday": "23:00",
+      "sunday": "23:00"
+     }
+    },
+    "bands": {
+     "weekday": [
+      {
+       "from": "06:00",
+       "to": "08:00",
+       "every": 7.0
+      },
+      {
+       "from": "08:00",
+       "to": "12:00",
+       "every": 5.7
+      },
+      {
+       "from": "12:00",
+       "to": "17:00",
+       "every": 7.0
+      },
+      {
+       "from": "17:00",
+       "to": "21:00",
+       "every": 5.7
+      },
+      {
+       "from": "21:00",
+       "to": "23:00",
+       "every": 7.0
+      }
+     ],
+     "saturday": [
+      {
+       "from": "06:00",
+       "to": "08:00",
+       "every": 7.0
+      },
+      {
+       "from": "08:00",
+       "to": "12:00",
+       "every": 6.5
+      },
+      {
+       "from": "12:00",
+       "to": "17:00",
+       "every": 7.0
+      },
+      {
+       "from": "17:00",
+       "to": "21:00",
+       "every": 6.5
+      },
+      {
+       "from": "21:00",
+       "to": "23:00",
+       "every": 7.0
+      }
+     ],
+     "sunday": [
+      {
+       "from": "06:00",
+       "to": "23:00",
+       "every": 9.0
+      }
+     ]
+    },
+    "departures": null,
+    "sections": [
+     {
+      "section": "Yamuna Bank-Vaishali",
+      "peak": {
+       "weekday": "5:42",
+       "saturday": "6:30",
+       "sunday": "9:00"
+      },
+      "offPeak": {
+       "weekday": "7:00",
+       "saturday": "7:00",
+       "sunday": "9:00"
+      }
+     }
+    ],
+    "effective": "2026-08-31",
+    "sources": [
+     "https://www.delhimetrorail.com/train-frequency",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug metro-services-to-start-from-0400-am-on-5th-and-8t, dated 03.02.2025, table \"Regular Last Train Timing\")",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug delhi-metro-to-extend-its-last-train-timings-on-5, dated 11.04.2025, column \"Normal Last Train Timings\")",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug to-facilitate-civil-services-prelims-examination-c, dated 21.05.2026: Pink/Magenta/Grey \"generally commence at 7:00 AM\" on Sundays; other lines \"normal Sunday time table, beginning from 6:00 AM\")",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug timings-for-commencement-of-sunday-services-on-pha, dated 23.08.2024)",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slugs metro-rail-services-to-start-from-0400-am-on-mcd-b 28.11.2025 and metro-services-to-commence-from-0500-am-on-indepen 12.08.2023: special early trains \"till 06:00 AM, followed by the regular weekday time table\")"
+    ],
+    "notes": "Vaishali trains run through from Dwarka Sector 21 (not a Yamuna Bank shuttle); first-train time at Yamuna Bank is not published."
+   },
+   "green": {
+    "first": {
+     "Inderlok": {
+      "weekday": "06:00",
+      "saturday": "06:00",
+      "sunday": "06:00"
+     },
+     "Brig. Hoshiar Singh": {
+      "weekday": "06:00",
+      "saturday": "06:00",
+      "sunday": "06:00"
+     }
+    },
+    "last": {
+     "Inderlok (to Mundka)": {
+      "weekday": "23:00",
+      "saturday": "23:00",
+      "sunday": "23:00"
+     },
+     "Brig. Hoshiar Singh (to Inderlok)": {
+      "weekday": "22:45",
+      "saturday": "22:45",
+      "sunday": "22:45"
+     },
+     "Brig. Hoshiar Singh (to Kirti Nagar)": {
+      "weekday": "23:00",
+      "saturday": "23:00",
+      "sunday": "23:00"
+     }
+    },
+    "bands": {
+     "weekday": [
+      {
+       "from": "06:00",
+       "to": "08:00",
+       "every": 5.17
+      },
+      {
+       "from": "08:00",
+       "to": "12:00",
+       "every": 4.17
+      },
+      {
+       "from": "12:00",
+       "to": "17:00",
+       "every": 5.17
+      },
+      {
+       "from": "17:00",
+       "to": "21:00",
+       "every": 4.17
+      },
+      {
+       "from": "21:00",
+       "to": "23:00",
+       "every": 5.17
+      }
+     ],
+     "saturday": [
+      {
+       "from": "06:00",
+       "to": "08:00",
+       "every": 5.17
+      },
+      {
+       "from": "08:00",
+       "to": "12:00",
+       "every": 5.0
+      },
+      {
+       "from": "12:00",
+       "to": "17:00",
+       "every": 5.17
+      },
+      {
+       "from": "17:00",
+       "to": "21:00",
+       "every": 5.0
+      },
+      {
+       "from": "21:00",
+       "to": "23:00",
+       "every": 5.17
+      }
+     ],
+     "sunday": [
+      {
+       "from": "06:00",
+       "to": "23:00",
+       "every": 5.67
+      }
+     ]
+    },
+    "departures": null,
+    "sections": [
+     {
+      "section": "Mundka-Ashok Park Main (combined)",
+      "peak": {
+       "weekday": "4:10",
+       "saturday": "5:00",
+       "sunday": "5:40"
+      },
+      "offPeak": {
+       "weekday": "5:10",
+       "saturday": "5:10",
+       "sunday": "5:40"
+      }
+     },
+     {
+      "section": "Inderlok or Kirti Nagar-Ashok Park Main (each branch)",
+      "peak": {
+       "weekday": "8:20",
+       "saturday": "10:00",
+       "sunday": "11:20"
+      },
+      "offPeak": {
+       "weekday": "10:20",
+       "saturday": "10:20",
+       "sunday": "11:20"
+      }
+     },
+     {
+      "section": "Mundka-Brig. Hoshiar Singh",
+      "peak": {
+       "weekday": "6:15",
+       "saturday": "7:30",
+       "sunday": "8:30"
+      },
+      "offPeak": {
+       "weekday": "7:45",
+       "saturday": "7:45",
+       "sunday": "8:30"
+      }
+     }
+    ],
+    "effective": "2026-08-31",
+    "sources": [
+     "https://www.delhimetrorail.com/train-frequency",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug metro-services-to-start-from-0400-am-on-5th-and-8t, dated 03.02.2025, table \"Regular Last Train Timing\")",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug delhi-metro-to-extend-its-last-train-timings-on-5, dated 11.04.2025, column \"Normal Last Train Timings\")",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug to-facilitate-civil-services-prelims-examination-c, dated 21.05.2026: Pink/Magenta/Grey \"generally commence at 7:00 AM\" on Sundays; other lines \"normal Sunday time table, beginning from 6:00 AM\")",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug timings-for-commencement-of-sunday-services-on-pha, dated 23.08.2024)",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slugs metro-rail-services-to-start-from-0400-am-on-mcd-b 28.11.2025 and metro-services-to-commence-from-0500-am-on-indepen 12.08.2023: special early trains \"till 06:00 AM, followed by the regular weekday time table\")"
+    ],
+    "notes": "Bands = Mundka-Ashok Park trunk; Inderlok-Ashok Park is 8:20/10:20 and Mundka-BHS 6:15/7:45. Inderlok 'last 23:00' is to Mundka per PR 03.02.2025."
+   },
+   "green_branch": {
+    "first": {
+     "Kirti Nagar": {
+      "weekday": "06:00",
+      "saturday": "06:00",
+      "sunday": "06:00"
+     }
+    },
+    "last": {
+     "Kirti Nagar": {
+      "weekday": "23:00",
+      "saturday": "23:00",
+      "sunday": "23:00"
+     }
+    },
+    "bands": {
+     "weekday": [
+      {
+       "from": "06:00",
+       "to": "08:00",
+       "every": 10.33
+      },
+      {
+       "from": "08:00",
+       "to": "12:00",
+       "every": 8.33
+      },
+      {
+       "from": "12:00",
+       "to": "17:00",
+       "every": 10.33
+      },
+      {
+       "from": "17:00",
+       "to": "21:00",
+       "every": 8.33
+      },
+      {
+       "from": "21:00",
+       "to": "23:00",
+       "every": 10.33
+      }
+     ],
+     "saturday": [
+      {
+       "from": "06:00",
+       "to": "08:00",
+       "every": 10.33
+      },
+      {
+       "from": "08:00",
+       "to": "12:00",
+       "every": 10.0
+      },
+      {
+       "from": "12:00",
+       "to": "17:00",
+       "every": 10.33
+      },
+      {
+       "from": "17:00",
+       "to": "21:00",
+       "every": 10.0
+      },
+      {
+       "from": "21:00",
+       "to": "23:00",
+       "every": 10.33
+      }
+     ],
+     "sunday": [
+      {
+       "from": "06:00",
+       "to": "23:00",
+       "every": 11.33
+      }
+     ]
+    },
+    "departures": null,
+    "sections": [
+     {
+      "section": "Kirti Nagar-Ashok Park Main",
+      "peak": {
+       "weekday": "8:20",
+       "saturday": "10:00",
+       "sunday": "11:20"
+      },
+      "offPeak": {
+       "weekday": "10:20",
+       "saturday": "10:20",
+       "sunday": "11:20"
+      }
+     }
+    ],
+    "effective": "2026-08-31",
+    "sources": [
+     "https://www.delhimetrorail.com/train-frequency",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug metro-services-to-start-from-0400-am-on-5th-and-8t, dated 03.02.2025, table \"Regular Last Train Timing\")",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug delhi-metro-to-extend-its-last-train-timings-on-5, dated 11.04.2025, column \"Normal Last Train Timings\")",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug to-facilitate-civil-services-prelims-examination-c, dated 21.05.2026: Pink/Magenta/Grey \"generally commence at 7:00 AM\" on Sundays; other lines \"normal Sunday time table, beginning from 6:00 AM\")",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug timings-for-commencement-of-sunday-services-on-pha, dated 23.08.2024)",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slugs metro-rail-services-to-start-from-0400-am-on-mcd-b 28.11.2025 and metro-services-to-commence-from-0500-am-on-indepen 12.08.2023: special early trains \"till 06:00 AM, followed by the regular weekday time table\")"
+    ],
+    "notes": "Kirti Nagar trains run through to Mundka/Brig. Hoshiar Singh (not a shuttle to Ashok Park)."
+   },
+   "violet": {
+    "first": {
+     "Kashmere Gate": {
+      "weekday": "06:00",
+      "saturday": "06:00",
+      "sunday": "06:00"
+     },
+     "Raja Nahar Singh": {
+      "weekday": "06:00",
+      "saturday": "06:00",
+      "sunday": "06:00"
+     }
+    },
+    "last": {
+     "Kashmere Gate": {
+      "weekday": "23:00",
+      "saturday": "23:00",
+      "sunday": "23:00"
+     },
+     "Raja Nahar Singh": {
+      "weekday": "23:00",
+      "saturday": "23:00",
+      "sunday": "23:00"
+     }
+    },
+    "bands": {
+     "weekday": [
+      {
+       "from": "06:00",
+       "to": "08:00",
+       "every": 4.67
+      },
+      {
+       "from": "08:00",
+       "to": "12:00",
+       "every": 3.4
+      },
+      {
+       "from": "12:00",
+       "to": "17:00",
+       "every": 4.67
+      },
+      {
+       "from": "17:00",
+       "to": "21:00",
+       "every": 3.4
+      },
+      {
+       "from": "21:00",
+       "to": "23:00",
+       "every": 4.67
+      }
+     ],
+     "saturday": [
+      {
+       "from": "06:00",
+       "to": "08:00",
+       "every": 5.27
+      },
+      {
+       "from": "08:00",
+       "to": "12:00",
+       "every": 4.0
+      },
+      {
+       "from": "12:00",
+       "to": "17:00",
+       "every": 5.27
+      },
+      {
+       "from": "17:00",
+       "to": "21:00",
+       "every": 4.0
+      },
+      {
+       "from": "21:00",
+       "to": "23:00",
+       "every": 5.27
+      }
+     ],
+     "sunday": [
+      {
+       "from": "06:00",
+       "to": "23:00",
+       "every": 5.17
+      }
+     ]
+    },
+    "departures": null,
+    "sections": [
+     {
+      "section": "Kashmere Gate-Badarpur Border",
+      "peak": {
+       "weekday": "3:24",
+       "saturday": "4:00",
+       "sunday": "5:10"
+      },
+      "offPeak": {
+       "weekday": "4:40",
+       "saturday": "5:16",
+       "sunday": "5:10"
+      }
+     },
+     {
+      "section": "Badarpur Border-Raja Nahar Singh",
+      "peak": {
+       "weekday": "6:48",
+       "saturday": "8:00",
+       "sunday": "10:20"
+      },
+      "offPeak": {
+       "weekday": "9:20",
+       "saturday": "10:32",
+       "sunday": "10:20"
+      }
+     }
+    ],
+    "effective": "2026-08-31",
+    "sources": [
+     "https://www.delhimetrorail.com/train-frequency",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug metro-services-to-start-from-0400-am-on-5th-and-8t, dated 03.02.2025, table \"Regular Last Train Timing\")",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug delhi-metro-to-extend-its-last-train-timings-on-5, dated 11.04.2025, column \"Normal Last Train Timings\")",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug to-facilitate-civil-services-prelims-examination-c, dated 21.05.2026: Pink/Magenta/Grey \"generally commence at 7:00 AM\" on Sundays; other lines \"normal Sunday time table, beginning from 6:00 AM\")",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug timings-for-commencement-of-sunday-services-on-pha, dated 23.08.2024)",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slugs metro-rail-services-to-start-from-0400-am-on-mcd-b 28.11.2025 and metro-services-to-commence-from-0500-am-on-indepen 12.08.2023: special early trains \"till 06:00 AM, followed by the regular weekday time table\")"
+    ]
+   },
+   "pink": {
+    "first": {
+     "Majlis Park (ring)": {
+      "weekday": "06:00",
+      "saturday": "06:00",
+      "sunday": "07:00"
+     }
+    },
+    "last": {
+     "Majlis Park (ring)": {
+      "weekday": "23:00",
+      "saturday": "23:00",
+      "sunday": "23:00"
+     }
+    },
+    "bands": {
+     "weekday": [
+      {
+       "from": "06:00",
+       "to": "08:00",
+       "every": 6.67
+      },
+      {
+       "from": "08:00",
+       "to": "12:00",
+       "every": 5.72
+      },
+      {
+       "from": "12:00",
+       "to": "17:00",
+       "every": 6.67
+      },
+      {
+       "from": "17:00",
+       "to": "21:00",
+       "every": 5.72
+      },
+      {
+       "from": "21:00",
+       "to": "23:00",
+       "every": 6.67
+      }
+     ],
+     "saturday": [
+      {
+       "from": "06:00",
+       "to": "08:00",
+       "every": 6.67
+      },
+      {
+       "from": "08:00",
+       "to": "12:00",
+       "every": 6.67
+      },
+      {
+       "from": "12:00",
+       "to": "17:00",
+       "every": 6.67
+      },
+      {
+       "from": "17:00",
+       "to": "21:00",
+       "every": 6.67
+      },
+      {
+       "from": "21:00",
+       "to": "23:00",
+       "every": 6.67
+      }
+     ],
+     "sunday": [
+      {
+       "from": "07:00",
+       "to": "23:00",
+       "every": 8.0
+      }
+     ]
+    },
+    "departures": null,
+    "sections": [
+     {
+      "section": "Majlis Park-Majlis Park (+ circular)",
+      "peak": {
+       "weekday": "5:43",
+       "saturday": "6:40",
+       "sunday": "8:00"
+      },
+      "offPeak": {
+       "weekday": "6:40",
+       "saturday": "6:40",
+       "sunday": "8:00"
+      }
+     },
+     {
+      "section": "Majlis Park-Majlis Park (- circular)",
+      "peak": {
+       "weekday": "5:10",
+       "saturday": "6:40",
+       "sunday": "7:55"
+      },
+      "offPeak": {
+       "weekday": "6:15",
+       "saturday": "6:40",
+       "sunday": "7:55"
+      }
+     }
+    ],
+    "effective": "2026-08-31",
+    "sources": [
+     "https://www.delhimetrorail.com/train-frequency",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug metro-services-to-start-from-0400-am-on-5th-and-8t, dated 03.02.2025, table \"Regular Last Train Timing\")",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug delhi-metro-to-extend-its-last-train-timings-on-5, dated 11.04.2025, column \"Normal Last Train Timings\")",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug to-facilitate-civil-services-prelims-examination-c, dated 21.05.2026: Pink/Magenta/Grey \"generally commence at 7:00 AM\" on Sundays; other lines \"normal Sunday time table, beginning from 6:00 AM\")",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug timings-for-commencement-of-sunday-services-on-pha, dated 23.08.2024)",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slugs metro-rail-services-to-start-from-0400-am-on-mcd-b 28.11.2025 and metro-services-to-commence-from-0500-am-on-indepen 12.08.2023: special early trains \"till 06:00 AM, followed by the regular weekday time table\")"
+    ],
+    "notes": "Bands = + circular; - circular is 5:10/6:15 weekday, 6:40 Sat, 7:55 Sun. Last-train 23:00 is the pre-ring (Feb 2025) Majlis Park/Shiv Vihar value; not re-published since the ring opened."
+   },
+   "pink_branch": {
+    "first": {
+     "Shiv Vihar": {
+      "weekday": "06:00",
+      "saturday": "06:00",
+      "sunday": "07:00"
+     },
+     "Maujpur-Babarpur": {
+      "weekday": "06:00",
+      "saturday": "06:00",
+      "sunday": "07:00"
+     }
+    },
+    "last": {
+     "Shiv Vihar": {
+      "weekday": "23:00",
+      "saturday": "23:00",
+      "sunday": "23:00"
+     }
+    },
+    "bands": {
+     "weekday": [
+      {
+       "from": "06:00",
+       "to": "23:00",
+       "every": 8.17
+      }
+     ],
+     "saturday": [
+      {
+       "from": "06:00",
+       "to": "23:00",
+       "every": 8.17
+      }
+     ],
+     "sunday": [
+      {
+       "from": "07:00",
+       "to": "23:00",
+       "every": 8.17
+      }
+     ]
+    },
+    "departures": null,
+    "sections": [
+     {
+      "section": "Maujpur-Shiv Vihar",
+      "peak": {
+       "weekday": "8:10",
+       "saturday": "8:10",
+       "sunday": "8:10"
+      },
+      "offPeak": {
+       "weekday": "8:10",
+       "saturday": "8:10",
+       "sunday": "8:10"
+      }
+     }
+    ],
+    "effective": "2026-08-31",
+    "sources": [
+     "https://www.delhimetrorail.com/train-frequency",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug metro-services-to-start-from-0400-am-on-5th-and-8t, dated 03.02.2025, table \"Regular Last Train Timing\")",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug delhi-metro-to-extend-its-last-train-timings-on-5, dated 11.04.2025, column \"Normal Last Train Timings\")",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug to-facilitate-civil-services-prelims-examination-c, dated 21.05.2026: Pink/Magenta/Grey \"generally commence at 7:00 AM\" on Sundays; other lines \"normal Sunday time table, beginning from 6:00 AM\")",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug timings-for-commencement-of-sunday-services-on-pha, dated 23.08.2024)",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slugs metro-rail-services-to-start-from-0400-am-on-mcd-b 28.11.2025 and metro-services-to-commence-from-0500-am-on-indepen 12.08.2023: special early trains \"till 06:00 AM, followed by the regular weekday time table\")"
+    ]
+   },
+   "magenta": {
+    "first": {
+     "Botanical Garden": {
+      "weekday": "06:00",
+      "saturday": "06:00",
+      "sunday": "07:00"
+     },
+     "Krishna Park Extension": {
+      "weekday": "06:00",
+      "saturday": "06:00",
+      "sunday": "07:00"
+     },
+     "Janakpuri West": {
+      "weekday": "06:00",
+      "saturday": "06:00",
+      "sunday": "07:00"
+     },
+     "Majlis Park": {
+      "weekday": "06:00",
+      "saturday": "06:00",
+      "sunday": "07:00"
+     },
+     "Deepali Chowk": {
+      "weekday": "06:00",
+      "saturday": "06:00",
+      "sunday": "07:00"
+     }
+    },
+    "last": {
+     "Botanical Garden": {
+      "weekday": "23:00",
+      "saturday": "23:00",
+      "sunday": "23:00"
+     },
+     "Janakpuri West": {
+      "weekday": "23:00",
+      "saturday": "23:00",
+      "sunday": "23:00"
+     },
+     "Krishna Park Extension (to Janakpuri West)": {
+      "weekday": "22:50",
+      "saturday": "22:50",
+      "sunday": "22:50"
+     }
+    },
+    "bands": {
+     "weekday": [
+      {
+       "from": "06:00",
+       "to": "08:00",
+       "every": 6.08
+      },
+      {
+       "from": "08:00",
+       "to": "12:00",
+       "every": 5.33
+      },
+      {
+       "from": "12:00",
+       "to": "17:00",
+       "every": 6.08
+      },
+      {
+       "from": "17:00",
+       "to": "21:00",
+       "every": 5.33
+      },
+      {
+       "from": "21:00",
+       "to": "23:00",
+       "every": 6.08
+      }
+     ],
+     "saturday": [
+      {
+       "from": "06:00",
+       "to": "08:00",
+       "every": 6.7
+      },
+      {
+       "from": "08:00",
+       "to": "12:00",
+       "every": 5.8
+      },
+      {
+       "from": "12:00",
+       "to": "17:00",
+       "every": 6.7
+      },
+      {
+       "from": "17:00",
+       "to": "21:00",
+       "every": 5.8
+      },
+      {
+       "from": "21:00",
+       "to": "23:00",
+       "every": 6.7
+      }
+     ],
+     "sunday": [
+      {
+       "from": "07:00",
+       "to": "23:00",
+       "every": 6.42
+      }
+     ]
+    },
+    "departures": null,
+    "sections": [
+     {
+      "section": "Botanical Garden-Krishna Park Extension",
+      "peak": {
+       "weekday": "5:20",
+       "saturday": "5:48",
+       "sunday": "6:25"
+      },
+      "offPeak": {
+       "weekday": "6:05",
+       "saturday": "6:42",
+       "sunday": "6:25"
+      }
+     },
+     {
+      "section": "Krishna Park Extension-Janakpuri West",
+      "peak": {
+       "weekday": "10:40",
+       "saturday": "11:36",
+       "sunday": "12:50"
+      },
+      "offPeak": {
+       "weekday": "12:10",
+       "saturday": "13:24",
+       "sunday": "12:50"
+      }
+     },
+     {
+      "section": "Majlis Park-Deepali Chowk",
+      "peak": {
+       "weekday": "5:20",
+       "saturday": "5:20",
+       "sunday": "5:20"
+      },
+      "offPeak": {
+       "weekday": "6:20",
+       "saturday": "6:20",
+       "sunday": "6:20"
+      }
+     }
+    ],
+    "effective": "2026-08-31",
+    "sources": [
+     "https://www.delhimetrorail.com/train-frequency",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug metro-services-to-start-from-0400-am-on-5th-and-8t, dated 03.02.2025, table \"Regular Last Train Timing\")",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug delhi-metro-to-extend-its-last-train-timings-on-5, dated 11.04.2025, column \"Normal Last Train Timings\")",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug to-facilitate-civil-services-prelims-examination-c, dated 21.05.2026: Pink/Magenta/Grey \"generally commence at 7:00 AM\" on Sundays; other lines \"normal Sunday time table, beginning from 6:00 AM\")",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug timings-for-commencement-of-sunday-services-on-pha, dated 23.08.2024)",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slugs metro-rail-services-to-start-from-0400-am-on-mcd-b 28.11.2025 and metro-services-to-commence-from-0500-am-on-indepen 12.08.2023: special early trains \"till 06:00 AM, followed by the regular weekday time table\")"
+    ],
+    "notes": "Last trains for Majlis Park-Deepali Chowk section not published (opened Mar 2026)."
+   },
+   "grey": {
+    "first": {
+     "Dwarka": {
+      "weekday": "06:00",
+      "saturday": "06:00",
+      "sunday": "07:00"
+     },
+     "Dhansa Bus Stand": {
+      "weekday": "06:00",
+      "saturday": "06:00",
+      "sunday": "07:00"
+     }
+    },
+    "last": {
+     "Dwarka": {
+      "weekday": "23:00",
+      "saturday": "23:00",
+      "sunday": "23:00"
+     },
+     "Dhansa Bus Stand": {
+      "weekday": "23:00",
+      "saturday": "23:00",
+      "sunday": "23:00"
+     }
+    },
+    "bands": {
+     "weekday": [
+      {
+       "from": "06:00",
+       "to": "08:00",
+       "every": 12.0
+      },
+      {
+       "from": "08:00",
+       "to": "12:00",
+       "every": 7.5
+      },
+      {
+       "from": "12:00",
+       "to": "17:00",
+       "every": 12.0
+      },
+      {
+       "from": "17:00",
+       "to": "21:00",
+       "every": 7.5
+      },
+      {
+       "from": "21:00",
+       "to": "23:00",
+       "every": 12.0
+      }
+     ],
+     "saturday": [
+      {
+       "from": "06:00",
+       "to": "08:00",
+       "every": 12.0
+      },
+      {
+       "from": "08:00",
+       "to": "12:00",
+       "every": 7.5
+      },
+      {
+       "from": "12:00",
+       "to": "17:00",
+       "every": 12.0
+      },
+      {
+       "from": "17:00",
+       "to": "21:00",
+       "every": 7.5
+      },
+      {
+       "from": "21:00",
+       "to": "23:00",
+       "every": 12.0
+      }
+     ],
+     "sunday": [
+      {
+       "from": "07:00",
+       "to": "23:00",
+       "every": 12.0
+      }
+     ]
+    },
+    "departures": null,
+    "sections": [
+     {
+      "section": "Dwarka-Dhansa Bus Stand",
+      "peak": {
+       "weekday": "7:30",
+       "saturday": "7:30",
+       "sunday": "12:00"
+      },
+      "offPeak": {
+       "weekday": "12:00",
+       "saturday": "12:00",
+       "sunday": "12:00"
+      }
+     }
+    ],
+    "effective": "2026-08-31",
+    "sources": [
+     "https://www.delhimetrorail.com/train-frequency",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug metro-services-to-start-from-0400-am-on-5th-and-8t, dated 03.02.2025, table \"Regular Last Train Timing\")",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug delhi-metro-to-extend-its-last-train-timings-on-5, dated 11.04.2025, column \"Normal Last Train Timings\")",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug to-facilitate-civil-services-prelims-examination-c, dated 21.05.2026: Pink/Magenta/Grey \"generally commence at 7:00 AM\" on Sundays; other lines \"normal Sunday time table, beginning from 6:00 AM\")",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug timings-for-commencement-of-sunday-services-on-pha, dated 23.08.2024)",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slugs metro-rail-services-to-start-from-0400-am-on-mcd-b 28.11.2025 and metro-services-to-commence-from-0500-am-on-indepen 12.08.2023: special early trains \"till 06:00 AM, followed by the regular weekday time table\")"
+    ]
+   },
+   "airport": {
+    "first": {
+     "New Delhi": {
+      "weekday": "04:45",
+      "saturday": "04:45",
+      "sunday": "04:45"
+     },
+     "Yashobhoomi Dwarka Sector 25": {
+      "weekday": "04:45",
+      "saturday": "04:45",
+      "sunday": "04:45"
+     }
+    },
+    "last": {
+     "New Delhi": {
+      "weekday": "23:40",
+      "saturday": "23:40",
+      "sunday": "23:40"
+     },
+     "Yashobhoomi Dwarka Sector 25": {
+      "weekday": "23:15",
+      "saturday": "23:15",
+      "sunday": "23:15"
+     }
+    },
+    "bands": {
+     "weekday": [
+      {
+       "from": "04:45",
+       "to": "23:40",
+       "every": 10.0
+      }
+     ],
+     "saturday": [
+      {
+       "from": "04:45",
+       "to": "23:40",
+       "every": 10.0
+      }
+     ],
+     "sunday": [
+      {
+       "from": "04:45",
+       "to": "23:40",
+       "every": 10.0
+      }
+     ]
+    },
+    "departures": null,
+    "sections": [
+     {
+      "section": "Yashobhoomi Dwarka Sector 25-New Delhi",
+      "peak": {
+       "weekday": "10:00",
+       "saturday": "10:00",
+       "sunday": "10:00"
+      },
+      "offPeak": {
+       "weekday": "10:00",
+       "saturday": "10:00",
+       "sunday": "10:00"
+      }
+     }
+    ],
+    "effective": "2026-08-31",
+    "sources": [
+     "https://www.delhimetrorail.com/train-frequency",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug metro-services-to-start-from-0400-am-on-5th-and-8t, dated 03.02.2025, table \"Regular Last Train Timing\")",
+     "https://backend.delhimetrorail.com/api/v2/en/pressrelease/ (slug delhi-metro-to-extend-its-last-train-timings-on-5, dated 11.04.2025, column \"Normal Last Train Timings\")",
+     "https://www.nativeplanet.com/news/delhi-metro-early-services-september-13-2026-timings-brics-summit-advisory-011-24259.html"
+    ],
+    "notes": "First train 04:45 is from a news advisory table (NativePlanet, Sep 2026; it says from New Delhi and Dwarka Sec 21), not a DMRC page. Last trains official (PR 03.02.2025 and 11.04.2025)."
+   },
+   "rapid": {
+    "first": {
+     "Phase 3 / Sector 55-56": {
+      "weekday": null,
+      "saturday": null,
+      "sunday": null
+     }
+    },
+    "last": {
+     "Phase 3 / Sector 55-56": {
+      "weekday": null,
+      "saturday": null,
+      "sunday": null
+     }
+    },
+    "bands": {
+     "weekday": [],
+     "saturday": [],
+     "sunday": []
+    },
+    "departures": null,
+    "sections": [],
+    "effective": null,
+    "sources": [
+     "https://backend.delhimetrorail.com/api/v2/en/station/DL3",
+     "https://backend.delhimetrorail.com/api/v2/en/station/S55"
+    ],
+    "notes": "NOT IN APP. DMRC publishes no Rapid Metro frequency (absent from the train-frequency table). The station API gives station opening/closing times only: Phase-3 06:09-22:09, Sector 55-56 05:50-21:50 (05:50/22:50 is a placeholder at many stations, so treat these as unverified)."
+   }
+  },
+  "diff": [
+   "fares.slabs (Mon-Sat) are CORRECT: 11/21/32/43/54/64 at 2/5/12/21/32 km (DMRC fare page, effective 25 Aug 2025).",
+   "MISSING: Sunday and national-holiday fares (26 Jan, 15 Aug, 2 Oct) are one slab lower: 11/11/21/32/43/54. The DMRC API applies them on Sundays.",
+   "cardDiscount 0.1 is correct but incomplete: smart card, virtual card and NCMC get a further 10% when entering in off-peak hours (before 08:00, 12:00-17:00, after 21:00), Mon-Sat only, not on 26 Jan, 15 Aug, 2 Oct. No discount on same-station entry/exit.",
+   "Airport Express is priced with the DMRC distance slabs in the app; it actually has its own station matrix (QR): New Delhi-Shivaji Stadium 21, -Dhaula Kuan 43, -Aerocity 54, -IGI Airport 64, -Dwarka Sec 21 64, -Yashobhoomi 75; Aerocity-Yashobhoomi 43; same station 11 (full matrix in fares.airportExpress).",
+   "service.first '05:00' (default for all non-airport lines) is too early. Weekday and Saturday regular service starts about 06:00 (inferred: DMRC press releases describe special early trains running 'till 06:00 AM, followed by the regular weekday time table'). Sundays: 06:00, but 07:00 on Pink (incl. Shiv Vihar spur), Magenta and Grey (DMRC PR 21.05.2026).",
+   "service.last '23:00' is right for most terminals, with exceptions: Blue Dwarka Sec 21->Noida Electronic City 22:50; Green Brig. Hoshiar Singh->Inderlok 22:45; Magenta Krishna Park Ext.->Janakpuri West 22:50 (DMRC PR 03.02.2025).",
+   "airport service {04:45, 23:15}: last train from New Delhi is 23:40 (23:15 is the last from Yashobhoomi Dwarka Sec 25). First 04:45 matches a news advisory only.",
+   "airport headway peak 10 / offPeak 15 -> 10 / 10 (10:00 all day, every day, DMRC train-frequency table as on 31.08.2026).",
+   "red headway 4/7 -> 3.5/4.17 weekday on Dilshad Garden-Rithala (Sat 3.83/4.5, Sun 5.25); Shaheed Sthal-Dilshad Garden is only 7.0/8.33 (Sun 10.5).",
+   "yellow headway 3/6 -> 2.9/3.5 on Vishwavidyalaya-MCC Gurugram (peak of peak 2.3); Samaypur Badli-Vishwavidyalaya is 5.8/7.0 (Sun 8.0).",
+   "blue headway 3/6 -> 2.85/3.5 on Dwarka-Yamuna Bank; Yamuna Bank-Noida Electronic City 5.7/7.0 (Sun 9.0); Dwarka Sec 21-Dwarka 4.27/5.25.",
+   "blue_branch headway 5/9 -> 5.7/7.0 (Sat 6.5/7.0, Sun 9.0).",
+   "green headway 4/7 -> 4.17/5.17 on Mundka-Ashok Park (combined); Mundka-BHS 6.25/7.75; Sun 5.67/8.5.",
+   "green_branch headway 6/10 -> 8.33/10.33 (Sun 11.33). Also each branch, Inderlok and Kirti Nagar, runs every 8:20 through to Mundka/BHS, so modelling Kirti Nagar as a shuttle with a change at Ashok Park Main is structurally wrong.",
+   "violet headway 4/7 -> 3.4/4.67 on Kashmere Gate-Badarpur Border; Badarpur-Raja Nahar Singh 6.8/9.33 (Sun 10.33).",
+   "pink headway 5/8 -> 5.72/6.67 (+ circular) and 5.17/6.25 (- circular) weekdays; Sat 6.67; Sun 8.0/7.92.",
+   "pink_branch headway 8/12 -> 8.17 all day, every day.",
+   "magenta headway 5/8 -> 5.33/6.08 on Botanical Garden-Krishna Park Ext.; only 10.67/12.17 between Krishna Park Ext. and Janakpuri West; Majlis Park-Deepali Chowk 5.33/6.33.",
+   "grey headway 8/12 -> 7.5 peak / 12 off-peak on weekdays and Saturdays; 12 all day Sunday.",
+   "Not modelled: Rapid Metro Gurugram (flat Rs 20 per the DMRC fare page) and the NMRC Aqua Line (see 'noida')."
+  ],
+  "notes": "Headways come from DMRC's 'Train Frequency' page (average, as on 31.08.2026). It gives peak and off-peak per day type but not the clock hours of peak, so the bands use DMRC's own off-peak fare windows (peak 08:00-12:00 and 17:00-21:00). That is an assumption. Weekday first trains: there is no official per-terminal first-train table online (the station API's first_last_train is empty at 252 of 255 stations; at Kashmere Gate, Barakhamba and Mandi House it shows 04:00AM, which is suspect). 06:00 is inferred from DMRC press-release wording. Station opening_time values in the API (e.g. Rajiv Chowk 05:29, Kashmere Gate 05:20, Mundka 05:00) suggest some earlier trains, so weekday first trains may be 05:xx on core lines. Medium confidence. Last-train times are from Feb/Apr 2025 releases, before the Pink ring and Magenta Majlis Park-Deepali Chowk opened in Mar 2026. Delhi Open Transit Data has a DMRC GTFS feed (otd.delhi.gov.in/data/staticDMRC), but it was last updated 10 Aug 2023 and needs a purpose form, so it was not used."
+ },
+ "noida": {
+  "fares": {
+   "mode": "stations",
+   "slabs": [
+    {
+     "upTo": 1,
+     "fare": 10
+    },
+    {
+     "upTo": 2,
+     "fare": 15
+    },
+    {
+     "upTo": 6,
+     "fare": 20
+    },
+    {
+     "upTo": 9,
+     "fare": 30
+    },
+    {
+     "upTo": 16,
+     "fare": 40
+    },
+    {
+     "upTo": 999,
+     "fare": 50
+    }
+   ],
+   "slabsSundayHoliday": [
+    {
+     "upTo": 1,
+     "fare": 10
+    },
+    {
+     "upTo": 2,
+     "fare": 10
+    },
+    {
+     "upTo": 6,
+     "fare": 15
+    },
+    {
+     "upTo": 9,
+     "fare": 20
+    },
+    {
+     "upTo": 16,
+     "fare": 30
+    },
+    {
+     "upTo": 999,
+     "fare": 40
+    }
+   ],
+   "holidays": "Sundays plus 26 Jan, 15 Aug, 2 Oct",
+   "stationsCounted": "Number of stations travelled, i.e. hops: Sector 50->Sector 76 = 1 = Rs 10; Sector 51->Sector 76 = 2 = Rs 15; Sector 51->ALPHA 1 = 17 = Rs 50; Sector 51->Pari Chowk = 16 = Rs 40 (verified on the NMRC journey planner)",
+   "card": {
+    "discount": 0.1,
+    "appliesTo": "Smart Card (SBI NMRC card), every journey",
+    "sameStationExit": "minimum Rs 10 on QR or Smart Card"
+   },
+   "effective": null,
+   "matrixSource": {
+    "url": "https://nmrcnoida.com/Passenger-Information/Journey-Planner-and-Fares?id={token}",
+    "method": "HTML, not JSON. Step 1: GET https://nmrcnoida.com/Captcha/EncryptString?EncryptString={fromId}%23{toId} returns a quoted token, e.g. \"C04zJ5LiXkp4i02Si20LaA==\" for 1#21. Step 2: GET the planner URL with id=token and scrape 'Between Stations : (N Stations) ... Timing: 40 Min Distance: 26.06 KM Travel Fare 50/- Normal Fare 40/- Concessional Fare'. Station ids 1=Sector 51 ... 21=Depot (option values on the planner page). No credentials needed.",
+    "notes": "Gives a distance per pair (Sector 51-Depot 26.06 km)."
+   },
+   "sources": [
+    "https://nmrcnoida.com/Passenger-Information/Metro-Rail/Fare-Table",
+    "https://nmrcnoida.com/Passenger-Information/Metro-Rail/Train-Timings",
+    "https://nmrcnoida.com/Passenger-Information/Journey-Planner-and-Fares"
+   ]
+  },
+  "lines": {
+   "aqua": {
+    "first": {
+     "Noida Sector 51": {
+      "weekday": "06:00",
+      "saturday": "06:00",
+      "sunday": "08:00"
+     },
+     "Depot Station": {
+      "weekday": "06:00",
+      "saturday": "06:00",
+      "sunday": "08:00"
+     },
+     "Noida Sector 142 (towards Depot, short working)": {
+      "weekday": "06:00",
+      "saturday": "06:00",
+      "sunday": "08:00"
+     }
+    },
+    "last": {
+     "Noida Sector 51": {
+      "weekday": "22:00",
+      "saturday": "22:00",
+      "sunday": "22:00"
+     },
+     "Depot Station": {
+      "weekday": "22:00",
+      "saturday": "22:00",
+      "sunday": "22:00"
+     }
+    },
+    "bands": {
+     "weekday": [
+      {
+       "from": "06:00",
+       "to": "22:00",
+       "peak": 7.5,
+       "offPeak": 10,
+       "note": "peak clock hours not published"
+      }
+     ],
+     "saturday": null,
+     "sunday": null
+    },
+    "departures": null,
+    "perStationFirstLast": "Official table on the Train-Timings page lists first trains (Mon-Sat and Sun) and the last train (all days) at all 21 stations in both directions, e.g. Sector 50: first towards Sec 51 at 06:25 (Mon-Sat) and 08:25 (Sun), last at 22:45.",
+    "effective": "page last updated 2026-07-28",
+    "sources": [
+     "https://nmrcnoida.com/Passenger-Information/Metro-Rail/Train-Timings"
+    ],
+    "notes": "NMRC states about 7 min 30 s in the peak and 10 min off-peak, Monday to Friday. No official Saturday or Sunday headway (Wikipedia says 10 min, unsourced; 2021 news said 15 min). The page also says 'usually start at 6:00 am to 10:45 pm'; 22:45 is the last arrival at Sector 50/51, not a departure."
+   }
+  },
+  "diff": [
+   "The Aqua Line is not in the app (delhi.ts says 'Not shown yet'). If added, use station-count fares (not DMRC km slabs), the Sunday/holiday table, a 10% smart-card discount, Sunday start 08:00, last trains 22:00 from both termini, and 7.5/10 min weekday headway."
+  ],
+  "notes": "The NMRC fare order date was not found online. The structure dates from the Jan 2019 opening, but the current table's effective date is unverified."
+ },
+ "meerut": {
+  "fares": {
+   "mode": "matrix",
+   "slabs": [
+    {
+     "upTo": 6.2,
+     "fare": 20
+    },
+    {
+     "upTo": 11.2,
+     "fare": 30
+    },
+    {
+     "upTo": 12.9,
+     "fare": 40
+    },
+    {
+     "upTo": 21.0,
+     "fare": 50
+    },
+    {
+     "upTo": 999,
+     "fare": 60
+    }
+   ],
+   "slabsNote": "These km slabs are INFERRED from the official matrix, using the API's own trip distances: 6.12 km=20, 6.24=30, 10.97=30, 11.39=40, 12.80=40, 13.06=50, 19.04=50, 21.14=60. They reproduce all 66 pairs only with NCRTC's distances, so use the matrix.",
+   "matrix": [
+    {
+     "from": "bhaisali",
+     "to": "begumpul",
+     "fare": 20,
+     "km": 1.223,
+     "stationCount": 2
+    },
+    {
+     "from": "brahmapuri",
+     "to": "meerut_central",
+     "fare": 20,
+     "km": 1.343,
+     "stationCount": 2
+    },
+    {
+     "from": "daurli",
+     "to": "meerut_north",
+     "fare": 20,
+     "km": 1.406,
+     "stationCount": 2
+    },
+    {
+     "from": "partapur",
+     "to": "rithani",
+     "fare": 20,
+     "km": 1.478,
+     "stationCount": 2
+    },
+    {
+     "from": "shatabdi_nagar",
+     "to": "brahmapuri",
+     "fare": 20,
+     "km": 1.835,
+     "stationCount": 2
+    },
+    {
+     "from": "begumpul",
+     "to": "mes_colony",
+     "fare": 20,
+     "km": 2.081,
+     "stationCount": 2
+    },
+    {
+     "from": "meerut_central",
+     "to": "bhaisali",
+     "fare": 20,
+     "km": 2.097,
+     "stationCount": 2
+    },
+    {
+     "from": "modipuram",
+     "to": "meerut_north",
+     "fare": 20,
+     "km": 2.098,
+     "stationCount": 2
+    },
+    {
+     "from": "rithani",
+     "to": "shatabdi_nagar",
+     "fare": 20,
+     "km": 2.125,
+     "stationCount": 2
+    },
+    {
+     "from": "meerut_south",
+     "to": "partapur",
+     "fare": 20,
+     "km": 2.637,
+     "stationCount": 2
+    },
+    {
+     "from": "mes_colony",
+     "to": "daurli",
+     "fare": 20,
+     "km": 2.816,
+     "stationCount": 2
+    },
+    {
+     "from": "shatabdi_nagar",
+     "to": "meerut_central",
+     "fare": 20,
+     "km": 3.178,
+     "stationCount": 3
+    },
+    {
+     "from": "bhaisali",
+     "to": "mes_colony",
+     "fare": 20,
+     "km": 3.304,
+     "stationCount": 3
+    },
+    {
+     "from": "meerut_central",
+     "to": "begumpul",
+     "fare": 20,
+     "km": 3.32,
+     "stationCount": 3
+    },
+    {
+     "from": "brahmapuri",
+     "to": "bhaisali",
+     "fare": 20,
+     "km": 3.44,
+     "stationCount": 3
+    },
+    {
+     "from": "modipuram",
+     "to": "daurli",
+     "fare": 20,
+     "km": 3.504,
+     "stationCount": 3
+    },
+    {
+     "from": "partapur",
+     "to": "shatabdi_nagar",
+     "fare": 20,
+     "km": 3.603,
+     "stationCount": 3
+    },
+    {
+     "from": "rithani",
+     "to": "brahmapuri",
+     "fare": 20,
+     "km": 3.96,
+     "stationCount": 3
+    },
+    {
+     "from": "meerut_south",
+     "to": "rithani",
+     "fare": 20,
+     "km": 4.115,
+     "stationCount": 3
+    },
+    {
+     "from": "mes_colony",
+     "to": "meerut_north",
+     "fare": 20,
+     "km": 4.222,
+     "stationCount": 3
+    },
+    {
+     "from": "brahmapuri",
+     "to": "begumpul",
+     "fare": 20,
+     "km": 4.663,
+     "stationCount": 4
+    },
+    {
+     "from": "begumpul",
+     "to": "daurli",
+     "fare": 20,
+     "km": 4.897,
+     "stationCount": 3
+    },
+    {
+     "from": "shatabdi_nagar",
+     "to": "bhaisali",
+     "fare": 20,
+     "km": 5.275,
+     "stationCount": 4
+    },
+    {
+     "from": "rithani",
+     "to": "meerut_central",
+     "fare": 20,
+     "km": 5.303,
+     "stationCount": 4
+    },
+    {
+     "from": "meerut_central",
+     "to": "mes_colony",
+     "fare": 20,
+     "km": 5.401,
+     "stationCount": 4
+    },
+    {
+     "from": "partapur",
+     "to": "brahmapuri",
+     "fare": 20,
+     "km": 5.438,
+     "stationCount": 4
+    },
+    {
+     "from": "bhaisali",
+     "to": "daurli",
+     "fare": 20,
+     "km": 6.12,
+     "stationCount": 4
+    },
+    {
+     "from": "meerut_south",
+     "to": "shatabdi_nagar",
+     "fare": 30,
+     "km": 6.24,
+     "stationCount": 4
+    },
+    {
+     "from": "begumpul",
+     "to": "meerut_north",
+     "fare": 30,
+     "km": 6.303,
+     "stationCount": 4
+    },
+    {
+     "from": "modipuram",
+     "to": "mes_colony",
+     "fare": 30,
+     "km": 6.32,
+     "stationCount": 4
+    },
+    {
+     "from": "shatabdi_nagar",
+     "to": "begumpul",
+     "fare": 30,
+     "km": 6.498,
+     "stationCount": 5
+    },
+    {
+     "from": "brahmapuri",
+     "to": "mes_colony",
+     "fare": 30,
+     "km": 6.744,
+     "stationCount": 5
+    },
+    {
+     "from": "partapur",
+     "to": "meerut_central",
+     "fare": 30,
+     "km": 6.781,
+     "stationCount": 5
+    },
+    {
+     "from": "rithani",
+     "to": "bhaisali",
+     "fare": 30,
+     "km": 7.4,
+     "stationCount": 5
+    },
+    {
+     "from": "bhaisali",
+     "to": "meerut_north",
+     "fare": 30,
+     "km": 7.526,
+     "stationCount": 5
+    },
+    {
+     "from": "meerut_south",
+     "to": "brahmapuri",
+     "fare": 30,
+     "km": 8.075,
+     "stationCount": 5
+    },
+    {
+     "from": "meerut_central",
+     "to": "daurli",
+     "fare": 30,
+     "km": 8.217,
+     "stationCount": 5
+    },
+    {
+     "from": "modipuram",
+     "to": "begumpul",
+     "fare": 30,
+     "km": 8.401,
+     "stationCount": 5
+    },
+    {
+     "from": "shatabdi_nagar",
+     "to": "mes_colony",
+     "fare": 30,
+     "km": 8.579,
+     "stationCount": 6
+    },
+    {
+     "from": "rithani",
+     "to": "begumpul",
+     "fare": 30,
+     "km": 8.623,
+     "stationCount": 6
+    },
+    {
+     "from": "partapur",
+     "to": "bhaisali",
+     "fare": 30,
+     "km": 8.878,
+     "stationCount": 6
+    },
+    {
+     "from": "meerut_south",
+     "to": "meerut_central",
+     "fare": 30,
+     "km": 9.418,
+     "stationCount": 6
+    },
+    {
+     "from": "brahmapuri",
+     "to": "daurli",
+     "fare": 30,
+     "km": 9.56,
+     "stationCount": 6
+    },
+    {
+     "from": "meerut_central",
+     "to": "meerut_north",
+     "fare": 30,
+     "km": 9.623,
+     "stationCount": 6
+    },
+    {
+     "from": "modipuram",
+     "to": "bhaisali",
+     "fare": 30,
+     "km": 9.624,
+     "stationCount": 6
+    },
+    {
+     "from": "partapur",
+     "to": "begumpul",
+     "fare": 30,
+     "km": 10.101,
+     "stationCount": 7
+    },
+    {
+     "from": "rithani",
+     "to": "mes_colony",
+     "fare": 30,
+     "km": 10.704,
+     "stationCount": 7
+    },
+    {
+     "from": "brahmapuri",
+     "to": "meerut_north",
+     "fare": 30,
+     "km": 10.966,
+     "stationCount": 7
+    },
+    {
+     "from": "shatabdi_nagar",
+     "to": "daurli",
+     "fare": 40,
+     "km": 11.395,
+     "stationCount": 7
+    },
+    {
+     "from": "meerut_south",
+     "to": "bhaisali",
+     "fare": 40,
+     "km": 11.515,
+     "stationCount": 7
+    },
+    {
+     "from": "modipuram",
+     "to": "meerut_central",
+     "fare": 40,
+     "km": 11.721,
+     "stationCount": 7
+    },
+    {
+     "from": "partapur",
+     "to": "mes_colony",
+     "fare": 40,
+     "km": 12.182,
+     "stationCount": 8
+    },
+    {
+     "from": "meerut_south",
+     "to": "begumpul",
+     "fare": 40,
+     "km": 12.738,
+     "stationCount": 8
+    },
+    {
+     "from": "shatabdi_nagar",
+     "to": "meerut_north",
+     "fare": 40,
+     "km": 12.801,
+     "stationCount": 8
+    },
+    {
+     "from": "modipuram",
+     "to": "brahmapuri",
+     "fare": 50,
+     "km": 13.064,
+     "stationCount": 8
+    },
+    {
+     "from": "rithani",
+     "to": "daurli",
+     "fare": 50,
+     "km": 13.52,
+     "stationCount": 8
+    },
+    {
+     "from": "meerut_south",
+     "to": "mes_colony",
+     "fare": 50,
+     "km": 14.819,
+     "stationCount": 9
+    },
+    {
+     "from": "modipuram",
+     "to": "shatabdi_nagar",
+     "fare": 50,
+     "km": 14.899,
+     "stationCount": 9
+    },
+    {
+     "from": "rithani",
+     "to": "meerut_north",
+     "fare": 50,
+     "km": 14.926,
+     "stationCount": 9
+    },
+    {
+     "from": "partapur",
+     "to": "daurli",
+     "fare": 50,
+     "km": 14.998,
+     "stationCount": 9
+    },
+    {
+     "from": "partapur",
+     "to": "meerut_north",
+     "fare": 50,
+     "km": 16.404,
+     "stationCount": 10
+    },
+    {
+     "from": "modipuram",
+     "to": "rithani",
+     "fare": 50,
+     "km": 17.024,
+     "stationCount": 10
+    },
+    {
+     "from": "meerut_south",
+     "to": "daurli",
+     "fare": 50,
+     "km": 17.635,
+     "stationCount": 10
+    },
+    {
+     "from": "modipuram",
+     "to": "partapur",
+     "fare": 50,
+     "km": 18.502,
+     "stationCount": 11
+    },
+    {
+     "from": "meerut_south",
+     "to": "meerut_north",
+     "fare": 50,
+     "km": 19.041,
+     "stationCount": 11
+    },
+    {
+     "from": "meerut_south",
+     "to": "modipuram",
+     "fare": 60,
+     "km": 21.139,
+     "stationCount": 12
+    }
+   ],
+   "card": {
+    "discount": null,
+    "note": "No flat per-trip card discount found for Meerut Metro. NCRTC fare policy: return journey 20%, One-Tap app booking 20%, trip passes 10-25%, weekend pass 30%. Loyalty points worth about 10% value-back on app QR and NCMC (news). The app's cardDiscount 0.1 is unverified.",
+    "sources": [
+     "https://namobharat.ncrtc.in/web/fare-policy",
+     "https://english.punjabkesari.com/india/2024/12/22/10-discount-scheme-for-namo-bharat-train-riders-details-here"
+    ]
+   },
+   "sundayFares": "API returns the same fare regardless; no Sunday reduction known",
+   "effective": "2026-02-22",
+   "matrixSource": {
+    "url": "https://namobharat.ncrtc.in/tickets/journey/fare/v3?fst={fromId}&tst={toId}&jc=1&tc=1&not=1",
+    "method": "GET, open JSON, no credentials or special headers. Station ids from GET https://namobharat.ncrtc.in/commons/journey/stations: 9=Meerut South, 14=Partapur, 15=Rithani, 16=Shatabdi Nagar, 17=Brahampuri, 18=Meerut Central, 19=Bhaisali, 20=Begumpul, 21=MES Colony, 22=Daurli, 23=Meerut North, 13=Modipuram.",
+    "sample": {
+     "request": "GET .../tickets/journey/fare/v3?fst=9&tst=13&jc=1&tc=1&not=1",
+     "response": {
+      "data": {
+       "fromStationId": 9,
+       "toStationId": 13,
+       "fare": [
+        {
+         "base": 70.0,
+         "txnAmount": 70.0,
+         "classType": 1
+        },
+        {
+         "base": 60.0,
+         "txnAmount": 60.0,
+         "classType": 2
+        }
+       ],
+       "tripSummary": {
+        "stationCount": 12,
+        "distance": {
+         "value": "21139",
+         "unit": "m"
+        },
+        "time": {
+         "value": "1110",
+         "unit": "s"
+        }
+       },
+       "isPremiumClassAvailable": true
+      }
+     }
+    },
+    "notes": "classType 2 = Standard (the Meerut Metro fare), classType 1 = Premium (Namo Bharat only). Other open endpoints: live next trains GET /commons/journey/trains/v2/frequency?fst=&tst= (next 30 min only, no date parameter); station first/last GET /commons/journey/stations/v2/{id}/details -> trainTiming[]."
+   },
+   "sources": [
+    "https://namobharat.ncrtc.in/tickets/journey/fare/v3?fst=9&tst=13&jc=1&tc=1&not=1",
+    "https://namobharat.ncrtc.in/commons/journey/stations",
+    "https://www.meerutwants.com/new-on-meerutwants/ncrtc-releases-fare-list-for-namo-bharat-train-meerut-metro (news: min 20, max 60)"
+   ]
+  },
+  "lines": {
+   "line1": {
+    "first": {
+     "Modipuram": {
+      "weekday": "06:06",
+      "saturday": "06:06",
+      "sunday": "06:06"
+     },
+     "Meerut South": {
+      "weekday": "06:11",
+      "saturday": "06:11",
+      "sunday": "06:11"
+     }
+    },
+    "last": {
+     "Modipuram": {
+      "weekday": "22:06",
+      "saturday": "22:06",
+      "sunday": "22:06"
+     },
+     "Meerut South": {
+      "weekday": "22:03",
+      "saturday": "22:03",
+      "sunday": "22:03"
+     }
+    },
+    "bands": {
+     "weekday": null,
+     "saturday": null,
+     "sunday": [
+      {
+       "from": "21:30",
+       "to": "22:06",
+       "every": 10,
+       "note": "observed live on Sun 2026-10-11 from the NCRTC frequency API: Meerut South dep 21:40, 21:50; Modipuram 21:35, 21:45"
+      }
+     ]
+    },
+    "departures": null,
+    "perStation": "Official 'EVERYDAY' MRTS first/last per station (stations/v2/{id}/details): Partapur ->Modipuram 06:13:20/22:05:20, ->Meerut South 06:34:30/22:34:30; Meerut Central ->Modipuram 06:25:30/22:17:30; Meerut North ->Meerut South 06:09:20/22:09:20, ->Modipuram 06:39:50/22:31:50; Modipuram ->Meerut South 06:06/22:06.",
+    "effective": "2026-10-11 (live API)",
+    "sources": [
+     "https://namobharat.ncrtc.in/commons/journey/stations/v2/13/details",
+     "https://namobharat.ncrtc.in/commons/journey/stations/v2/14/details",
+     "https://namobharat.ncrtc.in/commons/journey/trains/v2/frequency?fst=9&tst=13",
+     "https://www.republicworld.com/india/delhi-meerut-namo-bharat-meerut-metro-route-fare-timings (news, launch: peak 5-10 min, off-peak 10-15 min)"
+    ],
+    "notes": "Meerut South MRTS times are INFERRED: Partapur time minus the 2 min run (station 9 lists only Namo Bharat times: first towards Meerut 06:00, last 22:47:50). Namo Bharat trains also run Sarai Kale Khan->Modipuram over the same stations (seen in the live feed). Headway outside the observed window is not published; the launch claim is peak 5-10 and off-peak 10-15 min."
+   }
+  },
+  "diff": [
+   "fares: the km slabs (20<=6.5, 30<=11.5, 40<=15, 50<=22, 60) disagree with the official matrix. With NCRTC's distances: Meerut South-Shatabdi Nagar 6.24 km is Rs 30 (app 20); Begumpul-Meerut North 6.30 and Modipuram-MES Colony 6.32 are Rs 30 (app 20); Shatabdi Nagar-Daurli 11.39 is Rs 40 (app 30); Modipuram-Brahmpuri 13.06, Rithani-Daurli 13.52, Meerut South-MES Colony 14.82, Modipuram-Shatabdi Nagar 14.90, Rithani-Meerut North 14.93 and Partapur-Daurli 15.00 are Rs 50 (app 40); Meerut South-Modipuram 21.14 is Rs 60 (app 50). Switch to mode 'matrix' with the 66 pairs in fares.matrix.",
+   "cardDiscount 0.1: no official flat 10% card discount found for Meerut Metro. Remove it or mark it unverified. Official discounts: return ticket 20%, One-Tap 20%, passes.",
+   "service.first '06:00' -> 06:06 from Modipuram, about 06:11 from Meerut South (inferred), EVERY day.",
+   "service.last '22:00' -> 22:06 from Modipuram, about 22:03 from Meerut South.",
+   "Source comment 'Sundays from 08:00' is contradicted by NCRTC's station data ('EVERYDAY'), and trains ran on Sunday 2026-10-11 evening.",
+   "headway peak 8 / offPeak 12: unverified. Observed 10 min on Sunday evening; the launch claim is 5-10 peak and 10-15 off-peak. Consider 10/10 until better data."
+  ],
+  "notes": "The NCRTC API is open and reliable (no Cloudflare). ncrtc.in itself returned 502 on 2026-10-11. The matrix is the Standard fare and was the same on a Sunday. Weekday headways could be measured by polling /trains/v2/frequency during the week."
+ }
+}

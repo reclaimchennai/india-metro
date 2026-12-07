@@ -1,0 +1,1076 @@
+{
+ "bengaluru": [
+  {
+   "name": "Red Line (Phase 3A) Hebbal–Sarjapura",
+   "short": "R",
+   "status": "approved",
+   "approval": "Karnataka Cabinet approved DPR 6 Dec 2024 (₹28,405 cr, 36.59 km); MoHUA asked for cost cuts; revised DPR (₹25,999 cr, 37.8 km) submitted to Centre Apr 2026; still under central appraisal as of Jul–Oct 2026 (no Union Cabinet/CCEA sanction yet)",
+   "opens": "2033",
+   "km": 37.8,
+   "extends": null,
+   "from_station_app_id": "hebbal",
+   "stations": [
+    {
+     "en": "Hebbala",
+     "local": "ಹೆಬ್ಬಾಳ",
+     "lat": 13.04396,
+     "lon": 77.59278,
+     "approx": false,
+     "app_id": "hebbal"
+    },
+    {
+     "en": "Ganganagar",
+     "local": "ಗಂಗಾನಗರ",
+     "lat": 13.03357,
+     "lon": 77.58797,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Mekhri Circle",
+     "local": "ಮೇಖ್ರಿ ಸರ್ಕಲ್",
+     "lat": 13.01313,
+     "lon": 77.58441,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Palace Guttahalli",
+     "local": "ಗುಟ್ಟಹಳ್ಳಿ ಅರಮನೆ",
+     "lat": 13.00162,
+     "lon": 77.58464,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Bengaluru Golf Course",
+     "local": "ಬೆಂಗಳೂರು ಗಾಲ್ಫ್ ಕೋರ್ಸ್",
+     "lat": 12.99268,
+     "lon": 77.58504,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Basaveshwara Circle",
+     "local": "ಬಸವೇಶ್ವರ ವೃತ್ತ",
+     "lat": 12.9834,
+     "lon": 77.58759,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "KR Circle",
+     "local": "ಕೆ.ಆರ್. ವೃತ್ತ",
+     "lat": 12.97334,
+     "lon": 77.58688,
+     "approx": false,
+     "app_id": null,
+     "interchange": "central_college (Purple, Sir M. Visvesvaraya) — walking link, separate station"
+    },
+    {
+     "en": "Town Hall",
+     "local": "ಟೌನ್ ಹಾಲ್",
+     "lat": 12.96422,
+     "lon": 77.5884,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Shanthinagara",
+     "local": "ಶಾಂತಿನಗರ",
+     "lat": 12.95467,
+     "lon": 77.59182,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "NIMHANS",
+     "local": "ನಿಮ್ಹಾನ್ಸ್",
+     "lat": 12.94198,
+     "lon": 77.59715,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Dairy Circle",
+     "local": "ಡೈರಿ ಸರ್ಕಲ್",
+     "lat": 12.93732,
+     "lon": 77.60333,
+     "approx": false,
+     "app_id": "dairy_circle"
+    },
+    {
+     "en": "Koramangala II Block",
+     "local": "ಕೋರಮಂಗಲ II ಬ್ಲಾಕ್",
+     "lat": 12.92899,
+     "lon": 77.61658,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Koramangala III Block",
+     "local": "ಕೋರಮಂಗಲ III ಬ್ಲಾಕ್",
+     "lat": 12.92506,
+     "lon": 77.62695,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Jakkasandra",
+     "local": "ಜಕ್ಕಸಂದ್ರ",
+     "lat": 12.92508,
+     "lon": 77.63526,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Agara",
+     "local": "ಅಗರ",
+     "lat": 12.92466,
+     "lon": 77.64819,
+     "approx": false,
+     "app_id": "agara"
+    },
+    {
+     "en": "Ibbaluru",
+     "local": "ಇಬ್ಬಲೂರು",
+     "lat": 12.92084,
+     "lon": 77.66297,
+     "approx": false,
+     "app_id": "ibbaluru"
+    },
+    {
+     "en": "Bellanduru Gate",
+     "local": "ಬೆಳ್ಳಂದೂರು ಗೇಟ್",
+     "lat": 12.91765,
+     "lon": 77.67201,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Kaikondrahalli",
+     "local": "ಕೈಕೊಂಡ್ರಹಳ್ಳಿ",
+     "lat": 12.91208,
+     "lon": 77.68166,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Doddakannelli",
+     "local": "ದೊಡ್ಡಕನ್ನೆಲ್ಲಿ",
+     "lat": 12.90838,
+     "lon": 77.69126,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Carmelaram",
+     "local": "ಕಾರ್ಮೆಲರಾಮ್",
+     "lat": 12.90434,
+     "lon": 77.70247,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Ambedkar Nagara",
+     "local": "ಅಂಬೇಡ್ಕರ್ ನಗರ",
+     "lat": 12.89872,
+     "lon": 77.71437,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Muthanalluru Cross",
+     "local": "ಮುತ್ತನಲ್ಲೂರು ಕ್ರಾಸ್",
+     "lat": 12.88726,
+     "lon": 77.73965,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Dommasandra",
+     "local": "ದೊಮ್ಮಸಂದ್ರ",
+     "lat": 12.88432,
+     "lon": 77.74921,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Sompura",
+     "local": "ಸೋಂಪುರ",
+     "lat": 12.87847,
+     "lon": 77.76326,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Kada Agrahara Road",
+     "local": "ಕಡ ಅಗ್ರಹಾರ ರಸ್ತೆ",
+     "lat": 12.86625,
+     "lon": 77.76832,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Sarjapura",
+     "local": "ಸರ್ಜಾಪುರ",
+     "lat": 12.86072,
+     "lon": 77.78035,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Sarjapura Terminal",
+     "local": "ಸರ್ಜಾಪುರ ಟರ್ಮಿನಲ್",
+     "lat": 12.85306,
+     "lon": 77.78251,
+     "approx": false,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Red_Line_(Namma_Metro)",
+    "https://www.oneindia.com/bengaluru/namma-metro-red-line-still-awaits-centres-nod-despite-revised-dpr-8160445.html",
+    "https://newskarnataka.com/bengaluru/mps-oppose-move-to-drop-key-metro-station-from-phase-3a/30062026/",
+    "https://deccanherald.com/india/karnataka/bengaluru/bengaluru-metro-phase-3a-station-alignment-and-cost-tweaks-push-deadline-back-by-two-years-4074038",
+    "https://www.thenewsminute.com/karnataka/bengaluru-sarjapur-hebbal-metro-corridor-gets-karnataka-cabinets-approval",
+    "https://www.openstreetmap.org (proposed=station nodes tagged colour=red, 'Proposed station on Red Line')"
+   ],
+   "line_notes": "27 stations per Feb/Apr 2026 revised DPR (Veterinary College and Kodathi Gate dropped, Sarjapura Terminal added). Veterinary College drop opposed by MPs (Jun 2026) — not final until Centre approves. Original DPR had 28 stations. Hebbal–Ganganagar and Koramangala III Block–Sarjapura elevated; Mekhri Circle–Koramangala II Block underground. Coordinates are OSM mapper-placed proposed-station nodes (indicative).",
+   "color": "#d62828"
+  },
+  {
+   "name": "Yellow Line extension Bommasandra–Attibele",
+   "short": "Y",
+   "status": "proposed",
+   "approval": "BMRCL feasibility study (Aarvee, 2024–25) submitted; Karnataka govt approved preparing a DPR (reported Aug 2026); DPR tender 'to be invited soon' — no DPR yet",
+   "opens": null,
+   "km": 10.5,
+   "extends": "yellow",
+   "from_station_app_id": "bommasandra",
+   "stations": [
+    {
+     "en": "Delta Electronics Bommasandra",
+     "local": "ಬೊಮ್ಮಸಂದ್ರ",
+     "lat": 12.81939,
+     "lon": 77.68835,
+     "approx": false,
+     "app_id": "bommasandra"
+    },
+    {
+     "en": "Narayana Institute of Cardiac Sciences",
+     "local": "ನಾರಾಯಣ ಹೃದಯಾಲಯ",
+     "lat": 12.80775,
+     "lon": 77.69506,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Chandapura Circle",
+     "local": "ಚಂದಾಪುರ ವೃತ್ತ",
+     "lat": 12.80252,
+     "lon": 77.70441,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Hale Chandapura",
+     "local": "ಹಳೆ ಚಂದಾಪುರ",
+     "lat": 12.80017,
+     "lon": 77.71484,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Thirumagondanahalli",
+     "local": "ತಿರುಮಗೊಂಡನಹಳ್ಳಿ",
+     "lat": 12.79407,
+     "lon": 77.72203,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Balagaranahalli",
+     "local": "ಬಳಗಾರನಹಳ್ಳಿ",
+     "lat": 12.79,
+     "lon": 77.733,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Attibele Industrial Area",
+     "local": "ಅತ್ತಿಬೆಲೆ ಕೈಗಾರಿಕಾ ಪ್ರದೇಶ",
+     "lat": 12.787,
+     "lon": 77.742,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Yadavanahalli",
+     "local": "ಯಡವನಹಳ್ಳಿ",
+     "lat": 12.78572,
+     "lon": 77.75067,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Attibele",
+     "local": "ಅತ್ತಿಬೆಲೆ",
+     "lat": 12.7779,
+     "lon": 77.77119,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Attibele Terminal",
+     "local": "ಅತ್ತಿಬೆಲೆ ಟರ್ಮಿನಲ್",
+     "lat": 12.7745,
+     "lon": 77.7795,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://thefederal.com/category/states/south/karnataka/karnataka-vs-tamil-nadu-a-metro-race-over-connecting-hosur-253562",
+    "https://www.constructionworld.in/transport-infrastructure/metro-rail-and-railways-infrastructure/six-namma-metro-lines-planned-for-extension/98096",
+    "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fbengaluru%2Fbengaluru-hosur-metro-plan-hits-roadblock-bmrcl-says-direct-link-technically-not-feasible-3770551"
+   ],
+   "line_notes": "9 new stations as named by The Federal (14 Aug 2026) citing BMRCL feasibility study. Coordinates from OSM bus stops/villages on Hosur Road; Balagaranahalli, Attibele Industrial Area and Attibele Terminal are interpolated guesses."
+  },
+  {
+   "name": "Hosur–Bommasandra interstate metro (CMRL proposal)",
+   "short": "Y",
+   "status": "proposed",
+   "approval": "Tamil Nadu (CMRL) feasibility report by BARSYL (2024); Karnataka/BMRCL rejected direct integration in 2026 (25 kV AC vs 750 V DC); TN budget Aug 2026 says it is still pursuing it with Centre/Karnataka",
+   "opens": null,
+   "km": 23,
+   "extends": null,
+   "from_station_app_id": "bommasandra",
+   "stations": [
+    {
+     "en": "Bommasandra",
+     "local": "ಬೊಮ್ಮಸಂದ್ರ",
+     "lat": 12.81939,
+     "lon": 77.68835,
+     "approx": false,
+     "app_id": "bommasandra"
+    },
+    {
+     "en": "Narayana Hospital",
+     "local": "ನಾರಾಯಣ ಆಸ್ಪತ್ರೆ",
+     "lat": 12.80775,
+     "lon": 77.69506,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Chandapura",
+     "local": "ಚಂದಾಪುರ",
+     "lat": 12.80252,
+     "lon": 77.70441,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Attibele Industrial Area",
+     "local": "ಅತ್ತಿಬೆಲೆ ಕೈಗಾರಿಕಾ ಪ್ರದೇಶ",
+     "lat": 12.787,
+     "lon": 77.742,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Attibele",
+     "local": "ಅತ್ತಿಬೆಲೆ",
+     "lat": 12.7779,
+     "lon": 77.77119,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "SIPCOT Industrial Park",
+     "local": "ಸಿಪ್ಕಾಟ್ / சிப்காட்",
+     "lat": 12.76061,
+     "lon": 77.80682,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Hosur Bus Terminus",
+     "local": "ஓசூர் பேருந்து நிலையம்",
+     "lat": 12.7335,
+     "lon": 77.8305,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://www.deccanherald.com/amp/story/india%2Ftamil-nadu%2Fhosur-bommasandra-metro-line-to-be-23-km-long-with-12-stations-3166628",
+    "https://swarajyamag.com/news-brief/finance-minister-wilson-confirms-tamil-nadu-pursuing-metro-from-hosur-to-karnataka-border",
+    "https://indiainfrahub.com/metrorail/bengaluru-hosur-interstate-metro-line-feasibility-still-under-review-no-final-decision-yet/"
+   ],
+   "line_notes": "12 stations reported (12 km Karnataka, 11 km TN) but only ~6 named publicly; this is a partial list. Overlaps BMRCL's own Bommasandra–Attibele plan; low likelihood as drawn. Consider omitting or showing only the TN section."
+  },
+  {
+   "name": "Green Line extension Madavara–Tumakuru",
+   "short": "G",
+   "status": "dpr",
+   "approval": "Feasibility report submitted 2025; DPR (Aarvee, LoA Dec 2025) submitted to Govt of Karnataka May 2026 (~59.6 km, 25–27 elevated stations, ₹17,785–20,649 cr); awaiting state cabinet decision; no central approval",
+   "opens": null,
+   "km": 59.6,
+   "extends": "green",
+   "from_station_app_id": "madavara",
+   "stations": [
+    {
+     "en": "Madavara",
+     "local": "ಮಾದಾವರ",
+     "lat": 13.05742,
+     "lon": 77.47281,
+     "approx": false,
+     "app_id": "madavara"
+    },
+    {
+     "en": "Makali",
+     "local": "ಮಾಕಳಿ",
+     "lat": 13.06556,
+     "lon": 77.45335,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Dasanapura",
+     "local": "ದಾಸನಪುರ",
+     "lat": 13.07522,
+     "lon": 77.43597,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Nelamangala",
+     "local": "ನೆಲಮಂಗಲ",
+     "lat": 13.09426,
+     "lon": 77.4055,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Nelamangala NH",
+     "local": "ನೆಲಮಂಗಲ ರಾ.ಹೆ.",
+     "lat": 13.0976,
+     "lon": 77.3854,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Budihal",
+     "local": "ಬೂದಿಹಾಳ",
+     "lat": 13.13123,
+     "lon": 77.35905,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "T. Begur",
+     "local": "ತೆಪ್ಪದ ಬೇಗೂರು",
+     "lat": 13.15031,
+     "lon": 77.33705,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Kuluvanahalli",
+     "local": "ಕುಲುವನಹಳ್ಳಿ",
+     "lat": 13.17554,
+     "lon": 77.29861,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Billanakote",
+     "local": "ಬಿಲ್ಲನಕೋಟೆ",
+     "lat": 13.19483,
+     "lon": 77.26888,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Sompura Industrial Area",
+     "local": "ಸೋಂಪುರ ಕೈಗಾರಿಕಾ ಪ್ರದೇಶ",
+     "lat": 13.21783,
+     "lon": 77.25159,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Dabaspete",
+     "local": "ಡಾಬಸ್ಪೇಟೆ",
+     "lat": 13.22724,
+     "lon": 77.24169,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Nallayanapalya",
+     "local": "ನಲ್ಲಾಯನಪಾಳ್ಯ",
+     "lat": 13.252,
+     "lon": 77.222,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Chikkahalli",
+     "local": "ಚಿಕ್ಕಹಳ್ಳಿ",
+     "lat": 13.27658,
+     "lon": 77.1946,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Hirehalli",
+     "local": "ಹಿರೇಹಳ್ಳಿ",
+     "lat": 13.28066,
+     "lon": 77.18878,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Pandithanahalli",
+     "local": "ಪಂಡಿತನಹಳ್ಳಿ",
+     "lat": 13.28173,
+     "lon": 77.1837,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Kyathasandra",
+     "local": "ಕ್ಯಾತಸಂದ್ರ",
+     "lat": 13.31415,
+     "lon": 77.14475,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Tumakuru",
+     "local": "ತುಮಕೂರು",
+     "lat": 13.33,
+     "lon": 77.13,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Tumakuru University",
+     "local": "ತುಮಕೂರು ವಿಶ್ವವಿದ್ಯಾಲಯ",
+     "lat": 13.33876,
+     "lon": 77.12053,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Tumakuru Bus Stand",
+     "local": "ತುಮಕೂರು ಬಸ್ ನಿಲ್ದಾಣ",
+     "lat": 13.34278,
+     "lon": 77.09884,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Sira Gate",
+     "local": "ಸಿರಾ ಗೇಟ್",
+     "lat": 13.36252,
+     "lon": 77.10331,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://indianinfrastructure.com/2026/05/25/dpr-submitted-to-karnataka-government-for-extension-of-bengaluru-metro-from-madavara-to-tumakuru/",
+    "https://themetrorailguy.com/?p=58907",
+    "https://www.deccanherald.com/india/karnataka/bmrcl-submits-tumakuru-metro-feasibility-study-3545723",
+    "https://www.thenewsminute.com/karnataka/karnataka-govt-receives-dpr-for-madavara-tumakuru-metro-project"
+   ],
+   "line_notes": "The DPR's 25–27-station list is NOT public. Stations here are the 2024 feasibility list (18 names, reversed to run from Madavara) plus Sira Gate (named as terminus in the later feasibility report; TUDA Layout and Weaver's Colony also mentioned but not placed). Treat as indicative. Strong political opposition (BJP MPs prefer suburban rail)."
+  },
+  {
+   "name": "KR Puram–Hoskote (Old Madras Road, metro-cum-double-decker)",
+   "short": "",
+   "status": "proposed",
+   "approval": "BMRCL feasibility (Introsoft, Jan 2026) then DPR under preparation (Oct 2026); no state or central approval",
+   "opens": null,
+   "km": 16.3,
+   "extends": null,
+   "from_station_app_id": "krishnarajapura",
+   "stations": [
+    {
+     "en": "Krishnarajapura",
+     "local": "ಕೃಷ್ಣರಾಜಪುರ",
+     "lat": 12.9999,
+     "lon": 77.67767,
+     "approx": false,
+     "app_id": "krishnarajapura"
+    },
+    {
+     "en": "ITI Bhavan",
+     "local": "ಐಟಿಐ ಭವನ",
+     "lat": 13.00718,
+     "lon": 77.69109,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "TC Palya",
+     "local": "ಟಿ.ಸಿ. ಪಾಳ್ಯ",
+     "lat": 13.0185,
+     "lon": 77.7038,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Bhattarahalli",
+     "local": "ಭಟ್ಟರಹಳ್ಳಿ",
+     "lat": 13.02023,
+     "lon": 77.70951,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Bhattarahalli Junction",
+     "local": "ಭಟ್ಟರಹಳ್ಳಿ ಜಂಕ್ಷನ್",
+     "lat": 13.0235,
+     "lon": 77.715,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Medahalli Junction",
+     "local": "ಮೇಡಹಳ್ಳಿ ಜಂಕ್ಷನ್",
+     "lat": 13.02633,
+     "lon": 77.72032,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Avalahalli",
+     "local": "ಆವಲಹಳ್ಳಿ",
+     "lat": 13.03589,
+     "lon": 77.73571,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Budigere Cross",
+     "local": "ಬೂದಿಗೆರೆ ಕ್ರಾಸ್",
+     "lat": 13.0465,
+     "lon": 77.75046,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Kattamnallur Gate",
+     "local": "ಕಟ್ಟಮನಲ್ಲೂರು ಗೇಟ್",
+     "lat": 13.054,
+     "lon": 77.761,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Hoskote Toll Plaza",
+     "local": "ಹೊಸಕೋಟೆ ಟೋಲ್ ಪ್ಲಾಜಾ",
+     "lat": 13.05931,
+     "lon": 77.77038,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Hoskote Government Hospital",
+     "local": "ಹೊಸಕೋಟೆ ಸರ್ಕಾರಿ ಆಸ್ಪತ್ರೆ",
+     "lat": 13.07702,
+     "lon": 77.80112,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://www.constructionworld.in/transport-infrastructure/metro-rail-and-railways-infrastructure/hoskote-metro-link-plans-11-stations-from-kr-puram/98379",
+    "https://swarajyamag.com/amp/story/news-brief/bengaluru-bmrcl-studies-16-km-double-decker-metro-extension-from-kr-pura-to-hoskote-report",
+    "https://www.constructionworld.in/transport-infrastructure/metro-rail-and-railways-infrastructure/six-namma-metro-lines-planned-for-extension/98096"
+   ],
+   "line_notes": "11 stations incl. KR Puram (Construction World, 8 Oct 2026). Reports call it a Purple Line extension but it branches at KR Puram along Old Madras Road/NH-75 — not from the Whitefield terminus; may run as a separate service. Supersedes the 2023 'Whitefield–Kattamanallur–Hoskote 9 km' idea. Coordinates: OSM bus stops/POIs on OMR; TC Palya, Bhattarahalli Jn, Kattamnallur Gate interpolated.",
+   "color": "#8d6e63"
+  },
+  {
+   "name": "Purple Line extension Challaghatta–Bidadi",
+   "short": "P",
+   "status": "proposed",
+   "approval": "Feasibility study by Aarvee (awarded Jul 2024; drafts 2025); still at feasibility stage per Construction World 5 Oct 2026; no DPR",
+   "opens": null,
+   "km": 15,
+   "extends": "purple",
+   "from_station_app_id": "challaghatta",
+   "stations": [
+    {
+     "en": "Challaghatta",
+     "local": "ಚಲ್ಲಘಟ್ಟ",
+     "lat": 12.89735,
+     "lon": 77.46129,
+     "approx": false,
+     "app_id": "challaghatta"
+    },
+    {
+     "en": "Bidadi",
+     "local": "ಬಿಡದಿ",
+     "lat": 12.79885,
+     "lon": 77.38699,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://www.constructionworld.in/transport-infrastructure/metro-rail-and-railways-infrastructure/six-namma-metro-lines-planned-for-extension/98096",
+    "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fbengaluru%2Fhyderabad-firm-to-study-feasibility-of-three-metro-extensions-one-new-line-3111648"
+   ],
+   "line_notes": "13 stations reported; names not public. Only terminus given (Bidadi town centre, approx)."
+  },
+  {
+   "name": "Green Line extension Silk Institute–Harohalli",
+   "short": "G",
+   "status": "proposed",
+   "approval": "Feasibility study by Aarvee (awarded Jul 2024); feasibility stage as of Oct 2026; no DPR",
+   "opens": null,
+   "km": 24,
+   "extends": "green",
+   "from_station_app_id": "silk_institute",
+   "stations": [
+    {
+     "en": "Silk Institute",
+     "local": "ರೇಷ್ಮೆ ಸಂಸ್ಥೆ",
+     "lat": 12.86173,
+     "lon": 77.52995,
+     "approx": false,
+     "app_id": "silk_institute"
+    },
+    {
+     "en": "Harohalli",
+     "local": "ಹಾರೋಹಳ್ಳಿ",
+     "lat": 12.68017,
+     "lon": 77.47336,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://www.constructionworld.in/transport-infrastructure/metro-rail-and-railways-infrastructure/six-namma-metro-lines-planned-for-extension/98096",
+    "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fbengaluru%2Fhyderabad-firm-to-study-feasibility-of-three-metro-extensions-one-new-line-3111648"
+   ],
+   "line_notes": "18 stations reported along Kanakapura Road; names not public. Only terminus (Harohalli town, approx)."
+  },
+  {
+   "name": "Grey Line extension Kadabagere–Tavarekere (Magadi Road)",
+   "short": "Gy",
+   "status": "proposed",
+   "approval": "Deputy CM D K Shivakumar directed BMRCL to prepare a DPR (reported late 2025); DPR not yet published",
+   "opens": null,
+   "km": 6.6,
+   "extends": "grey",
+   "from_station_app_id": "kadabagere",
+   "stations": [
+    {
+     "en": "Kadabagere",
+     "local": "ಕಡಬಗೆರೆ",
+     "lat": 12.98904,
+     "lon": 77.44947,
+     "approx": false,
+     "app_id": "kadabagere"
+    },
+    {
+     "en": "Channenahalli",
+     "local": "ಚನ್ನೇನಹಳ್ಳಿ",
+     "lat": 12.97673,
+     "lon": 77.42894,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Tavarekere",
+     "local": "ತಾವರೆಕೆರೆ",
+     "lat": 12.96369,
+     "lon": 77.40142,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://ssmb.in/?p=21908",
+    "https://en.wikipedia.org/wiki/Namma_Metro"
+   ],
+   "line_notes": "Wikipedia lists 6.6 km, 5 stations, target 2033 (unsourced). Station names not public; Seegehalli Gate, Channenahalli and Tavarekere are the localities named as beneficiaries. Do not confuse with Pink Line's Tavarekere (Bannerghatta Road). Low confidence."
+  },
+  {
+   "name": "Blue Line (Airport) extension KIA–Devanahalli",
+   "short": "B",
+   "status": "proposed",
+   "approval": "Announced in Karnataka budgets 2024-25 and 2025-26; included in BMRCL's 197-km feasibility study (2025); no DPR found",
+   "opens": null,
+   "km": 6,
+   "extends": "blue",
+   "from_station_app_id": "kial_terminals",
+   "stations": [
+    {
+     "en": "KIA Terminals",
+     "local": "ಕೆಂಪೇಗೌಡ ಅಂತಾರಾಷ್ಟ್ರೀಯ ವಿಮಾನ ನಿಲ್ದಾಣ",
+     "lat": 13.19818,
+     "lon": 77.71291,
+     "approx": false,
+     "app_id": "kial_terminals"
+    },
+    {
+     "en": "Devanahalli",
+     "local": "ದೇವನಹಳ್ಳಿ",
+     "lat": 13.24835,
+     "lon": 77.71344,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://ssmb.in/?p=22451",
+    "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fbengaluru%2Fkarnataka-budget-rs-2190-cr-for-namma-metro-rs-500-cr-for-suburban-rail-project-3437564",
+    "https://en.wikipedia.org/wiki/Namma_Metro"
+   ],
+   "line_notes": "Branch point unclear: budget says 'airport line extension to Devanahalli'; Wikipedia's 2023 table says Doddajala–Devanahalli 6 km. No stations named. Low confidence."
+  },
+  {
+   "name": "Kalena Agrahara–Kadugodi Tree Park (southern/eastern orbital)",
+   "short": "Pk",
+   "status": "proposed",
+   "approval": "BMRCL feasibility assessment (announced Aug 2025, ~68–72 km); under feasibility as of Oct 2026",
+   "opens": null,
+   "km": 68,
+   "extends": "pink",
+   "from_station_app_id": "kalena_agrahara",
+   "stations": [
+    {
+     "en": "Kalena Agrahara",
+     "local": "ಕಾಳೇನ ಅಗ್ರಹಾರ",
+     "lat": 12.87148,
+     "lon": 77.59368,
+     "approx": false,
+     "app_id": "kalena_agrahara"
+    },
+    {
+     "en": "Jigani",
+     "local": "ಜಿಗಣಿ",
+     "lat": 12.78525,
+     "lon": 77.63809,
+     "approx": true,
+     "app_id": null,
+     "via_only": true
+    },
+    {
+     "en": "Anekal",
+     "local": "ಆನೇಕಲ್",
+     "lat": 12.70864,
+     "lon": 77.6994,
+     "approx": true,
+     "app_id": null,
+     "via_only": true
+    },
+    {
+     "en": "Attibele",
+     "local": "ಅತ್ತಿಬೆಲೆ",
+     "lat": 12.7779,
+     "lon": 77.77119,
+     "approx": true,
+     "app_id": null,
+     "via_only": true
+    },
+    {
+     "en": "Sarjapura",
+     "local": "ಸರ್ಜಾಪುರ",
+     "lat": 12.86009,
+     "lon": 77.78614,
+     "approx": true,
+     "app_id": null,
+     "via_only": true
+    },
+    {
+     "en": "Dommasandra",
+     "local": "ದೊಮ್ಮಸಂದ್ರ",
+     "lat": 12.88326,
+     "lon": 77.75245,
+     "approx": true,
+     "app_id": null,
+     "via_only": true
+    },
+    {
+     "en": "Varthur",
+     "local": "ವರ್ತೂರು",
+     "lat": 12.94065,
+     "lon": 77.74699,
+     "approx": true,
+     "app_id": null,
+     "via_only": true
+    },
+    {
+     "en": "Kadugodi Tree Park",
+     "local": "ಕಾಡುಗೋಡಿ ಟ್ರೀ ಪಾರ್ಕ್",
+     "lat": 12.98565,
+     "lon": 77.74701,
+     "approx": false,
+     "app_id": "kadugodi_tree_park"
+    }
+   ],
+   "sources": [
+    "https://www.constructionworld.in/transport-infrastructure/metro-rail-and-railways-infrastructure/six-namma-metro-lines-planned-for-extension/98096",
+    "https://globalmasstransit.net/bangalore-metro-plans-longest-corridor-with-pink-line-extension-india/",
+    "https://en.wikipedia.org/wiki/Namma_Metro"
+   ],
+   "line_notes": "Intermediate points are via-towns from reports (via_only=true), NOT confirmed stations. Route sometimes given via Bannerghatta. Lowest confidence of all entries; probably leave out of the map or draw as a faint concept."
+  },
+  {
+   "name": "Dommasandra – Kattamnallur Gate via Whitefield",
+   "short": "DK",
+   "status": "proposed",
+   "approval": "BMRCL RFPs of 2 Dec 2026 (bids due 4 Jan 2027, opened 5 Jan 2027): consultancy for the Detailed Project Report (RFP BMRCL/DPR/Two Corridors/Consultancy/2026/162). No DPR, no approval yet; only the ends and length are given, the alignment and stations are not fixed.",
+   "opens": null,
+   "km": 21,
+   "extends": null,
+   "from_station_app_id": null,
+   "stations": [
+    {
+     "en": "Dommasandra",
+     "local": "ದೊಮ್ಮಸಂದ್ರ",
+     "lat": 12.88432,
+     "lon": 77.74921,
+     "approx": false,
+     "app_id": null
+    },
+    {
+     "en": "Whitefield (Kadugodi)",
+     "local": "ವೈಟ್‌ಫೀಲ್ಡ್ (ಕಾಡುಗೋಡಿ)",
+     "lat": 12.99574,
+     "lon": 77.75795,
+     "approx": false,
+     "app_id": "whitefield"
+    },
+    {
+     "en": "Kattamnallur Gate",
+     "local": "ಕಟ್ಟಮನಲ್ಲೂರು ಗೇಟ್",
+     "lat": 13.054,
+     "lon": 77.761,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://kppp.karnataka.gov.in",
+    "https://english.bmrc.co.in/"
+   ]
+  },
+  {
+   "name": "Vellara Junction – Varthur Kodi",
+   "short": "VV",
+   "status": "proposed",
+   "approval": "BMRCL RFPs of 2 Dec 2026 (bids due 4 Jan 2027, opened 5 Jan 2027): consultancy for the Detailed Project Report (RFP BMRCL/DPR/Two Corridors/Consultancy/2026/162). No DPR, no approval yet; only the ends and length are given, the alignment and stations are not fixed. Vellara Junction is beside the Pink Line's Rashtriya Military School station (130 m), drawn as the interchange.",
+   "opens": null,
+   "km": 17,
+   "extends": null,
+   "from_station_app_id": "rashtriya_military_school",
+   "stations": [
+    {
+     "en": "Rashtriya Military School",
+     "local": "ರಾಷ್ಟ್ರೀಯ ಮಿಲಿಟರಿ ಶಾಲೆ",
+     "lat": 12.96528,
+     "lon": 77.60695,
+     "approx": false,
+     "app_id": "rashtriya_military_school"
+    },
+    {
+     "en": "Varthur Kodi",
+     "local": "ವರ್ತೂರು ಕೋಡಿ",
+     "lat": 12.95639,
+     "lon": 77.74563,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://kppp.karnataka.gov.in",
+    "https://english.bmrc.co.in/"
+   ],
+   "color": "#b07aa1"
+  },
+  {
+   "name": "Kattamnallur Gate – Kempegowda International Airport",
+   "short": "KA",
+   "status": "proposed",
+   "approval": "BMRCL RFPs of 2 Dec 2026 (bids due 4 Jan 2027, opened 5 Jan 2027): consultancy for a Feasibility Study Report (RFP BMRCL/FSR/Two Corridors/Consultancy/2026/163). Only the ends and length are given, the alignment and stations are not fixed.",
+   "opens": null,
+   "km": 25,
+   "extends": null,
+   "from_station_app_id": null,
+   "stations": [
+    {
+     "en": "Kattamnallur Gate",
+     "local": "ಕಟ್ಟಮನಲ್ಲೂರು ಗೇಟ್",
+     "lat": 13.054,
+     "lon": 77.761,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "KIA Terminals",
+     "local": "ಕೆಐಎ ಟರ್ಮಿನಲ್‌ಗಳು",
+     "lat": 13.19818,
+     "lon": 77.71291,
+     "approx": false,
+     "app_id": "kial_terminals"
+    }
+   ],
+   "sources": [
+    "https://kppp.karnataka.gov.in",
+    "https://english.bmrc.co.in/"
+   ]
+  },
+  {
+   "name": "Pink Line extension Nagawara – Kempegowda International Airport",
+   "short": "Pk",
+   "status": "proposed",
+   "approval": "BMRCL RFPs of 2 Dec 2026 (bids due 4 Jan 2027, opened 5 Jan 2027): consultancy for a Feasibility Study Report (RFP BMRCL/FSR/Two Corridors/Consultancy/2026/163). Only the ends and length are given, the alignment and stations are not fixed.",
+   "opens": null,
+   "km": 25,
+   "extends": "pink",
+   "from_station_app_id": "nagawara",
+   "stations": [
+    {
+     "en": "Nagawara",
+     "local": "ನಾಗವಾರ",
+     "lat": 13.04122,
+     "lon": 77.62502,
+     "approx": false,
+     "app_id": "nagawara"
+    },
+    {
+     "en": "KIA Terminals",
+     "local": "ಕೆಐಎ ಟರ್ಮಿನಲ್‌ಗಳು",
+     "lat": 13.19818,
+     "lon": 77.71291,
+     "approx": false,
+     "app_id": "kial_terminals"
+    }
+   ],
+   "sources": [
+    "https://kppp.karnataka.gov.in",
+    "https://english.bmrc.co.in/"
+   ]
+  }
+ ],
+ "fixes": [
+  "Orange & Grey (Phase 3): station lists and order match Wikipedia/OSM (Orange 22 stations JP Nagar 4th Phase–Kempapura, 32.15 km; Grey 9 stations Hosahalli–Kadabagere, 12.5 km) — no station changes needed.",
+  "Orange & Grey 'opens': change '2030' → '2031'. BMRCL's current Phase 3 deadline is May 2031 (Deccan Herald; pushed 6 months over tender delays). Union Cabinet note (16 Aug 2024) said 2029 — already unrealistic.",
+  "Orange & Grey status: keep 'planned' (sanctioned). Civil work NOT started as of Aug–Oct 2026: Jan 2026 civil tenders (3 Orange packages, 18.58 km, ~₹4,187 cr) on hold after Centre objected to the state's 37.12 km double-decker viaduct (+₹9,692 cr). JICA loan signed Mar 2026. Could add a note 'sanctioned Aug 2024, construction not yet started'.",
+  "Optional naming: Wikipedia/OSM use 'Kamakshi Palya' for app 'vinayaka_nagar' and 'Kamath Layout' for app 'forest_gate' (Kannada ಅರಣ್ಯ ದ್ವಾರ = Forest Gate); app already has these as aliases. OSM uses 'Chowdeshwari Nagara' for app 'prem_nagar' (alias present). 'Grey' is an informal colour; BMRCL has not officially colour-coded Corridor 2.",
+  "Blue Line (Phase 2A/2B) station list (29 stations, Silk Board–KIA) matches Wikipedia; Bettahalasuru and Chikkajala are out of scope/future, correctly absent. Section dates in app (2027 / 2027-09 / 2028) are consistent with current reports.",
+  "Header comment in bengaluru.ts could mention Phase 3A Red Line (state-approved, awaiting Centre) once added."
+ ],
+ "notes": "As of 13 Oct 2026. Only the Red Line has any formal government approval (Karnataka cabinet); none of the extensions has state-cabinet or central approval. Tumakuru is the only extension with a submitted DPR (May 2026). Attibele has state go-ahead to start a DPR. Hoskote DPR under preparation. Bidadi, Harohalli, Devanahalli, Kalena Agrahara–Kadugodi are feasibility-stage; Kadabagere–Tavarekere is a DPR instruction by the Deputy CM. Hosur interstate (CMRL) was rejected by BMRCL but TN still pursues it — keep it out or mark speculative. Older 2023 ideas not carried forward with fresh activity: Nagawara–KIA via Thanisandra (25 km), Jigani–Surya City branch, MG Road–Hope Farm, Inner Ring line (Yeshwanthpur–Mahalakshmi 34 km), Whitefield–Kattamanallur–Hoskote (superseded by KR Puram–Hoskote), Doddaballapur/Nelamangala town links (2023 meeting only). Red Line coordinates come from OSM proposed-station nodes; all other new-station coordinates are OSM locality/bus-stop positions (approx: true), some interpolated. Kannada names: Red Line from Wikipedia/OSM; others from OSM name:kn where available, otherwise my transliteration. Nominatim was rate-limited (HTTP 429), so Overpass was used instead."
+}

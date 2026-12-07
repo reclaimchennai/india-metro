@@ -1,0 +1,275 @@
+{
+ "kolkata": {
+  "shahid_khudiram": [
+   {
+    "alias": "Briji",
+    "kind": "former",
+    "source": "https://en.wikipedia.org/wiki/Shahid_Khudiram_metro_station"
+   },
+   {
+    "alias": "Dhalai Bridge",
+    "kind": "landmark",
+    "source": "https://en.wikipedia.org/wiki/List_of_Kolkata_Metro_stations"
+   }
+  ],
+  "rabindra_sarobar": [
+   {
+    "alias": "Charu Market",
+    "kind": "landmark",
+    "source": "https://en.wikipedia.org/wiki/List_of_Kolkata_Metro_stations"
+   }
+  ],
+  "kalighat": [
+   {
+    "alias": "Rashbehari",
+    "kind": "landmark",
+    "source": "https://en.wikipedia.org/wiki/List_of_Kolkata_Metro_stations"
+   }
+  ],
+  "jatin_das_park": [
+   {
+    "alias": "Hazra",
+    "kind": "landmark",
+    "source": "https://en.wikipedia.org/wiki/List_of_Kolkata_Metro_stations"
+   }
+  ],
+  "netaji_bhavan": [
+   {
+    "alias": "Bhawanipore",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Netaji_Bhavan_metro_station"
+   }
+  ],
+  "rabindra_sadan": [
+   {
+    "alias": "Exide",
+    "kind": "landmark",
+    "source": "https://en.wikipedia.org/wiki/List_of_Kolkata_Metro_stations"
+   }
+  ],
+  "maidan": [
+   {
+    "alias": "Gostho Pal",
+    "kind": "landmark",
+    "source": "https://en.wikipedia.org/wiki/List_of_Kolkata_Metro_stations"
+   }
+  ],
+  "central": [
+   {
+    "alias": "Bowbazar",
+    "kind": "landmark",
+    "source": "https://en.wikipedia.org/wiki/List_of_Kolkata_Metro_stations"
+   }
+  ],
+  "mahatma_gandhi_road": [
+   {
+    "alias": "Mahajati Sadan",
+    "kind": "landmark",
+    "source": "https://en.wikipedia.org/wiki/List_of_Kolkata_Metro_stations"
+   }
+  ],
+  "girish_park": [
+   {
+    "alias": "Jorasanko",
+    "kind": "landmark",
+    "source": "https://en.wikipedia.org/wiki/List_of_Kolkata_Metro_stations"
+   }
+  ],
+  "shobhabazar_sutanuti": [
+   {
+    "alias": "Sovabazar",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Sovabazar_Sutanuti_metro_station"
+   },
+   {
+    "alias": "Hatkhola",
+    "kind": "landmark",
+    "source": "https://en.wikipedia.org/wiki/List_of_Kolkata_Metro_stations"
+   }
+  ],
+  "belgachia": [
+   {
+    "alias": "Belgachhia",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/List_of_Kolkata_Metro_stations"
+   }
+  ],
+  "mahakaran": [
+   {
+    "alias": "New Mahakaran",
+    "kind": "official",
+    "source": "https://en.wikipedia.org/wiki/Mahakaran_metro_station"
+   }
+  ],
+  "city_centre": [
+   {
+    "alias": "City Center",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/City_Center_metro_station"
+   }
+  ],
+  "salt_lake_sector_v": [
+   {
+    "alias": "Sector 5",
+    "kind": "spelling",
+    "source": "https://housing.com/news/what-is-the-impact-of-sealdah-to-salt-lake-sector-5-metro-on-real-estate"
+   }
+  ],
+  "bengal_chemical": [
+   {
+    "alias": "Mani Square",
+    "kind": "landmark",
+    "source": "https://en.wikipedia.org/wiki/List_of_Kolkata_Metro_stations"
+   }
+  ],
+  "sakher_bazar": [
+   {
+    "alias": "Sakherbazar",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/List_of_Kolkata_Metro_stations"
+   },
+   {
+    "alias": "Silpara",
+    "kind": "landmark",
+    "source": "https://en.wikipedia.org/wiki/List_of_Kolkata_Metro_stations"
+   }
+  ],
+  "satyajit_ray": [
+   {
+    "alias": "Baghajatin",
+    "kind": "former",
+    "source": "https://en.wikipedia.org/wiki/Satyajit_Ray_metro_station"
+   },
+   {
+    "alias": "Hiland Park",
+    "kind": "former",
+    "source": "https://en.wikipedia.org/wiki/Satyajit_Ray_metro_station"
+   }
+  ],
+  "kavi_sukanta": [
+   {
+    "alias": "Avishikta",
+    "kind": "landmark",
+    "source": "https://en.wikipedia.org/wiki/List_of_Kolkata_Metro_stations"
+   }
+  ],
+  "iim_joka": [
+   {
+    "alias": "IIM Calcutta",
+    "kind": "official",
+    "source": "https://en.wikipedia.org/wiki/List_of_Kolkata_Metro_stations"
+   }
+  ],
+  "new_barrackpore_bidhanpally": [
+   {
+    "alias": "New Barrackpur",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/List_of_Kolkata_Metro_stations"
+   }
+  ]
+ },
+ "lucknow": {
+  "bhootnath_market": [
+   {
+    "alias": "Ramsagar Mishra Nagar",
+    "kind": "former",
+    "source": "https://en.wikipedia.org/wiki/Bhootnath_Market_metro_station"
+   }
+  ],
+  "munshipulia": [
+   {
+    "alias": "Munshi Pulia",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Red_Line_(Lucknow_Metro)"
+   }
+  ],
+  "badshah_nagar": [
+   {
+    "alias": "Badshahnagar",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/List_of_Lucknow_Metro_stations"
+   }
+  ],
+  "hussainganj": [
+   {
+    "alias": "Hussain Ganj",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Hussainganj_metro_station"
+   }
+  ],
+  "it_college": [
+   {
+    "alias": "IT Chauraha",
+    "kind": "landmark",
+    "source": "https://en.wikipedia.org/wiki/List_of_Lucknow_Metro_stations"
+   }
+  ]
+ },
+ "patna": {
+  "patliputra": [
+   {
+    "alias": "IAS Colony",
+    "kind": "former",
+    "source": "https://en.wikipedia.org/wiki/Patna_Metro"
+   }
+  ],
+  "malahi_pakri": [
+   {
+    "alias": "Malahi Pakdi",
+    "kind": "spelling",
+    "source": "https://dailypioneer.com/news/bihar-cm-samrat-choudhary-inaugurates-patna-metro-extension-to-malahi-pakdi"
+   },
+   {
+    "alias": "Malahi Pakadi",
+    "kind": "spelling",
+    "source": "https://metrorailtoday.com/news/patna-metro-to-extend-operations-on-65-km-isbt-malahi-pakadi-stretch-by-january-2026"
+   }
+  ],
+  "bhootnath": [
+   {
+    "alias": "Bhoothnath",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Blue_Line_(Patna_Metro)"
+   }
+  ]
+ },
+ "jaipur": {
+  "ramganj_chaupar": [
+   {
+    "alias": "Galtaji Gate",
+    "kind": "official",
+    "source": "https://en.wikipedia.org/wiki/Pink_Line_(Jaipur_Metro)"
+   }
+  ],
+  "prahladpura": [
+   {
+    "alias": "Prahaladpura",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Orange_Line_(Jaipur_Metro)"
+   }
+  ],
+  "pani_pech": [
+   {
+    "alias": "Pani Petch",
+    "kind": "spelling",
+    "source": "https://themetrorailguy.com/jaipur-metro-phase-2-information-stations-route-maps-tenders-updates/"
+   }
+  ],
+  "gandhinagar_station": [
+   {
+    "alias": "Gandhi Nagar Railway Station",
+    "kind": "official",
+    "source": "https://themetrorailguy.com/jaipur-metro-phase-2-information-stations-route-maps-tenders-updates/"
+   }
+  ]
+ },
+ "meerut": {
+  "brahmapuri": [
+   {
+    "alias": "Brahampuri",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Meerut_Metro"
+   }
+  ]
+ }
+}

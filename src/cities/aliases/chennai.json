@@ -1,0 +1,328 @@
+{
+ "airport": [
+  {
+   "alias": "Chennai International Airport",
+   "kind": "official",
+   "source": "https://en.wikipedia.org/wiki/Chennai_International_Airport_metro_station"
+  },
+  {
+   "alias": "Chennai Airport",
+   "kind": "nickname",
+   "source": "https://en.wikipedia.org/wiki/Chennai_International_Airport_metro_station"
+  }
+ ],
+ "alapakkam": [
+  {
+   "alias": "Alapakkam Junction",
+   "kind": "official",
+   "source": "https://en.wikipedia.org/wiki/Alapakkam_metro_station"
+  }
+ ],
+ "anna_nagar_tower": [
+  {
+   "alias": "Anna Nagar Tower Park",
+   "kind": "landmark",
+   "source": "https://en.wikipedia.org/wiki/Anna_Nagar_Tower_metro_station"
+  }
+ ],
+ "arignar_anna_zoological_park": [
+  {
+   "alias": "Vandalur Zoo",
+   "kind": "landmark",
+   "source": "https://en.wikipedia.org/wiki/Arignar_Anna_Zoological_Park"
+  }
+ ],
+ "central": [
+  {
+   "alias": "MGR Central",
+   "kind": "abbrev",
+   "source": "https://en.wikipedia.org/wiki/Chennai_Central_metro_station"
+  },
+  {
+   "alias": "M. G. Ramachandran Central",
+   "kind": "official",
+   "source": "https://en.wikipedia.org/wiki/Chennai_Central_metro_station"
+  },
+  {
+   "alias": "Park Town",
+   "kind": "landmark",
+   "source": "https://en.wikipedia.org/wiki/Chennai_Park_Town_railway_station"
+  }
+ ],
+ "chennai_beach": [
+  {
+   "alias": "Madras Beach",
+   "kind": "former",
+   "source": "https://en.wikipedia.org/wiki/Chennai_Beach_railway_station"
+  }
+ ],
+ "chromepet": [
+  {
+   "alias": "Chrompet",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Chrompet"
+  }
+ ],
+ "cmbt": [
+  {
+   "alias": "Chennai Mofussil Bus Terminus",
+   "kind": "abbrev",
+   "source": "https://en.wikipedia.org/wiki/CMBT_metro_station"
+  },
+  {
+   "alias": "Jayalalithaa CMBT",
+   "kind": "official",
+   "source": "https://en.wikipedia.org/wiki/CMBT_metro_station"
+  }
+ ],
+ "dr_radhakrishnan_salai": [
+  {
+   "alias": "RK Salai",
+   "kind": "abbrev",
+   "source": "https://metrorailnews.in/chennai-metros-tbm-bhavani-starts-operation"
+  }
+ ],
+ "ekkattuthangal": [
+  {
+   "alias": "Ekkaduthangal",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Ekkattuthangal_metro_station"
+  },
+  {
+   "alias": "SIDCO",
+   "kind": "landmark",
+   "source": "https://en.wikipedia.org/wiki/Ekkattuthangal_metro_station"
+  }
+ ],
+ "government_estate": [
+  {
+   "alias": "Anna Salai",
+   "kind": "nickname",
+   "source": "local usage"
+  }
+ ],
+ "guindy": [
+  {
+   "alias": "Kathipara",
+   "kind": "nickname",
+   "source": "local usage"
+  }
+ ],
+ "high_court": [
+  {
+   "alias": "Madras High Court",
+   "kind": "landmark",
+   "source": "https://en.wikipedia.org/wiki/High_Court_metro_station"
+  }
+ ],
+ "iyyappanthangal": [
+  {
+   "alias": "Iyyapanthangal",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Yellow_Line_(Chennai_Metro)"
+  }
+ ],
+ "kaladipet": [
+  {
+   "alias": "Thangal",
+   "kind": "former",
+   "source": "https://en.wikipedia.org/wiki/Kaladipet_metro_station"
+  }
+ ],
+ "kilambakkam_bus_terminus": [
+  {
+   "alias": "KCBT",
+   "kind": "abbrev",
+   "source": "https://www.dtnext.in/news/chennai/chennai-metro-rail-extension-from-airport-to-kilambakkam-receives-tn-govts-approval-831027"
+  },
+  {
+   "alias": "Kalaignar Centenary Bus Terminus",
+   "kind": "official",
+   "source": "https://www.dtnext.in/news/chennai/chennai-metro-rail-extension-from-airport-to-kilambakkam-receives-tn-govts-approval-831027"
+  }
+ ],
+ "kilpauk": [
+  {
+   "alias": "Kilpauk Medical College",
+   "kind": "official",
+   "source": "https://en.wikipedia.org/wiki/Kilpauk_Medical_College_metro_station"
+  }
+ ],
+ "lic": [
+  {
+   "alias": "Life Insurance Corporation",
+   "kind": "abbrev",
+   "source": "https://en.wikipedia.org/wiki/LIC_metro_station"
+  }
+ ],
+ "little_mount": [
+  {
+   "alias": "Chinnamalai",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Chinnamalai"
+  }
+ ],
+ "mandaveli": [
+  {
+   "alias": "Mandavelli",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Mandaveli_railway_station"
+  }
+ ],
+ "mullaithottam": [
+  {
+   "alias": "Poonamallee Government Hospital",
+   "kind": "official",
+   "source": "https://en.wikipedia.org/wiki/Poonamallee_Government_Hospital_metro_station"
+  }
+ ],
+ "mundakakanni_amman_koil": [
+  {
+   "alias": "Mundagakanniamman Koil",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Mundagakanniamman_Koil_railway_station"
+  },
+  {
+   "alias": "Mundakanniamman Koil",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Mundagakanniamman_Koil_railway_station"
+  }
+ ],
+ "nanganallur_road": [
+  {
+   "alias": "Officers Training Academy",
+   "kind": "abbrev",
+   "source": "https://en.wikipedia.org/wiki/Nanganallur_Road_metro_station"
+  },
+  {
+   "alias": "Airlines Colony",
+   "kind": "landmark",
+   "source": "https://en.wikipedia.org/wiki/Nanganallur_Road_metro_station"
+  }
+ ],
+ "new_washermenpet": [
+  {
+   "alias": "New Washermanpet",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/New_Washermanpet_metro_station"
+  },
+  {
+   "alias": "Pudhuvannarapettai",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/New_Washermanpet_metro_station"
+  }
+ ],
+ "panagal_park": [
+  {
+   "alias": "T. Nagar",
+   "kind": "landmark",
+   "source": "https://www.dtnext.in/news/chennai/chennai-panagal-park-metro-station-construction-to-alter-landscape-nearly-40-over-820223"
+  }
+ ],
+ "purasaiwakkam": [
+  {
+   "alias": "Purasawalkam",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Purasawalkam"
+  },
+  {
+   "alias": "Purasaiwalkam",
+   "kind": "spelling",
+   "source": "https://www.oneindia.com/chennai/chennai-metro-update-purasaiwalkam-to-kellys-metro-tunnel-work-set-to-start-part-of-phase-2-expans-3895151.html"
+  }
+ ],
+ "puzhuthivakkam": [
+  {
+   "alias": "Pulhuthivakkam",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Puzhuthivakkam_railway_station"
+  }
+ ],
+ "st_thomas_mount": [
+  {
+   "alias": "Parangimalai",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/St._Thomas_Mount_railway_station"
+  }
+ ],
+ "teynampet": [
+  {
+   "alias": "Teynampet Signal",
+   "kind": "nickname",
+   "source": "local usage"
+  }
+ ],
+ "thiruvallikeni": [
+  {
+   "alias": "Triplicane",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Thiruvallikeni_railway_station"
+  }
+ ],
+ "thiruvanmiyur": [
+  {
+   "alias": "Tiruvanmiyur",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Thiruvanmiyur_railway_station"
+  }
+ ],
+ "thiruvotriyur": [
+  {
+   "alias": "Tiruvottriyur",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/List_of_Chennai_Metro_stations"
+  }
+ ],
+ "thiruvottriyur_theradi": [
+  {
+   "alias": "Tiruvottriyur Theradi",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Tiruvottriyur_Theradi_metro_station"
+  },
+  {
+   "alias": "Gowri Ashram",
+   "kind": "former",
+   "source": "https://en.wikipedia.org/wiki/Tiruvottriyur_Theradi_metro_station"
+  }
+ ],
+ "thiyagaraya_college": [
+  {
+   "alias": "Sir Thiyagaraya College",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Sir_Theagaraya_College_metro_station"
+  }
+ ],
+ "tollgate": [
+  {
+   "alias": "Tolgate",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Tollgate_metro_station"
+  }
+ ],
+ "tondiarpet": [
+  {
+   "alias": "Korukkupet",
+   "kind": "former",
+   "source": "https://en.wikipedia.org/wiki/Tondiarpet_metro_station"
+  }
+ ],
+ "vadapalani": [
+  {
+   "alias": "Vadapalni",
+   "kind": "nickname",
+   "source": "local usage"
+  }
+ ],
+ "washermenpet": [
+  {
+   "alias": "Washermanpet",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Washermanpet_metro_station"
+  },
+  {
+   "alias": "Vannarapettai",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Washermanpet_metro_station"
+  }
+ ]
+}

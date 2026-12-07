@@ -1,0 +1,51 @@
+/* Experimental 3D view (lazy chunk; the toggle button's styles live in styles.css). */
+.map3d { position: absolute; inset: 0; z-index: 2; background: var(--map-bg); animation: map3d-in 0.25s ease-out; }
+@keyframes map3d-in { from { opacity: 0; } to { opacity: 1; } }
+.map3d .map3d-gl { position: absolute; inset: 0; } /* beats .maplibregl-map { position: relative } */
+.map3d-gl .maplibregl-canvas { outline: none; }
+.map3d-labels { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.l3 { position: absolute; left: 0; top: 0; white-space: nowrap; will-change: transform; contain: layout style; }
+.l3-st {
+  font-size: 12px; font-weight: 650; color: var(--ink); letter-spacing: -0.01em;
+  text-shadow: 0 0 2px var(--map-bg), 0 0 2px var(--map-bg), 0 0 3px var(--map-bg), 0 0 4px var(--map-bg);
+}
+.l3-st.major { font-weight: 780; }
+.l3-en {
+  font-size: 10px; font-weight: 800; line-height: 15px; min-width: 15px; padding: 0 3px; text-align: center;
+  border-radius: 4px; background: #2b2f36; color: #fff; box-shadow: 0 0 0 1.5px var(--map-bg);
+}
+.map3d.dark .l3-en { background: #e9ecef; color: #111316; }
+.map3d-msg {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  font-size: 13px; font-weight: 650; color: var(--ink-soft);
+  background: var(--paper-raised); border: 1px solid var(--hairline); border-radius: 12px; padding: 8px 14px; box-shadow: var(--shadow);
+}
+.map3d-legend {
+  position: absolute; left: 12px; top: calc(env(safe-area-inset-top, 0px) + 66px); z-index: 3;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; max-width: min(300px, calc(100% - 90px));
+  padding: 8px 11px; border-radius: 12px; background: var(--paper-raised); border: 1px solid var(--hairline); box-shadow: var(--shadow);
+  font-size: 11.5px; font-weight: 650; color: var(--ink-soft);
+}
+.map3d-legend .beta {
+  font-size: 10px; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; color: var(--ink);
+  padding: 2px 6px; border-radius: 5px; background: var(--paper-sunken);
+}
+.map3d-legend .lg { display: inline-flex; align-items: center; gap: 6px; }
+.map3d-legend .sw { display: inline-block; width: 18px; height: 7px; border-radius: 2px; }
+.map3d-legend .sw.el { background: #3b82c4; box-shadow: 0 3px 0 -1px rgba(0, 0, 0, 0.18); transform: translateY(-2px); }
+.map3d-legend .sw.ug { background: color-mix(in srgb, #3b82c4 45%, var(--map-bg)); outline: 1px dashed color-mix(in srgb, var(--ink) 35%, transparent); outline-offset: 1px; transform: translateY(2px); }
+.map3d-legend .sw.en { width: 9px; height: 9px; border-radius: 2px; background: #2b2f36; }
+.map3d.dark .map3d-legend .sw.en { background: #e9ecef; }
+.map3d-north {
+  position: absolute; right: 12px; bottom: calc(env(safe-area-inset-bottom, 0px) + 34px); z-index: 3;
+  width: 42px; height: 42px; border-radius: 13px; display: grid; place-items: center;
+  background: var(--paper-raised); border: 1px solid var(--hairline); box-shadow: var(--shadow);
+}
+.map3d-north svg { width: 22px; height: 22px; transition: transform 0.05s linear; }
+.map3d-north path { fill: var(--ink-faint); }
+.map3d-north path.n { fill: #d8432f; }
+.map3d-attrib {
+  position: absolute; right: 10px; bottom: calc(env(safe-area-inset-bottom, 0px) + 4px); z-index: 3;
+  font-size: 10px; font-weight: 600; color: var(--ink-faint);
+  background: color-mix(in srgb, var(--paper) 80%, transparent); padding: 2px 6px; border-radius: 6px;
+}

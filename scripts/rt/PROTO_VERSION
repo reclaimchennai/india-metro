@@ -1,0 +1,7 @@
+gtfs-realtime.proto
+source: https://github.com/google/transit/blob/9e5344c220525ede6815d941ce0f14d64810fb7d/gtfs-realtime/proto/gtfs-realtime.proto
+repository commit: 9e5344c220525ede6815d941ce0f14d64810fb7d (google/transit master, 24 Nov 2026)
+file last changed in: 474750a163088673df718838d4a1bb093391f9af (17 Aug 2026, "Mark images in Service Alerts as final", #651)
+sha256: 8feff2c5499e0ff08777e203e49ef702e07be0a8376b8bb2126add311a709299
+fetched: 2026-12-04
+generated with: protoc 36.1 (libprotoc 36.1) -> gtfs_realtime_pb2.py, gencode 7.36.1

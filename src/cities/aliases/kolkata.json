@@ -1,0 +1,176 @@
+{
+ "belgachia": [
+  {
+   "alias": "Belgachhia",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/List_of_Kolkata_Metro_stations"
+  }
+ ],
+ "bengal_chemical": [
+  {
+   "alias": "Mani Square",
+   "kind": "landmark",
+   "source": "https://en.wikipedia.org/wiki/List_of_Kolkata_Metro_stations"
+  }
+ ],
+ "central": [
+  {
+   "alias": "Bowbazar",
+   "kind": "landmark",
+   "source": "https://en.wikipedia.org/wiki/List_of_Kolkata_Metro_stations"
+  }
+ ],
+ "city_centre": [
+  {
+   "alias": "City Center",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/City_Center_metro_station"
+  }
+ ],
+ "girish_park": [
+  {
+   "alias": "Jorasanko",
+   "kind": "landmark",
+   "source": "https://en.wikipedia.org/wiki/List_of_Kolkata_Metro_stations"
+  }
+ ],
+ "iim_joka": [
+  {
+   "alias": "IIM Calcutta",
+   "kind": "official",
+   "source": "https://en.wikipedia.org/wiki/List_of_Kolkata_Metro_stations"
+  }
+ ],
+ "jatin_das_park": [
+  {
+   "alias": "Hazra",
+   "kind": "landmark",
+   "source": "https://en.wikipedia.org/wiki/List_of_Kolkata_Metro_stations"
+  }
+ ],
+ "kalighat": [
+  {
+   "alias": "Rashbehari",
+   "kind": "landmark",
+   "source": "https://en.wikipedia.org/wiki/List_of_Kolkata_Metro_stations"
+  }
+ ],
+ "kavi_sukanta": [
+  {
+   "alias": "Avishikta",
+   "kind": "landmark",
+   "source": "https://en.wikipedia.org/wiki/List_of_Kolkata_Metro_stations"
+  }
+ ],
+ "mahakaran": [
+  {
+   "alias": "New Mahakaran",
+   "kind": "official",
+   "source": "https://en.wikipedia.org/wiki/Mahakaran_metro_station"
+  }
+ ],
+ "mahanayak_uttam_kumar": [
+  {
+   "alias": "Tolly",
+   "kind": "nickname",
+   "source": "local usage"
+  }
+ ],
+ "mahatma_gandhi_road": [
+  {
+   "alias": "Mahajati Sadan",
+   "kind": "landmark",
+   "source": "https://en.wikipedia.org/wiki/List_of_Kolkata_Metro_stations"
+  }
+ ],
+ "maidan": [
+  {
+   "alias": "Gostho Pal",
+   "kind": "landmark",
+   "source": "https://en.wikipedia.org/wiki/List_of_Kolkata_Metro_stations"
+  }
+ ],
+ "netaji_bhavan": [
+  {
+   "alias": "Bhawanipore",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Netaji_Bhavan_metro_station"
+  }
+ ],
+ "new_barrackpore_bidhanpally": [
+  {
+   "alias": "New Barrackpur",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/List_of_Kolkata_Metro_stations"
+  }
+ ],
+ "rabindra_sadan": [
+  {
+   "alias": "Exide",
+   "kind": "landmark",
+   "source": "https://en.wikipedia.org/wiki/List_of_Kolkata_Metro_stations"
+  }
+ ],
+ "rabindra_sarobar": [
+  {
+   "alias": "Charu Market",
+   "kind": "landmark",
+   "source": "https://en.wikipedia.org/wiki/List_of_Kolkata_Metro_stations"
+  }
+ ],
+ "sakher_bazar": [
+  {
+   "alias": "Silpara",
+   "kind": "landmark",
+   "source": "https://en.wikipedia.org/wiki/List_of_Kolkata_Metro_stations"
+  }
+ ],
+ "salt_lake_sector_v": [
+  {
+   "alias": "Sector Five",
+   "kind": "nickname",
+   "source": "local usage"
+  },
+  {
+   "alias": "Sector 5",
+   "kind": "spelling",
+   "source": "https://housing.com/news/what-is-the-impact-of-sealdah-to-salt-lake-sector-5-metro-on-real-estate"
+  }
+ ],
+ "satyajit_ray": [
+  {
+   "alias": "Baghajatin",
+   "kind": "former",
+   "source": "https://en.wikipedia.org/wiki/Satyajit_Ray_metro_station"
+  },
+  {
+   "alias": "Hiland Park",
+   "kind": "former",
+   "source": "https://en.wikipedia.org/wiki/Satyajit_Ray_metro_station"
+  }
+ ],
+ "shahid_khudiram": [
+  {
+   "alias": "Briji",
+   "kind": "former",
+   "source": "https://en.wikipedia.org/wiki/Shahid_Khudiram_metro_station"
+  },
+  {
+   "alias": "Dhalai Bridge",
+   "kind": "landmark",
+   "source": "https://en.wikipedia.org/wiki/List_of_Kolkata_Metro_stations"
+  }
+ ],
+ "shobhabazar_sutanuti": [
+  {
+   "alias": "Sovabazar",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Sovabazar_Sutanuti_metro_station"
+  },
+  {
+   "alias": "Hatkhola",
+   "kind": "landmark",
+   "source": "https://en.wikipedia.org/wiki/List_of_Kolkata_Metro_stations"
+  }
+ ]
+}

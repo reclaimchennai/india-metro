@@ -1,0 +1,35 @@
+{
+ "bhootnath": [
+  {
+   "alias": "Bhoothnath",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Blue_Line_(Patna_Metro)"
+  }
+ ],
+ "malahi_pakri": [
+  {
+   "alias": "Malahi Pakdi",
+   "kind": "spelling",
+   "source": "https://dailypioneer.com/news/bihar-cm-samrat-choudhary-inaugurates-patna-metro-extension-to-malahi-pakdi"
+  },
+  {
+   "alias": "Malahi Pakadi",
+   "kind": "spelling",
+   "source": "https://metrorailtoday.com/news/patna-metro-to-extend-operations-on-65-km-isbt-malahi-pakadi-stretch-by-january-2026"
+  }
+ ],
+ "patliputra": [
+  {
+   "alias": "IAS Colony",
+   "kind": "former",
+   "source": "https://en.wikipedia.org/wiki/Patna_Metro"
+  }
+ ],
+ "patna_junction": [
+  {
+   "alias": "Patna Station",
+   "kind": "nickname",
+   "source": "local usage"
+  }
+ ]
+}

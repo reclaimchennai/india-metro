@@ -1,0 +1,28 @@
+{
+ "khapri": [
+  {
+   "alias": "Khapari",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Khapri_metro_station"
+  }
+ ],
+ "sitabuldi": [
+  {
+   "alias": "Buldi",
+   "kind": "nickname",
+   "source": "local usage"
+  },
+  {
+   "alias": "Sitaburdi",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Sitabuldi_metro_station"
+  }
+ ],
+ "ujjwal_nagar": [
+  {
+   "alias": "Somalwada",
+   "kind": "nickname",
+   "source": "https://en.wikipedia.org/wiki/Ujjwal_Nagar_metro_station"
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "ahmedabad": {
+  "gift_city": [
+   {
+    "alias": "Gujarat International Finance Tec-City",
+    "kind": "official",
+    "source": "https://en.wikipedia.org/wiki/GIFT_City"
+   }
+  ],
+  "akshardham": [
+   {
+    "alias": "Swaminarayan Akshardham",
+    "kind": "landmark",
+    "source": "https://en.wikipedia.org/wiki/Akshardham_(Gandhinagar)"
+   }
+  ],
+  "sachivalaya": [
+   {
+    "alias": "Secretariat",
+    "kind": "landmark",
+    "source": "https://english.gujaratsamachar.com/news/gujarat/ahmedabad-metro-route-extended-to-secretariat-in-gandhinagar-from-sunday-7-new-stations-added"
+   }
+  ],
+  "airport": [
+   {
+    "alias": "Ahmedabad Airport",
+    "kind": "landmark",
+    "source": "https://en.wikipedia.org/wiki/Sardar_Vallabhbhai_Patel_International_Airport"
+   },
+   {
+    "alias": "Sardar Vallabhbhai Patel International Airport",
+    "kind": "official",
+    "source": "https://en.wikipedia.org/wiki/Sardar_Vallabhbhai_Patel_International_Airport"
+   }
+  ]
+ },
+ "surat": {
+  "kadarsha_ni_nal": [
+   {
+    "alias": "Kadarsha Ni Naal",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/List_of_Surat_Metro_stations"
+   }
+  ],
+  "women_iti": [
+   {
+    "alias": "Woman ITI",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/List_of_Surat_Metro_stations"
+   }
+  ],
+  "rupali_canal": [
+   {
+    "alias": "Roopali Canal",
+    "kind": "spelling",
+    "source": "https://deshgujarat.com/2019/03/09/pm-likely-to-launch-surat-metro-rail-project-via-video-conferencing/"
+   }
+  ],
+  "majura_gate": [
+   {
+    "alias": "Majuragate",
+    "kind": "spelling",
+    "source": "https://deshgujarat.com/2026/10/06/surat-metro-to-reflect-diamond-city-identity-feature-stacked-stations-and-major-engineering-innovations/"
+   }
+  ],
+  "kamela_darwaja": [
+   {
+    "alias": "Kamela Darwaza",
+    "kind": "spelling",
+    "source": "https://deshgujarat.com/2019/03/09/pm-likely-to-launch-surat-metro-rail-project-via-video-conferencing/"
+   }
+  ],
+  "dream_city": [
+   {
+    "alias": "Diamond Bourse",
+    "kind": "landmark",
+    "source": "https://ianslive.in/gujarat-surat-metro-trial-run-begins-on-key-corridor-boosting-connectivity-to-diamond-bourse--20260417215419"
+   }
+  ]
+ },
+ "bhopal": {
+  "rani_kamalapati": [
+   {
+    "alias": "Rani Kamlapati",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Bhoj_Metro"
+   }
+  ],
+  "aishbagh": [
+   {
+    "alias": "Ashbagh",
+    "kind": "spelling",
+    "source": "https://www.patrika.com/en/bhopal-news/bhopal-metro-orange-line-work-begins-6-elevated-stations-to-be-built-over-5-38-km-20141399"
+   }
+  ],
+  "krishi_upaj_mandi": [
+   {
+    "alias": "Krishi Mandi",
+    "kind": "abbrev",
+    "source": "https://www.patrika.com/en/bhopal-news/bhopal-metro-orange-line-work-begins-6-elevated-stations-to-be-built-over-5-38-km-20141399"
+   }
+  ]
+ },
+ "indore": {
+  "indore_railway_station": [
+   {
+    "alias": "Indore Junction",
+    "kind": "landmark",
+    "source": "https://en.wikipedia.org/wiki/Yellow_Line_(Indore_Metro)"
+   }
+  ],
+  "ramchandra_nagar_square": [
+   {
+    "alias": "Ramachandra Square",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Yellow_Line_(Indore_Metro)"
+   }
+  ],
+  "bhawarshala_square": [
+   {
+    "alias": "Bhawrasla Chouraha",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Indore_Metro"
+   }
+  ],
+  "mumtaj_bag_colony": [
+   {
+    "alias": "Mumtaj Bagh Colony",
+    "kind": "spelling",
+    "source": "https://en.wikipedia.org/wiki/Indore_Metro"
+   }
+  ],
+  "isbt": [
+   {
+    "alias": "Kumedi",
+    "kind": "landmark",
+    "source": "https://www.constructionworld.in/policy-updates-and-economic-news/bvg-india-to-operate-and-maintain-indores-isbt-kumedi/96247"
+   }
+  ],
+  "hira_nagar": [
+   {
+    "alias": "Heera Nagar",
+    "kind": "spelling",
+    "source": "https://www.freepressjournal.in/indore/48-more-metro-coaches-reach-indore"
+   }
+  ],
+  "ujjain_railway_station": [
+   {
+    "alias": "Ujjain Junction",
+    "kind": "landmark",
+    "source": "https://en.wikipedia.org/wiki/Ujjain_Junction_railway_station"
+   }
+  ]
+ }
+}

@@ -1,0 +1,27 @@
+{
+"ids": [
+"taj_east_gate",
+"shaheed_captain_shubham_gupta",
+"fatehabad_road",
+"taj_mahal",
+"dr_ambedkar_chowk",
+"mankameshwar"
+],
+"fares": {
+"taj_east_gate|shaheed_captain_shubham_gupta": 10,
+"taj_east_gate|fatehabad_road": 15,
+"taj_east_gate|taj_mahal": 20,
+"taj_east_gate|dr_ambedkar_chowk": 20,
+"taj_east_gate|mankameshwar": 20,
+"shaheed_captain_shubham_gupta|fatehabad_road": 10,
+"shaheed_captain_shubham_gupta|taj_mahal": 15,
+"shaheed_captain_shubham_gupta|dr_ambedkar_chowk": 20,
+"shaheed_captain_shubham_gupta|mankameshwar": 20,
+"fatehabad_road|taj_mahal": 10,
+"fatehabad_road|dr_ambedkar_chowk": 15,
+"fatehabad_road|mankameshwar": 20,
+"taj_mahal|dr_ambedkar_chowk": 10,
+"taj_mahal|mankameshwar": 15,
+"dr_ambedkar_chowk|mankameshwar": 10
+}
+}

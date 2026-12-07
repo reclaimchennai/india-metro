@@ -1,0 +1,44 @@
+{
+ "dream_city": [
+  {
+   "alias": "Diamond Bourse",
+   "kind": "landmark",
+   "source": "https://ianslive.in/gujarat-surat-metro-trial-run-begins-on-key-corridor-boosting-connectivity-to-diamond-bourse--20260417215419"
+  }
+ ],
+ "kadarsha_ni_nal": [
+  {
+   "alias": "Kadarsha Ni Naal",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/List_of_Surat_Metro_stations"
+  }
+ ],
+ "kamela_darwaja": [
+  {
+   "alias": "Kamela Darwaza",
+   "kind": "spelling",
+   "source": "https://deshgujarat.com/2019/03/09/pm-likely-to-launch-surat-metro-rail-project-via-video-conferencing/"
+  }
+ ],
+ "rupali_canal": [
+  {
+   "alias": "Roopali Canal",
+   "kind": "spelling",
+   "source": "https://deshgujarat.com/2019/03/09/pm-likely-to-launch-surat-metro-rail-project-via-video-conferencing/"
+  }
+ ],
+ "surat_railway_station": [
+  {
+   "alias": "Surat Station",
+   "kind": "nickname",
+   "source": "local usage"
+  }
+ ],
+ "women_iti": [
+  {
+   "alias": "Woman ITI",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/List_of_Surat_Metro_stations"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+node_modules/
+dist/
+dist-suburban/
+*.tsbuildinfo
+.DS_Store
+.env*
+
+# builder planning tiles (large; rebuilt by scripts/builder_data_chennai.py, rsynced by deploy.sh)
+builder-data/**/*.pmtiles
+deploy/feedback.env
+.deploy/
+scripts/rt_index.json
+scripts/__pycache__/
+
+# GTFS feed builds (scripts/gtfs_export.ts OUT --zip); rebuilt from a commit, never committed
+export/
+dist-engine/

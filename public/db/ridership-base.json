@@ -1,0 +1,852 @@
+{
+"cmrlMonthly": [
+{
+"month": "2015-01",
+"riders": 0,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2015-02",
+"riders": 0,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2015-03",
+"riders": 0,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2015-04",
+"riders": 0,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2015-05",
+"riders": 0,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2015-06",
+"riders": 88000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2015-07",
+"riders": 931000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2015-08",
+"riders": 393000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2015-09",
+"riders": 283000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2015-10",
+"riders": 252000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2015-11",
+"riders": 233000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2015-12",
+"riders": 454000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2016-01",
+"riders": 289000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2016-02",
+"riders": 248000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2016-03",
+"riders": 242000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2016-04",
+"riders": 269000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2016-05",
+"riders": 324000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2016-06",
+"riders": 262000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2016-07",
+"riders": 284000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2016-08",
+"riders": 280000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2016-09",
+"riders": 339000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2016-10",
+"riders": 404000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2016-11",
+"riders": 345000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2016-12",
+"riders": 365000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2017-01",
+"riders": 426000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2017-02",
+"riders": 333000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2017-03",
+"riders": 369000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2017-04",
+"riders": 410000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2017-05",
+"riders": 771000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2017-06",
+"riders": 704000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2017-07",
+"riders": 685000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2017-08",
+"riders": 727000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2017-09",
+"riders": 756000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2017-10",
+"riders": 771000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2017-11",
+"riders": 703000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2017-12",
+"riders": 745000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2018-01",
+"riders": 850000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2018-02",
+"riders": 674000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2018-03",
+"riders": 713000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2018-04",
+"riders": 782000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2018-05",
+"riders": 1376000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2018-06",
+"riders": 1283000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2018-07",
+"riders": 1394000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2018-08",
+"riders": 1429000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2018-09",
+"riders": 1442000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2018-10",
+"riders": 1488000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2018-11",
+"riders": 1408000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2018-12",
+"riders": 1561000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2019-01",
+"riders": 1736744,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2019-02",
+"riders": 2361287,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2019-03",
+"riders": 2388319,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2019-04",
+"riders": 2430713,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2019-05",
+"riders": 2362000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2019-06",
+"riders": 2446000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2019-07",
+"riders": 2831000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2019-08",
+"riders": 2817000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2019-09",
+"riders": 2879000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2019-10",
+"riders": 3025000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2019-11",
+"riders": 3109000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2019-12",
+"riders": 3253000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2020-01",
+"riders": 3393000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2020-02",
+"riders": 3284000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2020-03",
+"riders": 1992000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2020-04",
+"riders": 0,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2020-05",
+"riders": 0,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2020-06",
+"riders": 0,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2020-07",
+"riders": 0,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2020-08",
+"riders": 0,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2020-09",
+"riders": 360193,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2020-10",
+"riders": 703223,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2020-11",
+"riders": 858546,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2020-12",
+"riders": 1230484,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2021-01",
+"riders": 1343695,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2021-02",
+"riders": 2054653,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2021-03",
+"riders": 2817510,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2021-04",
+"riders": 1845000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2021-05",
+"riders": 264000,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2021-06",
+"riders": 355579,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2021-07",
+"riders": 1846466,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2021-08",
+"riders": 2274066,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2021-09",
+"riders": 2686186,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2021-10",
+"riders": 2969388,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2021-11",
+"riders": 2924148,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2021-12",
+"riders": 3922692,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2022-01",
+"riders": 2519252,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2022-02",
+"riders": 3186653,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2022-03",
+"riders": 4467756,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2022-04",
+"riders": 4546330,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2022-05",
+"riders": 4787846,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2022-06",
+"riders": 5290390,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2022-07",
+"riders": 5317659,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2022-08",
+"riders": 5666231,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2022-09",
+"riders": 6112906,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2022-10",
+"riders": 6156360,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2022-11",
+"riders": 6271730,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2022-12",
+"riders": 6664652,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2023-01",
+"riders": 6607458,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2023-02",
+"riders": 6369282,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2023-03",
+"riders": 6999341,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2023-04",
+"riders": 6685432,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2023-05",
+"riders": 7268007,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2023-06",
+"riders": 7406876,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2023-07",
+"riders": 8253692,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2023-08",
+"riders": 8589977,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2023-09",
+"riders": 8437182,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2023-10",
+"riders": 8550030,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2023-11",
+"riders": 8001210,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2023-12",
+"riders": 8123281,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2024-01",
+"riders": 8466310,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2024-02",
+"riders": 8618114,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2024-03",
+"riders": 8682459,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2024-04",
+"riders": 8087712,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2024-05",
+"riders": 8421620,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2024-06",
+"riders": 8433837,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2024-07",
+"riders": 9535019,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2024-08",
+"riders": 9552680,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2024-09",
+"riders": 9278183,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2024-10",
+"riders": 9024220,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2024-11",
+"riders": 8361492,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2024-12",
+"riders": 8738393,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2025-01",
+"riders": 8699359,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2025-02",
+"riders": 8665803,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2025-03",
+"riders": 9210069,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2025-04",
+"riders": 8759588,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2025-05",
+"riders": 8909729,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2025-06",
+"riders": 9219963,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2025-07",
+"riders": 10468732,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2025-08",
+"riders": 9896230,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2025-09",
+"riders": 10146769,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2025-10",
+"riders": 9327746,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2025-11",
+"riders": 9286756,
+"src": "CMRL (supplied by @reclaimchennai)"
+},
+{
+"month": "2025-12",
+"riders": 9389943,
+"src": "CMRL (supplied by @reclaimchennai)"
+}
+],
+"dprTable": {
+"title": "Table 2A.5: Metro system projected to actual daily ridership (%)",
+"note": "Actual ridership in operational metro systems is less than 20% of forecast in most cities other than Delhi (47%) and Kolkata (38%).",
+"rows": [
+{
+"id": "jaipur",
+"name": "Jaipur (Phase-1)",
+"urbanAreaKm2": 467,
+"popLakh": 39.09,
+"density": 8370,
+"operationalKm": 11.98,
+"plannedUcKm": 27.3,
+"dprLakh": 2.1,
+"dprYear": "2014",
+"actualLakh": 0.204,
+"actualYear": "2019-20",
+"pct": 9.71
+},
+{
+"id": "ahmedabad",
+"name": "Ahmedabad Metro",
+"urbanAreaKm2": 505,
+"popLakh": 80.59,
+"density": 15958,
+"operationalKm": 37.902,
+"plannedUcKm": 33.62,
+"dprLakh": 6.75,
+"dprYear": "2010",
+"actualLakh": 0.3,
+"actualYear": "2022-23",
+"pct": 4.44
+},
+{
+"id": "bengaluru",
+"name": "Bengaluru Metro (Phase-1)",
+"urbanAreaKm2": 850,
+"popLakh": 123.26,
+"density": 14501,
+"operationalKm": 38.6,
+"plannedUcKm": 205.386,
+"dprLakh": 16.1,
+"dprYear": "2021",
+"actualLakh": 0.96,
+"actualYear": "2021-22",
+"pct": 5.96
+},
+{
+"id": "kolkata",
+"name": "Kolkata Metro",
+"urbanAreaKm2": 1887,
+"popLakh": 148.5,
+"density": 7870,
+"operationalKm": 47.85,
+"plannedUcKm": 92.19,
+"dprLakh": 15,
+"dprYear": null,
+"actualLakh": 5.84,
+"actualYear": "2019-20",
+"pct": 38.93
+},
+{
+"id": "mumbai",
+"name": "Mumbai Metro (Line-1)",
+"urbanAreaKm2": 437,
+"popLakh": 204.11,
+"density": 46707,
+"operationalKm": 66.04,
+"plannedUcKm": 263.87,
+"dprLakh": 10.06,
+"dprYear": "2016",
+"actualLakh": 3.334,
+"actualYear": "2017-18",
+"pct": 33.14
+},
+{
+"id": "hyderabad",
+"name": "Hyderabad Metro",
+"urbanAreaKm2": 650,
+"popLakh": 100.04,
+"density": 15391,
+"operationalKm": 67.47,
+"plannedUcKm": 64,
+"dprLakh": 19,
+"dprYear": "2017",
+"actualLakh": 0.67,
+"actualYear": "2017-18",
+"pct": 3.53
+},
+{
+"id": "chennai",
+"name": "Chennai Metro (Phase-1)",
+"urbanAreaKm2": 426,
+"popLakh": 109.71,
+"density": 25754,
+"operationalKm": 54.14,
+"plannedUcKm": 134.2,
+"dprLakh": 7.57,
+"dprYear": "2016",
+"actualLakh": 0.92,
+"actualYear": "2019-20",
+"pct": 12.15
+},
+{
+"id": "kochi",
+"name": "Kochi Metro (Phase-1)",
+"urbanAreaKm2": 440,
+"popLakh": 30.82,
+"density": 7005,
+"operationalKm": 26.8,
+"plannedUcKm": 12.36,
+"dprLakh": 3.8,
+"dprYear": "2015",
+"actualLakh": 0.49,
+"actualYear": "2019-20",
+"pct": 12.89
+},
+{
+"id": "lucknow",
+"name": "Lucknow Metro",
+"urbanAreaKm2": 631,
+"popLakh": 36.76,
+"density": 5826,
+"operationalKm": 22.87,
+"plannedUcKm": 11.098,
+"dprLakh": 0.943,
+"dprYear": null,
+"actualLakh": 0.258,
+"actualYear": "2020-21",
+"pct": 27.36
+},
+{
+"id": "delhi",
+"name": "Delhi Metro (Phase-1+2+3)",
+"urbanAreaKm2": 1397,
+"popLakh": 302.9,
+"density": 21682,
+"operationalKm": 349.27,
+"plannedUcKm": 125.27,
+"dprLakh": 53.47,
+"dprYear": "2016",
+"actualLakh": 25.37,
+"actualYear": "2017-18",
+"pct": 47.45
+},
+{
+"id": "nagpur",
+"name": "Nagpur Metro",
+"urbanAreaKm2": 3577,
+"popLakh": 28.93,
+"density": 809,
+"operationalKm": 38.22,
+"plannedUcKm": 43.8,
+"dprLakh": 1.9,
+"dprYear": null,
+"actualLakh": 0.133,
+"actualYear": "2021-22",
+"pct": 7.0
+},
+{
+"id": "pune",
+"name": "Pune Metro",
+"urbanAreaKm2": 516,
+"popLakh": 66.29,
+"density": 12847,
+"operationalKm": 12,
+"plannedUcKm": 85.45,
+"dprLakh": 6,
+"dprYear": "2018",
+"actualLakh": 0.35,
+"actualYear": "2017-18",
+"pct": 5.83
+},
+{
+"id": "kanpur",
+"name": "Kanpur City (Phase-1)",
+"urbanAreaKm2": 260,
+"popLakh": 31.23,
+"density": 12012,
+"operationalKm": 8.621,
+"plannedUcKm": 23.76,
+"dprLakh": 6.61,
+"dprYear": "2024",
+"actualLakh": 0.1,
+"actualYear": "2022-23",
+"pct": 1.51
+}
+]
+}
+}

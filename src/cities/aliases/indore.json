@@ -1,0 +1,56 @@
+{
+ "bhawarshala_square": [
+  {
+   "alias": "Bhawrasla Chouraha",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Indore_Metro"
+  }
+ ],
+ "hira_nagar": [
+  {
+   "alias": "Heera Nagar",
+   "kind": "spelling",
+   "source": "https://www.freepressjournal.in/indore/48-more-metro-coaches-reach-indore"
+  }
+ ],
+ "indore_railway_station": [
+  {
+   "alias": "Indore Station",
+   "kind": "nickname",
+   "source": "local usage"
+  },
+  {
+   "alias": "Indore Junction",
+   "kind": "landmark",
+   "source": "https://en.wikipedia.org/wiki/Yellow_Line_(Indore_Metro)"
+  }
+ ],
+ "isbt": [
+  {
+   "alias": "Kumedi",
+   "kind": "landmark",
+   "source": "https://www.constructionworld.in/policy-updates-and-economic-news/bvg-india-to-operate-and-maintain-indores-isbt-kumedi/96247"
+  }
+ ],
+ "mumtaj_bag_colony": [
+  {
+   "alias": "Mumtaj Bagh Colony",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Indore_Metro"
+  }
+ ],
+ "ramchandra_nagar_square": [
+  {
+   "alias": "Ramachandra Square",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Yellow_Line_(Indore_Metro)"
+  }
+ ],
+ "ujjain_railway_station": [
+  {
+   "alias": "Ujjain Junction",
+   "kind": "landmark",
+   "source": "https://en.wikipedia.org/wiki/Ujjain_Junction_railway_station"
+  }
+ ]
+}

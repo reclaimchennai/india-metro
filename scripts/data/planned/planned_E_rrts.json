@@ -1,0 +1,609 @@
+{
+ "delhi": [
+  {
+   "name": "Namo Bharat Delhi–Gurugram–SNB (Stage 1: Sarai Kale Khan–Bawal)",
+   "short": "",
+   "status": "approved",
+   "approval": "Haryana approved alignment to Bawal (Sep–Oct 2025); PIB cleared Nov 2025 (~₹32,000 cr); Union Cabinet sanction pending as of Dec 2026",
+   "opens": "2031",
+   "km": 93.0,
+   "extends": null,
+   "color": "#e4572e",
+   "style": "rail",
+   "stations": [
+    {
+     "en": "Sarai Kale Khan",
+     "local": "सराय काले ख़ाँ",
+     "lat": 28.58875,
+     "lon": 77.25725,
+     "approx": false,
+     "app_id": "sarai_kale_khan"
+    },
+    {
+     "en": "INA",
+     "local": "दिल्ली हाट–आईएनए",
+     "lat": 28.57391,
+     "lon": 77.20844,
+     "approx": false,
+     "app_id": "ina"
+    },
+    {
+     "en": "Munirka",
+     "local": "मुनिरका",
+     "lat": 28.5569,
+     "lon": 77.17506,
+     "approx": false,
+     "app_id": "munirka"
+    },
+    {
+     "en": "Delhi Aerocity",
+     "local": "दिल्ली एरोसिटी",
+     "lat": 28.54878,
+     "lon": 77.12079,
+     "approx": false,
+     "app_id": "delhi_aerocity"
+    },
+    {
+     "en": "Cyber City",
+     "local": "साइबर सिटी",
+     "lat": 28.49806,
+     "lon": 77.08916,
+     "approx": false,
+     "app_id": "cyber_city"
+    },
+    {
+     "en": "IFFCO Chowk",
+     "local": "इफ्को चौक",
+     "lat": 28.47233,
+     "lon": 77.07242,
+     "approx": false,
+     "app_id": "iffco_chowk"
+    },
+    {
+     "en": "Rajiv Chowk (Gurugram)",
+     "local": "राजीव चौक",
+     "lat": 28.446,
+     "lon": 77.0285,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Hero Honda Chowk",
+     "local": "हीरो होंडा चौक",
+     "lat": 28.429,
+     "lon": 77.0115,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Kherki Daula",
+     "local": "खेड़की दौला",
+     "lat": 28.3955,
+     "lon": 76.984,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Manesar",
+     "local": "मानेसर",
+     "lat": 28.364,
+     "lon": 76.938,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Panchgaon",
+     "local": "पचगांव",
+     "lat": 28.3165,
+     "lon": 76.901,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Bilaspur Chowk",
+     "local": "बिलासपुर चौक",
+     "lat": 28.28864,
+     "lon": 76.86016,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Dharuhera",
+     "local": "धारूहेड़ा",
+     "lat": 28.20552,
+     "lon": 76.79531,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "MBIR",
+     "local": "एमबीआईआर",
+     "lat": 28.195,
+     "lon": 76.7,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Rewari",
+     "local": "रेवाड़ी",
+     "lat": 28.19,
+     "lon": 76.63,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Bawal",
+     "local": "बावल",
+     "lat": 28.07136,
+     "lon": 76.58089,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Delhi%E2%80%93Alwar_Regional_Rapid_Transit_System",
+    "https://railzi.com/stories/namo-bharat-rrts-future-corridors",
+    "https://swarajyamag.com/infrastructure/delhincr-to-get-two-new-namo-bharat-rrts-routes-delhibawal-and-delhikarnal-corridors-get-central-panels-nod-says-report",
+    "https://delhiuptodate.com/big-news-for-haryana-namo-bharat-train-will-run-from-delhi-to-bawal/",
+    "https://themetrorailguy.com/delhi-alwar-rrts-information-route-maps-fares-tenders-updates/",
+    "https://metrorailnews.in/delhi-karnal-delhi-bawal-namo-bharat-corridor/",
+    "https://theprint.in/india/ncrtc-submits-dprs-for-4-new-namo-bharat-corridors-in-delhi-ncr-rajya-sabha-informed/2998283/"
+   ],
+   "note": "16 stations per Wikipedia/Metro Rail Guy (Haryana's Oct 2025 list omits MBIR; Wikipedia/Railzi call IFFCO Chowk 'Gurugram Sector 17'). INA, Munirka, Aerocity, Cyber City, Rajiv Chowk, Hero Honda Chowk, Kherki Daula, Manesar reported underground. 2031 is a reported target, not official. SNB/Alwar beyond Bawal: see the Bawal–Behror entry and notes."
+  },
+  {
+   "name": "Namo Bharat Bawal–Behror (SNB) extension",
+   "short": "",
+   "status": "dpr",
+   "approval": "Supplementary DPR; MoHUA sought Finance Ministry (Expenditure) approval Jul 2026, +₹8,000 cr (corridor ~₹43,000 cr); Rajasthan reviewing",
+   "opens": null,
+   "km": 36.0,
+   "extends": null,
+   "color": "#e4572e",
+   "style": "rail",
+   "stations": [
+    {
+     "en": "Bawal",
+     "local": "बावल",
+     "lat": 28.07136,
+     "lon": 76.58089,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Shahjahanpur",
+     "local": "शाहजहांपुर",
+     "lat": 27.99531,
+     "lon": 76.4509,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Neemrana",
+     "local": "नीमराना",
+     "lat": 27.99216,
+     "lon": 76.38566,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Behror",
+     "local": "बहरोड़",
+     "lat": 27.89007,
+     "lon": 76.28582,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://swarajyamag.com/news-brief/housing-ministry-moves-to-extend-delhi-bawal-namo-bharat-corridor-to-behror",
+    "https://www.thedailyjagran.com/india/namo-bharat-rrts-corridor-to-be-extended-to-behror-4-new-stations-planned-beyond-bawal-check-route-travel-time-10322866",
+    "https://theprint.in/india/ncrtc-submits-dprs-for-4-new-namo-bharat-corridors-in-delhi-ncr-rajya-sabha-informed/2998283/",
+    "https://en.wikipedia.org/wiki/Delhi%E2%80%93Alwar_Regional_Rapid_Transit_System"
+   ],
+   "note": "Continues the Sarai Kale Khan–Bawal entry (no app line id to extend yet). 11 km in Haryana, 25 km in Rajasthan, 4 new stations reported but not named officially; Shahjahanpur, Neemrana, Behror from Wikipedia/older NCRTC plans (Wikipedia's 4th, 'Kotputli-Behror Border', left out as unclear). Railzi says PIB cleared it Jul 2026; Swarajya/Jagran only say it was sent for financial approval, so kept at dpr."
+  },
+  {
+   "name": "Namo Bharat Delhi–Sonipat–Panipat–Karnal",
+   "short": "",
+   "status": "approved",
+   "approval": "NCRTC board DPR Mar 2020; PIB cleared Nov 2025; Haryana Cabinet approved Karnal alignment 24 Mar 2026 (₹33,051 cr); Union Cabinet pending",
+   "opens": null,
+   "km": 136.3,
+   "extends": null,
+   "color": "#e4572e",
+   "style": "rail",
+   "stations": [
+    {
+     "en": "Sarai Kale Khan",
+     "local": "सराय काले ख़ाँ",
+     "lat": 28.58875,
+     "lon": 77.25725,
+     "approx": false,
+     "app_id": "sarai_kale_khan"
+    },
+    {
+     "en": "Indraprastha",
+     "local": "इंद्रप्रस्थ",
+     "lat": 28.61905,
+     "lon": 77.24953,
+     "approx": false,
+     "app_id": "indraprastha"
+    },
+    {
+     "en": "Kashmere Gate",
+     "local": "कश्मीरी गेट",
+     "lat": 28.66806,
+     "lon": 77.22815,
+     "approx": false,
+     "app_id": "kashmere_gate"
+    },
+    {
+     "en": "Jharoda Majra",
+     "local": "झड़ौदा माजरा",
+     "lat": 28.72496,
+     "lon": 77.21371,
+     "approx": false,
+     "app_id": "jharoda_majra"
+    },
+    {
+     "en": "Bhalswa",
+     "local": "भलस्वा",
+     "lat": 28.7455,
+     "lon": 77.15883,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Alipur",
+     "local": "अलीपुर",
+     "lat": 28.79731,
+     "lon": 77.13867,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Narela",
+     "local": "नरेला",
+     "lat": 28.83,
+     "lon": 77.104,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Kundli",
+     "local": "कुंडली",
+     "lat": 28.872,
+     "lon": 77.116,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "KMP",
+     "local": "केएमपी",
+     "lat": 28.905,
+     "lon": 77.104,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Bahalgarh Chowk",
+     "local": "बहालगढ़ चौक",
+     "lat": 28.96176,
+     "lon": 77.09233,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Murthal",
+     "local": "मुरथल",
+     "lat": 29.03961,
+     "lon": 77.08945,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Barhi",
+     "local": "बड़ी",
+     "lat": 29.095,
+     "lon": 77.047,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Gannaur",
+     "local": "गन्नौर",
+     "lat": 29.13332,
+     "lon": 77.01764,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Samalkha",
+     "local": "समालखा",
+     "lat": 29.23771,
+     "lon": 77.00938,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Panipat ISBT",
+     "local": "पानीपत आईएसबीटी",
+     "lat": 29.368,
+     "lon": 76.98,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Panipat City",
+     "local": "पानीपत सिटी",
+     "lat": 29.39786,
+     "lon": 76.96966,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Panipat Sector 18",
+     "local": "पानीपत सेक्टर 18",
+     "lat": 29.43715,
+     "lon": 76.97593,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Ganjbar–Badauli–Kohand",
+     "local": "गंजबड़–बदौली–कोहंड",
+     "lat": 29.48,
+     "lon": 76.966,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Gharaunda",
+     "local": "घरौंडा",
+     "lat": 29.53619,
+     "lon": 76.96979,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Karnal Bypass",
+     "local": "करनाल बाईपास",
+     "lat": 29.642,
+     "lon": 76.988,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Karnal Sector 7",
+     "local": "करनाल सेक्टर 7",
+     "lat": 29.68868,
+     "lon": 77.0107,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Karnal ISBT",
+     "local": "करनाल आईएसबीटी",
+     "lat": 29.702,
+     "lon": 76.992,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Delhi%E2%80%93Panipat_Regional_Rapid_Transit_System",
+    "https://railzi.com/stories/namo-bharat-rrts-future-corridors",
+    "https://economictimes.indiatimes.com/industry/transportation/railways/after-delhi-meerut-two-new-rapid-rail-routes-get-approval-check-proposed-routes-cost-and-other-details/articleshow/125271033.cms",
+    "https://www.hindustantimes.com/cities/delhi-news/ncrtc-begins-utility-shifting-for-delhi-panipat-rrts-pre-construction-on-101759447812222.html",
+    "https://news24online.com/india/namo-bharat-expansion-delhi-panipat-karnal-delhi-gurugram-behror-corridors-may-get-nod-soon-check-proposed-stations/944939/"
+   ],
+   "note": "22 stations per Wikipedia (Kashmere Gate and Panipat City underground, rest elevated). Pre-construction (utility shifting Narela–Murthal) since Oct 2025. Station list is the DPR's and may change at sanction. Haryana wants a later extension to Panchkula (no DPR)."
+  },
+  {
+   "name": "Namo Bharat Gurugram–Faridabad–Noida (Surajpur)",
+   "short": "",
+   "status": "dpr",
+   "approval": "NCRTC DPR (Dec 2025, ~₹19,390 cr); Haryana CM reviewed; DPR approved by UP–Haryana committee under Meerut Divisional Commissioner, Aug 2026",
+   "opens": null,
+   "km": 64.0,
+   "extends": null,
+   "color": "#e4572e",
+   "style": "rail",
+   "stations": [
+    {
+     "en": "IFFCO Chowk",
+     "local": "इफ्को चौक",
+     "lat": 28.47233,
+     "lon": 77.07242,
+     "approx": false,
+     "app_id": "iffco_chowk"
+    },
+    {
+     "en": "Sector 61",
+     "local": "सेक्टर 61",
+     "lat": 28.411,
+     "lon": 77.0964,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Gwal Pahari (Sector 58 Chowk)",
+     "local": "ग्वाल पहाड़ी (सेक्टर 58 चौक)",
+     "lat": 28.43263,
+     "lon": 77.14806,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Sainik Colony",
+     "local": "सैनिक कॉलोनी",
+     "lat": 28.432,
+     "lon": 77.296,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Bata Chowk",
+     "local": "बाटा चौक",
+     "lat": 28.38595,
+     "lon": 77.31344,
+     "approx": false,
+     "app_id": "bata_chowk"
+    },
+    {
+     "en": "Sector 87–88",
+     "local": "सेक्टर 87–88",
+     "lat": 28.413,
+     "lon": 77.347,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Noida Sector 142/168",
+     "local": "नोएडा सेक्टर 142/168",
+     "lat": 28.496,
+     "lon": 77.411,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Surajpur",
+     "local": "सूरजपुर",
+     "lat": 28.51065,
+     "lon": 77.47861,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://news24online.com/india/namo-bharat-train-expansion-in-delhi-ncr-dpr-approved-for-64-km-noida-international-airport-to-gurugram-corridor-check-proposed-route-and-key-details/897904/",
+    "https://www.india.com/news/india/gurugram-noida-faridabad-namo-bharat-plans-ready-stations-routes-metro-dmrc-delhi-ncr-8460285/",
+    "https://www.business-standard.com/india-news/namo-bharat-rrts-project-gurugram-faridabad-noida-corridor-dpr-125120800596_1.html",
+    "https://www.tribuneindia.com/news/haryana/15000-crore-rrts-to-link-gurugram-faridabad-with-noida-greater-noida",
+    "https://railzi.com/stories/namo-bharat-rrts-future-corridors",
+    "https://gurgaonmetrorail.com/gurugram-faridabad-noida-namo-bharat-rrts-route-stations/"
+   ],
+   "note": "7 Namo Bharat stations plus the IFFCO Chowk interchange with the Delhi–Bawal line; reaches Noida airport via the Ghaziabad–Jewar line at Surajpur. Also 15 metro-type stations on the same corridor (not listed). Station order inferred from geography; ~51 km Haryana, 13 km UP. Needs UP, Haryana and Centre approval."
+  },
+  {
+   "name": "Namo Bharat Ghaziabad–Jewar (Noida International Airport)",
+   "short": "",
+   "status": "approved",
+   "approval": "UP Cabinet approved the DPR (~₹20,640 cr) 22 May 2026; with MoHUA for Central clearance",
+   "opens": null,
+   "km": 72.44,
+   "extends": null,
+   "color": "#e4572e",
+   "style": "rail",
+   "stations": [
+    {
+     "en": "Ghaziabad",
+     "local": "ग़ाज़ियाबाद",
+     "lat": 28.67255,
+     "lon": 77.41373,
+     "approx": false,
+     "app_id": "shaheed_sthal"
+    },
+    {
+     "en": "Ghaziabad South",
+     "local": "ग़ाज़ियाबाद दक्षिण",
+     "lat": 28.64,
+     "lon": 77.425,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Greater Noida West Sector 4",
+     "local": "ग्रेटर नोएडा वेस्ट सेक्टर 4",
+     "lat": 28.60567,
+     "lon": 77.42963,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Greater Noida West Sector 2",
+     "local": "ग्रेटर नोएडा वेस्ट सेक्टर 2",
+     "lat": 28.59121,
+     "lon": 77.45978,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Knowledge Park V",
+     "local": "नॉलेज पार्क V",
+     "lat": 28.556,
+     "lon": 77.476,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Surajpur",
+     "local": "सूरजपुर",
+     "lat": 28.51065,
+     "lon": 77.47861,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Pari Chowk",
+     "local": "परी चौक",
+     "lat": 28.46341,
+     "lon": 77.50834,
+     "approx": true,
+     "app_id": "pari_chowk"
+    },
+    {
+     "en": "Ecotech VI",
+     "local": "इकोटेक VI",
+     "lat": 28.45,
+     "lon": 77.54,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Dankaur",
+     "local": "दनकौर",
+     "lat": 28.34957,
+     "lon": 77.55404,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "YEIDA North (Sector 18)",
+     "local": "यीडा नॉर्थ (सेक्टर 18)",
+     "lat": 28.3,
+     "lon": 77.57,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "YEIDA Central (Sector 21)",
+     "local": "यीडा सेंट्रल (सेक्टर 21)",
+     "lat": 28.26,
+     "lon": 77.58,
+     "approx": true,
+     "app_id": null
+    },
+    {
+     "en": "Noida International Airport (Jewar)",
+     "local": "नोएडा अंतरराष्ट्रीय हवाई अड्डा (जेवर)",
+     "lat": 28.17169,
+     "lon": 77.60894,
+     "approx": true,
+     "app_id": null
+    }
+   ],
+   "sources": [
+    "https://metrorailnews.in/ghaziabad-jewar-rrts-corridor-moves-into-dpr-stage/",
+    "https://www.businesstoday.in/latest/trends/story/namo-bharat-rrts-travel-time-between-ghaziabad-to-noida-airport-may-go-down-to-40-minutes-details-here-543321-2026-07-16",
+    "https://theprint.in/india/ncrtc-submits-dprs-for-4-new-namo-bharat-corridors-in-delhi-ncr-rajya-sabha-informed/2998283/",
+    "https://www.businesstoday.in/amp/industry/infra/story/delhi-jewar-rrts-corridor-gets-up-cabinet-nod-travel-time-to-jewar-airport-may-drop-to-21-minutes-532892-2026-05-22",
+    "https://railzi.com/stories/namo-bharat-rrts-future-corridors",
+    "https://www.businesstoday.in/industry/infra/story/delhi-jewar-rrts-corridor-gets-up-cabinet-nod-travel-time-to-jewar-airport-may-drop-to-21-minutes-532892-2026-05-22"
+   ],
+   "note": "Starts at the Delhi–Meerut line's Ghaziabad station (app: shaheed_sthal). 12 stations per Metro Rail News (Jul 2026); News24 gives a different 10/11-station list (GN Sector 2, GN Sector 12, Surajpur, Alpha 1, Ecotech 6, Dankaur, YEIDA 18, YEIDA 21, airport), so count is disputed. Business Today (May 2026) reports UP cabinet cleared a 'Delhi–Jewar' RRTS DPR; not clearly this corridor, so kept at dpr. Interchange with Gurugram–Faridabad–Noida line at Surajpur."
+  }
+ ],
+ "notes": "Status key: sanctioned = Union Cabinet sanction; approved = state cabinet/PIB approval, Centre pending; dpr = DPR prepared/approved by a committee; proposed = otherwise. As of 7 Dec 2026 no new Namo Bharat corridor has Union Cabinet sanction; Delhi–Bawal and Delhi–Karnal (PIB Nov 2025, ~₹65,000 cr together) await it (NCRTC said 'soon', Oct 2026). Coordinates: stations shared with the app use app coordinates; all others are geocoded places (Nominatim/Photon) or estimates near the named chowk/town on the likely alignment, marked approx true - none of the planned stations is mapped in OSM/Wikipedia with a position. Left out (no DPR or approval): Meerut–Muzaffarnagar–Haridwar extension of Delhi–Meerut (Uttarakhand proposal, nodal officers June 2026, no route/DPR); nothing formally approved beyond Modipuram; Jangpura already in the app. SNB–Alwar (Khairthal, Alwar) and SNB–Sotanala are later phases of the Delhi–Alwar plan with no current DPR/approval. Phase-II NCR corridors Delhi–Faridabad–Ballabgarh–Palwal, Ghaziabad–Khurja, Delhi–Bahadurgarh–Rohtak, Ghaziabad–Hapur, Delhi–Shahdara–Baraut: indicative only, no DPR. Delhi–Karnal extension to Panchkula: Haryana request only. Colours are placeholders. Also left out: the Knowledge Park II–Noida International Airport metro (35.64 km; YEIDA approved its DPR Aug 2022, awaiting the UP government; stations not published) and the Knowledge Park II–New Delhi metro (DMRC DPR, 36.36 km)."
+}

@@ -1,0 +1,35 @@
+{
+ "cochin_university": [
+  {
+   "alias": "Cochin University of Science and Technology",
+   "kind": "official",
+   "source": "https://en.wikipedia.org/wiki/Cochin_University_metro_station"
+  }
+ ],
+ "ernakulam_south": [
+  {
+   "alias": "South Railway Station",
+   "kind": "nickname",
+   "source": "local usage"
+  }
+ ],
+ "town_hall": [
+  {
+   "alias": "Ernakulam North",
+   "kind": "landmark",
+   "source": "https://en.wikipedia.org/wiki/List_of_Kochi_Metro_stations"
+  },
+  {
+   "alias": "Ernakulam Town",
+   "kind": "landmark",
+   "source": "https://en.wikipedia.org/wiki/List_of_Kochi_Metro_stations"
+  }
+ ],
+ "vyttila": [
+  {
+   "alias": "Vytilla",
+   "kind": "nickname",
+   "source": "local usage"
+  }
+ ]
+}

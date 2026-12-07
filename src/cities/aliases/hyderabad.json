@@ -1,0 +1,110 @@
+{
+ "balanagar": [
+  {
+   "alias": "Dr. B. R. Ambedkar Balanagar",
+   "kind": "official",
+   "source": "https://en.wikipedia.org/wiki/Dr._B._R._Ambedkar_Balanagar_metro_station"
+  }
+ ],
+ "begumpet": [
+  {
+   "alias": "SBI Begumpet",
+   "kind": "official",
+   "source": "https://en.wikipedia.org/wiki/Begumpet_metro_station"
+  }
+ ],
+ "bharat_nagar": [
+  {
+   "alias": "Indian Oil Bharat Nagar",
+   "kind": "official",
+   "source": "https://en.wikipedia.org/wiki/Bharat_Nagar_metro_station"
+  }
+ ],
+ "hitec_city": [
+  {
+   "alias": "Hitech City",
+   "kind": "spelling",
+   "source": "https://www.thehansindia.com/telangana/governor-flags-off-metro-train-services-on-ameerpet-hitech-city-stretch-513732"
+  },
+  {
+   "alias": "SBI HITEC City",
+   "kind": "official",
+   "source": "https://en.wikipedia.org/wiki/HITEC_City_metro_station"
+  }
+ ],
+ "jubilee_hills_check_post": [
+  {
+   "alias": "Apollo Hospitals Jubilee Hills Check Post",
+   "kind": "official",
+   "source": "https://en.wikipedia.org/wiki/Jubilee_Hills_Check_Post_metro_station"
+  }
+ ],
+ "khairatabad": [
+  {
+   "alias": "Khairtabad",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/Khairatabad_metro_station"
+  }
+ ],
+ "lakdi_ka_pul": [
+  {
+   "alias": "NMDC Lakdi-ka-pul",
+   "kind": "official",
+   "source": "https://en.wikipedia.org/wiki/Lakdi-ka-pul_metro_station"
+  }
+ ],
+ "lb_nagar": [
+  {
+   "alias": "Vasavi LB Nagar",
+   "kind": "official",
+   "source": "https://en.wikipedia.org/wiki/LB_Nagar_metro_station"
+  }
+ ],
+ "madhura_nagar": [
+  {
+   "alias": "Taruni Madhura Nagar",
+   "kind": "official",
+   "source": "https://en.wikipedia.org/wiki/List_of_Hyderabad_Metro_stations"
+  }
+ ],
+ "moosapet": [
+  {
+   "alias": "Freedom Oil Moosapet",
+   "kind": "official",
+   "source": "https://en.wikipedia.org/wiki/Moosapet_metro_station"
+  }
+ ],
+ "prakash_nagar": [
+  {
+   "alias": "Invesco Prakash Nagar",
+   "kind": "official",
+   "source": "https://en.wikipedia.org/wiki/Prakash_Nagar_metro_station"
+  }
+ ],
+ "raidurg": [
+  {
+   "alias": "Raidurgam",
+   "kind": "nickname",
+   "source": "local usage"
+  },
+  {
+   "alias": "Synchrony Raidurg",
+   "kind": "official",
+   "source": "https://en.wikipedia.org/wiki/Raidurg_metro_station"
+  }
+ ],
+ "secunderabad_east": [
+  {
+   "alias": "Secunderabad",
+   "kind": "nickname",
+   "source": "local usage"
+  }
+ ],
+ "sultan_bazar": [
+  {
+   "alias": "Sultan Bazaar",
+   "kind": "spelling",
+   "source": "https://en.wikipedia.org/wiki/List_of_Hyderabad_Metro_stations"
+  }
+ ]
+}

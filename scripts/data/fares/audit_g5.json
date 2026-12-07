@@ -1,0 +1,6553 @@
+{
+ "delhi": {
+  "operator": "DMRC",
+  "source": "https://backend.delhimetrorail.com/api/v2/en/station_route/{FROM}/{TO}/least-distance/{YYYY-MM-DD HH:MM:SS.ffffff} (journey planner behind delhimetrorail.com); slabs per DMRC fare table effective 25 Aug 2025 (g1 audit)",
+  "asOf": "2026-12-07",
+  "method": "GET the planner API for every pair of the 238 main-network stations (28,203 pairs, Tuesday 2026-12-08 12:00; browser User-Agent + DMRC Origin/Referer needed for Cloudflare). Sunday 2026-12-13 checked on 65 samples: exactly one slab lower. scripts/delhi_fares.py -> src/cities/delhi.fares.ts (DELHI_PAIRS, DELHI_PAIRS_SUNDAY, RAPID_PAIRS); raw answers cached in scripts/data/fares/dmrc.json",
+  "slabsOfficial": {
+   "mode": "distance (DMRC shortest-route km)",
+   "slabs": [
+    {
+     "upTo": 2,
+     "fare": 11
+    },
+    {
+     "upTo": 5,
+     "fare": 21
+    },
+    {
+     "upTo": 12,
+     "fare": 32
+    },
+    {
+     "upTo": 21,
+     "fare": 43
+    },
+    {
+     "upTo": 32,
+     "fare": 54
+    },
+    {
+     "upTo": 999,
+     "fare": 64
+    }
+   ],
+   "sunday": [
+    {
+     "upTo": 2,
+     "fare": 11
+    },
+    {
+     "upTo": 5,
+     "fare": 11
+    },
+    {
+     "upTo": 12,
+     "fare": 21
+    },
+    {
+     "upTo": 21,
+     "fare": 32
+    },
+    {
+     "upTo": 32,
+     "fare": 43
+    },
+    {
+     "upTo": 999,
+     "fare": 54
+    }
+   ],
+   "holidays": [
+    "01-26",
+    "08-15",
+    "10-02"
+   ]
+  },
+  "cardDiscount": 0.1,
+  "cardNote": "plus a further 10% off-peak (entry before 08:00, 12:00-17:00, after 21:00, Mon-Sat; g1 audit) — not modelled",
+  "samples": [
+   {
+    "from": "rk_puram",
+    "to": "jagatpur",
+    "official": 54,
+    "app": 64,
+    "officialSunday": 43,
+    "appSunday": 54,
+    "appKm": 33.19,
+    "appLines": "magenta+yellow+pink",
+    "dmrcLines": [
+     "Magenta Line",
+     "Yellow Line",
+     "Pink Line"
+    ]
+   },
+   {
+    "from": "shivaji_park",
+    "to": "khajuri_khas",
+    "official": 43,
+    "app": 43,
+    "officialSunday": 32,
+    "appSunday": 32,
+    "appKm": 19.18,
+    "appLines": "green+pink",
+    "dmrcLines": [
+     "Green Line",
+     "Pink Line"
+    ]
+   },
+   {
+    "from": "tilak_nagar",
+    "to": "sarojini_nagar",
+    "official": 43,
+    "app": 43,
+    "officialSunday": 32,
+    "appSunday": 32,
+    "appKm": 17.3,
+    "appLines": "blue+pink",
+    "dmrcLines": [
+     "Blue Line",
+     "Pink Line"
+    ]
+   },
+   {
+    "from": "welcome",
+    "to": "shivaji_park",
+    "official": 43,
+    "app": 43,
+    "officialSunday": 32,
+    "appSunday": 32,
+    "appKm": 16.25,
+    "appLines": "red+green",
+    "dmrcLines": [
+     "Red Line",
+     "Green Line"
+    ]
+   },
+   {
+    "from": "ramesh_nagar",
+    "to": "noida_electronic_city",
+    "official": 64,
+    "app": 64,
+    "officialSunday": 54,
+    "appSunday": 54,
+    "appKm": 37.55,
+    "appLines": "blue",
+    "dmrcLines": [
+     "Blue Line"
+    ]
+   },
+   {
+    "from": "ashram",
+    "to": "welcome",
+    "official": 43,
+    "app": 43,
+    "officialSunday": 32,
+    "appSunday": 32,
+    "appKm": 18.49,
+    "appLines": "pink",
+    "dmrcLines": [
+     "Pink Line",
+     "Blue Line",
+     "Blue Line",
+     "Pink Line"
+    ]
+   },
+   {
+    "from": "mundka",
+    "to": "supreme_court",
+    "official": 54,
+    "app": 54,
+    "officialSunday": 43,
+    "appSunday": 43,
+    "appKm": 27.32,
+    "appLines": "green+green_branch+blue",
+    "dmrcLines": [
+     "Green Line",
+     "Blue Line"
+    ]
+   },
+   {
+    "from": "ito",
+    "to": "ramesh_nagar",
+    "official": 43,
+    "app": 43,
+    "officialSunday": 32,
+    "appSunday": 32,
+    "appKm": 13.34,
+    "appLines": "violet+blue",
+    "dmrcLines": [
+     "Violet Line",
+     "Blue Line"
+    ]
+   },
+   {
+    "from": "bata_chowk",
+    "to": "noida_sector_59",
+    "official": 64,
+    "app": 64,
+    "officialSunday": 54,
+    "appSunday": 54,
+    "appKm": 41.78,
+    "appLines": "violet+magenta+blue",
+    "dmrcLines": [
+     "Violet Line",
+     "Magenta Line",
+     "Blue Line"
+    ]
+   },
+   {
+    "from": "dwarka_sector_8",
+    "to": "delhi_cantt",
+    "official": 65,
+    "app": 86,
+    "officialSunday": 65,
+    "appSunday": 76,
+    "appKm": 19.04,
+    "appLines": "blue+airport+pink",
+    "dmrcLines": [
+     "Blue Line",
+     "Orange Line",
+     "FOB",
+     "Pink Line"
+    ]
+   },
+   {
+    "from": "krishna_nagar",
+    "to": "munirka",
+    "official": 54,
+    "app": 54,
+    "officialSunday": 43,
+    "appSunday": 43,
+    "appKm": 29.8,
+    "appLines": "pink+yellow+magenta",
+    "dmrcLines": [
+     "Pink Line",
+     "Blue Line",
+     "Violet Line",
+     "Yellow Line",
+     "Magenta Line"
+    ]
+   },
+   {
+    "from": "mayur_vihar_ext",
+    "to": "ito",
+    "official": 32,
+    "app": 32,
+    "officialSunday": 21,
+    "appSunday": 21,
+    "appKm": 9.63,
+    "appLines": "blue+violet",
+    "dmrcLines": [
+     "Blue Line",
+     "Violet Line"
+    ]
+   },
+   {
+    "from": "lajpat_nagar",
+    "to": "haiderpur_village",
+    "official": 54,
+    "app": 54,
+    "officialSunday": 43,
+    "appSunday": 43,
+    "appKm": 27.06,
+    "appLines": "violet+yellow+magenta",
+    "dmrcLines": [
+     "Violet Line",
+     "Yellow Line",
+     "Magenta (Ext.)"
+    ]
+   },
+   {
+    "from": "dashrath_puri",
+    "to": "pandit_shree_ram_sharma",
+    "official": 54,
+    "app": 64,
+    "officialSunday": 43,
+    "appSunday": 54,
+    "appKm": 33.23,
+    "appLines": "magenta+blue+pink+green",
+    "dmrcLines": [
+     "Magenta Line",
+     "Blue Line",
+     "Pink Line",
+     "Green Line"
+    ]
+   },
+   {
+    "from": "ito",
+    "to": "anand_vihar",
+    "official": 32,
+    "app": 32,
+    "officialSunday": 21,
+    "appSunday": 21,
+    "appKm": 11.12,
+    "appLines": "violet+blue+blue_branch",
+    "dmrcLines": [
+     "Violet Line",
+     "Blue Line"
+    ]
+   },
+   {
+    "from": "shastri_park",
+    "to": "haiderpur_badli_mor",
+    "official": 43,
+    "app": 43,
+    "officialSunday": 32,
+    "appSunday": 32,
+    "appKm": 14.84,
+    "appLines": "red+yellow",
+    "dmrcLines": [
+     "Red Line",
+     "Yellow Line"
+    ]
+   },
+   {
+    "from": "majlis_park",
+    "to": "jangpura",
+    "official": 43,
+    "app": 54,
+    "officialSunday": 32,
+    "appSunday": 43,
+    "appKm": 22.04,
+    "appLines": "pink+yellow+violet",
+    "dmrcLines": [
+     "Pink Line",
+     "Yellow Line",
+     "Violet Line"
+    ]
+   },
+   {
+    "from": "esi_basai_darapur",
+    "to": "shaheed_sthal",
+    "official": 54,
+    "app": 64,
+    "officialSunday": 43,
+    "appSunday": 54,
+    "appKm": 32.78,
+    "appLines": "pink+green+red",
+    "dmrcLines": [
+     "Pink Line",
+     "Green Line",
+     "Red Line"
+    ]
+   },
+   {
+    "from": "mayur_vihar_ext",
+    "to": "sukhdev_vihar",
+    "official": 43,
+    "app": 43,
+    "officialSunday": 32,
+    "appSunday": 32,
+    "appKm": 14.99,
+    "appLines": "blue+magenta",
+    "dmrcLines": [
+     "Blue Line",
+     "Magenta Line"
+    ]
+   },
+   {
+    "from": "laxmi_nagar",
+    "to": "dwarka_sector_8",
+    "official": 107,
+    "app": 107,
+    "officialSunday": 96,
+    "appSunday": 96,
+    "appKm": 33.93,
+    "appLines": "blue_branch+blue+yellow+airport+blue",
+    "dmrcLines": [
+     "Blue Line",
+     "Yellow Line",
+     "Orange Line",
+     "Blue Line"
+    ]
+   },
+   {
+    "from": "subhash_nagar",
+    "to": "tis_hazari",
+    "official": 43,
+    "app": 43,
+    "officialSunday": 32,
+    "appSunday": 32,
+    "appKm": 14.9,
+    "appLines": "blue+green_branch+green+red",
+    "dmrcLines": [
+     "Blue Line",
+     "Pink Line",
+     "Green Line",
+     "Red Line"
+    ]
+   },
+   {
+    "from": "burari",
+    "to": "dwarka_sector_10",
+    "official": 128,
+    "app": 64,
+    "officialSunday": 107,
+    "appSunday": 54,
+    "appKm": 32.19,
+    "appLines": "pink+blue",
+    "dmrcLines": [
+     "Pink Line",
+     "Yellow Line",
+     "Orange Line",
+     "Blue Line"
+    ]
+   },
+   {
+    "from": "qutab_minar",
+    "to": "mewala_maharajpur",
+    "official": 54,
+    "app": 54,
+    "officialSunday": 43,
+    "appSunday": 43,
+    "appKm": 26.42,
+    "appLines": "yellow+magenta+violet",
+    "dmrcLines": [
+     "Yellow Line",
+     "Magenta Line",
+     "Violet Line"
+    ]
+   },
+   {
+    "from": "dilshad_garden",
+    "to": "rohini_west",
+    "official": 54,
+    "app": 54,
+    "officialSunday": 43,
+    "appSunday": 43,
+    "appKm": 25.04,
+    "appLines": "red",
+    "dmrcLines": [
+     "Red Line"
+    ]
+   },
+   {
+    "from": "adarsh_nagar",
+    "to": "millennium_city_centre",
+    "official": 64,
+    "app": 64,
+    "officialSunday": 54,
+    "appSunday": 54,
+    "appKm": 45.91,
+    "appLines": "yellow",
+    "dmrcLines": [
+     "Yellow Line"
+    ]
+   },
+   {
+    "from": "aiims",
+    "to": "guru_dronacharya",
+    "official": 43,
+    "app": 43,
+    "officialSunday": 32,
+    "appSunday": 32,
+    "appKm": 18.14,
+    "appLines": "yellow",
+    "dmrcLines": [
+     "Yellow Line"
+    ]
+   },
+   {
+    "from": "supreme_court",
+    "to": "haiderpur_badli_mor",
+    "official": 43,
+    "app": 43,
+    "officialSunday": 32,
+    "appSunday": 32,
+    "appKm": 19.51,
+    "appLines": "blue+violet+yellow",
+    "dmrcLines": [
+     "Blue Line",
+     "Violet Line",
+     "Yellow Line"
+    ]
+   },
+   {
+    "from": "dwarka",
+    "to": "millennium_city_centre",
+    "official": 64,
+    "app": 64,
+    "officialSunday": 54,
+    "appSunday": 54,
+    "appKm": 47.13,
+    "appLines": "blue+magenta+yellow",
+    "dmrcLines": [
+     "Blue Line",
+     "Magenta Line",
+     "Yellow Line"
+    ]
+   },
+   {
+    "from": "dwarka",
+    "to": "jasola_apollo",
+    "official": 64,
+    "app": 64,
+    "officialSunday": 54,
+    "appSunday": 54,
+    "appKm": 36.42,
+    "appLines": "blue+magenta+violet",
+    "dmrcLines": [
+     "Blue Line",
+     "Magenta Line",
+     "Violet Line"
+    ]
+   },
+   {
+    "from": "jor_bagh",
+    "to": "govind_puri",
+    "official": 32,
+    "app": 32,
+    "officialSunday": 21,
+    "appSunday": 21,
+    "appKm": 9.97,
+    "appLines": "yellow+pink+violet",
+    "dmrcLines": [
+     "Yellow Line",
+     "Pink Line",
+     "Violet Line"
+    ]
+   },
+   {
+    "from": "noida_sector_18",
+    "to": "mundka_industrial_area",
+    "official": 64,
+    "app": 64,
+    "officialSunday": 54,
+    "appSunday": 54,
+    "appKm": 41.23,
+    "appLines": "blue+green_branch+green",
+    "dmrcLines": [
+     "Blue Line",
+     "Green Line"
+    ]
+   },
+   {
+    "from": "sarai",
+    "to": "raj_bagh",
+    "official": 64,
+    "app": 64,
+    "officialSunday": 54,
+    "appSunday": 54,
+    "appKm": 44.23,
+    "appLines": "violet+red",
+    "dmrcLines": [
+     "Violet Line",
+     "Yellow Line",
+     "Red Line"
+    ]
+   },
+   {
+    "from": "green_park",
+    "to": "esi_basai_darapur",
+    "official": 43,
+    "app": 43,
+    "officialSunday": 32,
+    "appSunday": 32,
+    "appKm": 18.11,
+    "appLines": "yellow+pink",
+    "dmrcLines": [
+     "Yellow Line",
+     "Pink Line"
+    ]
+   },
+   {
+    "from": "sarojini_nagar",
+    "to": "govind_puri",
+    "official": 32,
+    "app": 32,
+    "officialSunday": 21,
+    "appSunday": 21,
+    "appKm": 9.5,
+    "appLines": "pink+violet",
+    "dmrcLines": [
+     "Pink Line",
+     "Violet Line"
+    ]
+   },
+   {
+    "from": "noida_sector_34",
+    "to": "lal_qila",
+    "official": 54,
+    "app": 54,
+    "officialSunday": 43,
+    "appSunday": 43,
+    "appKm": 23.04,
+    "appLines": "blue+violet",
+    "dmrcLines": [
+     "Blue Line",
+     "Violet Line"
+    ]
+   },
+   {
+    "from": "jharoda_majra",
+    "to": "arthala",
+    "official": 54,
+    "app": 54,
+    "officialSunday": 43,
+    "appSunday": 43,
+    "appKm": 24.71,
+    "appLines": "pink+red",
+    "dmrcLines": [
+     "Pink Line",
+     "Red Line"
+    ]
+   },
+   {
+    "from": "khan_market",
+    "to": "malviya_nagar",
+    "official": 43,
+    "app": 43,
+    "officialSunday": 32,
+    "appSunday": 32,
+    "appKm": 13.42,
+    "appLines": "violet+yellow",
+    "dmrcLines": [
+     "Violet Line",
+     "Yellow Line"
+    ]
+   },
+   {
+    "from": "dwarka",
+    "to": "dwarka_sector_12",
+    "official": 21,
+    "app": 21,
+    "officialSunday": 11,
+    "appSunday": 11,
+    "appKm": 3.72,
+    "appLines": "blue",
+    "dmrcLines": [
+     "Blue Line"
+    ]
+   },
+   {
+    "from": "jama_masjid",
+    "to": "bhikaji_cama_place",
+    "official": 43,
+    "app": 43,
+    "officialSunday": 32,
+    "appSunday": 32,
+    "appKm": 14.31,
+    "appLines": "violet+yellow+pink",
+    "dmrcLines": [
+     "Violet Line",
+     "Yellow Line",
+     "Pink Line"
+    ]
+   },
+   {
+    "from": "kanhaiya_nagar",
+    "to": "jhilmil",
+    "official": 43,
+    "app": 43,
+    "officialSunday": 32,
+    "appSunday": 32,
+    "appKm": 17.05,
+    "appLines": "red",
+    "dmrcLines": [
+     "Red Line"
+    ]
+   },
+   {
+    "from": "uttam_nagar_west",
+    "to": "preet_vihar",
+    "official": 54,
+    "app": 54,
+    "officialSunday": 43,
+    "appSunday": 43,
+    "appKm": 29.43,
+    "appLines": "blue+blue_branch",
+    "dmrcLines": [
+     "Blue Line"
+    ]
+   },
+   {
+    "from": "patel_nagar",
+    "to": "adarsh_nagar",
+    "official": 43,
+    "app": 43,
+    "officialSunday": 32,
+    "appSunday": 32,
+    "appKm": 17.23,
+    "appLines": "blue+pink+yellow",
+    "dmrcLines": [
+     "Blue Line",
+     "Green Line",
+     "Green Line",
+     "Red Line",
+     "Pink Line",
+     "Yellow Line"
+    ]
+   },
+   {
+    "from": "uttari_pitampura",
+    "to": "sarai",
+    "official": 64,
+    "app": 64,
+    "officialSunday": 54,
+    "appSunday": 54,
+    "appKm": 43.85,
+    "appLines": "magenta+yellow+violet",
+    "dmrcLines": [
+     "Magenta (Ext.)",
+     "Red Line",
+     "Pink Line",
+     "Violet Line"
+    ]
+   },
+   {
+    "from": "shahdara",
+    "to": "karkarduma_court",
+    "official": 21,
+    "app": 21,
+    "officialSunday": 11,
+    "appSunday": 11,
+    "appKm": 4.44,
+    "appLines": "red+pink",
+    "dmrcLines": [
+     "Red Line",
+     "Pink Line"
+    ]
+   },
+   {
+    "from": "bhikaji_cama_place",
+    "to": "johri_enclave",
+    "official": 54,
+    "app": 54,
+    "officialSunday": 43,
+    "appSunday": 43,
+    "appKm": 25.58,
+    "appLines": "pink+yellow+red+pink+pink_branch",
+    "dmrcLines": [
+     "Pink Line",
+     "Yellow Line",
+     "Red Line",
+     "Pink Line",
+     "Pink (Ext.)"
+    ]
+   },
+   {
+    "from": "rajiv_chowk",
+    "to": "millennium_city_centre",
+    "official": 54,
+    "app": 54,
+    "officialSunday": 43,
+    "appSunday": 43,
+    "appKm": 31.9,
+    "appLines": "yellow",
+    "dmrcLines": [
+     "Yellow Line"
+    ]
+   },
+   {
+    "from": "rajiv_chowk",
+    "to": "new_delhi",
+    "official": 11,
+    "app": 11,
+    "officialSunday": 11,
+    "appSunday": 11,
+    "appKm": 1.42,
+    "appLines": "yellow",
+    "dmrcLines": [
+     "Yellow Line"
+    ]
+   },
+   {
+    "from": "kashmere_gate",
+    "to": "noida_electronic_city",
+    "official": 54,
+    "app": 54,
+    "officialSunday": 43,
+    "appSunday": 43,
+    "appKm": 31.2,
+    "appLines": "violet+blue",
+    "dmrcLines": [
+     "Violet Line",
+     "Blue Line"
+    ]
+   },
+   {
+    "from": "rithala",
+    "to": "shaheed_sthal",
+    "official": 64,
+    "app": 64,
+    "officialSunday": 54,
+    "appSunday": 54,
+    "appKm": 36.63,
+    "appLines": "red",
+    "dmrcLines": [
+     "Red Line"
+    ]
+   },
+   {
+    "from": "samaypur_badli",
+    "to": "millennium_city_centre",
+    "official": 64,
+    "app": 64,
+    "officialSunday": 54,
+    "appSunday": 54,
+    "appKm": 51.17,
+    "appLines": "yellow",
+    "dmrcLines": [
+     "Yellow Line"
+    ]
+   },
+   {
+    "from": "dwarka_sector_21",
+    "to": "vaishali",
+    "official": 107,
+    "app": 107,
+    "officialSunday": 96,
+    "appSunday": 96,
+    "appKm": 39.64,
+    "appLines": "airport+yellow+blue+blue_branch",
+    "dmrcLines": [
+     "Orange Line",
+     "Yellow Line",
+     "Blue Line"
+    ]
+   },
+   {
+    "from": "majlis_park",
+    "to": "shiv_vihar",
+    "official": 43,
+    "app": 43,
+    "officialSunday": 32,
+    "appSunday": 32,
+    "appKm": 17.11,
+    "appLines": "pink+pink_branch",
+    "dmrcLines": [
+     "Pink Line",
+     "Pink (Ext.)"
+    ]
+   },
+   {
+    "from": "sikandarpur",
+    "to": "sector_55_56",
+    "official": 31,
+    "app": 20,
+    "officialSunday": 31,
+    "appSunday": 20,
+    "appKm": 7.38,
+    "appLines": "rapid",
+    "dmrcLines": [
+     "RMGL"
+    ]
+   },
+   {
+    "from": "dlf_phase_1",
+    "to": "sector_55_56",
+    "official": 20,
+    "app": 20,
+    "officialSunday": 20,
+    "appSunday": 20,
+    "appKm": 6.15,
+    "appLines": "rapid",
+    "dmrcLines": [
+     "RMGL"
+    ]
+   },
+   {
+    "from": "sikandarpur",
+    "to": "cyber_city",
+    "official": 31,
+    "app": 20,
+    "officialSunday": 31,
+    "appSunday": 20,
+    "appKm": 2.32,
+    "appLines": "rapid+rapid_loop",
+    "dmrcLines": [
+     "RMGL"
+    ]
+   },
+   {
+    "from": "cyber_city",
+    "to": "sector_55_56",
+    "official": 35,
+    "app": 20,
+    "officialSunday": 35,
+    "appSunday": 20,
+    "appKm": 10.5,
+    "appLines": "rapid_loop+rapid_back+rapid",
+    "dmrcLines": [
+     "RMGL"
+    ]
+   },
+   {
+    "from": "rajiv_chowk",
+    "to": "sector_55_56",
+    "official": 74,
+    "app": 74,
+    "officialSunday": 63,
+    "appSunday": 63,
+    "appKm": 34.99,
+    "appLines": "yellow+rapid",
+    "dmrcLines": [
+     "Yellow Line",
+     "RMGL"
+    ]
+   },
+   {
+    "from": "hauz_khas",
+    "to": "dlf_phase_2",
+    "official": 63,
+    "app": 63,
+    "officialSunday": 52,
+    "appSunday": 52,
+    "appKm": 17.06,
+    "appLines": "yellow+rapid",
+    "dmrcLines": [
+     "Yellow Line",
+     "RMGL"
+    ]
+   },
+   {
+    "from": "new_delhi",
+    "to": "igi_airport",
+    "official": 64,
+    "app": 64,
+    "officialSunday": 64,
+    "appSunday": 64,
+    "appKm": 20.25,
+    "appLines": "airport",
+    "dmrcLines": [
+     "Orange Line"
+    ]
+   },
+   {
+    "from": "new_delhi",
+    "to": "dwarka_sector_21",
+    "official": 64,
+    "app": 64,
+    "officialSunday": 64,
+    "appSunday": 64,
+    "appKm": 23.38,
+    "appLines": "airport",
+    "dmrcLines": [
+     "Orange Line"
+    ]
+   },
+   {
+    "from": "rajiv_chowk",
+    "to": "igi_airport",
+    "official": 75,
+    "app": 75,
+    "officialSunday": 75,
+    "appSunday": 75,
+    "appKm": 21.67,
+    "appLines": "yellow+airport",
+    "dmrcLines": [
+     "Yellow Line",
+     "Orange Line"
+    ]
+   },
+   {
+    "from": "janakpuri_west",
+    "to": "botanical_garden",
+    "official": 54,
+    "app": 64,
+    "officialSunday": 43,
+    "appSunday": 54,
+    "appKm": 33.7,
+    "appLines": "blue",
+    "dmrcLines": [
+     "Blue Line"
+    ]
+   },
+   {
+    "from": "botanical_garden",
+    "to": "noida_sector_52",
+    "official": 21,
+    "app": 32,
+    "officialSunday": 11,
+    "appSunday": 21,
+    "appKm": 5.2,
+    "appLines": "blue",
+    "dmrcLines": [
+     "Blue Line"
+    ]
+   },
+   {
+    "from": "dilshad_garden",
+    "to": "inderlok",
+    "official": 43,
+    "app": 43,
+    "officialSunday": 32,
+    "appSunday": 32,
+    "appKm": 16.69,
+    "appLines": "red",
+    "dmrcLines": [
+     "Red Line"
+    ]
+   },
+   {
+    "from": "kirti_nagar",
+    "to": "mundka",
+    "official": 43,
+    "app": 43,
+    "officialSunday": 32,
+    "appSunday": 32,
+    "appKm": 16.19,
+    "appLines": "green_branch+green",
+    "dmrcLines": [
+     "Green Line"
+    ]
+   }
+  ],
+  "fullComparison": {
+   "pairsCompared": 27635,
+   "mismatches": 6031,
+   "appOneSlabHigh": 3809,
+   "appSlabLow": 40,
+   "appRoutesViaOtherOperator": 2182,
+   "unknownPairs": 332,
+   "appNoRoute": 236,
+   "unknownWhy": "Shree Ram Mayur Vihar Mandir (MVPO, old Mayur Vihar Pocket 1): API answers fare 0 for every pair (237); Dwarka Sector 21 (68) and a few others: every API route runs over the Airport Express; Punjabi Bagh (Green) and Punjabi Bagh West (Pink) gates differ (16).",
+   "appNoRouteWhy": "Soorghat (Pink/Magenta Phase 4) is marked opens TBD in delhi.ts, but the DMRC API lists it as Open and prices it (Soorghat-Majlis Park Rs 32).",
+   "overshootKmMedian": 0.98
+  },
+  "mismatches": [
+   "6031 of 27635 comparable pairs (22%) differ from the API on a weekday.",
+   "3809 pairs: app one slab too high on the main network. Slabs are right; the app's km run longer than DMRC's (median 0.98 km past the slab edge), e.g. Janakpuri West–Botanical Garden app 33.7 km Rs 64, DMRC Rs 54; Botanical Garden–Noida Sector 52 app 5.2 km Rs 32, DMRC Rs 21; Adarsh Nagar–AIIMS app 22.46 km Rs 54, DMRC Rs 43.",
+   "40 pairs: app one slab too low (app km shorter), e.g. Anand Vihar–IP Extension app 1.92 km Rs 11, DMRC Rs 21; Ashok Park Main–Patel Nagar app Rs 21, DMRC Rs 32.",
+   "2182 pairs: the app's fastest route rides the Airport Express (or another operator) and charges two tickets, e.g. AIIMS–Dwarka Sector 10 app Rs 107, DMRC Rs 54 by the main network; Dwarka Sector 8–Delhi Cantt app Rs 86.",
+   "Sunday slabs: correct (65 of 65 samples one slab lower), but the km problem applies on Sundays too."
+  ],
+  "pairsAvailable": true,
+  "notes": "Recommendation: wire DELHI_PAIRS into the main DMRC table and DELHI_PAIRS_SUNDAY on Sundays/holidays. tableFare looks at pairs before the Sunday slabs, so it needs a Sunday pairs hook (the two tables share ids and zone; only zones differ). \"0\" pairs fall back to the km slabs. Also consider showing the main-network fare when the fastest route uses the Airport Express. API quirks the generator skips: GTB Nagar->Moti Nagar Rs 11 (reverse Rs 43), Sikandarpur->MVPO Rs 74, MVPO always 0; otherwise symmetric (150 random pairs asked both ways)."
+ },
+ "noida": {
+  "operator": "NMRC (Noida Metro Rail Corporation), Aqua Line",
+  "source": "https://www.nmrcnoida.com/Passenger-Information/Metro-Rail/Fare-Table and https://www.nmrcnoida.com/Passenger-Information/Journey-Planner-and-Fares",
+  "asOf": "2026-12-07",
+  "method": "NMRC journey planner for every pair: GET /Captcha/EncryptString?EncryptString=<from>#<to> (token), then GET /Passenger-Information/Journey-Planner-and-Fares?id=<token>; page gives stations, km, Normal Fare and Concessional Fare (Sunday & national holiday). scripts/noida_fares.py",
+  "slabsOfficial": {
+   "mode": "stations",
+   "slabs": [
+    {
+     "upTo": 1,
+     "fare": 10
+    },
+    {
+     "upTo": 2,
+     "fare": 15
+    },
+    {
+     "upTo": 6,
+     "fare": 20
+    },
+    {
+     "upTo": 9,
+     "fare": 30
+    },
+    {
+     "upTo": 16,
+     "fare": 40
+    },
+    {
+     "upTo": 999,
+     "fare": 50
+    }
+   ],
+   "sunday": {
+    "slabs": [
+     {
+      "upTo": 2,
+      "fare": 10
+     },
+     {
+      "upTo": 6,
+      "fare": 15
+     },
+     {
+      "upTo": 9,
+      "fare": 20
+     },
+     {
+      "upTo": 16,
+      "fare": 30
+     },
+     {
+      "upTo": 999,
+      "fare": 40
+     }
+    ],
+    "holidays": [
+     "01-26",
+     "08-15",
+     "10-02"
+    ]
+   }
+  },
+  "cardDiscount": 0.1,
+  "cardSource": "NMRC Fare Table note: \"10% discount will be given on each journey through Smart Card\"",
+  "samples": [
+   {
+    "from": "noida_sector_52",
+    "to": "noida_sector_50",
+    "official": 10,
+    "app": 10,
+    "officialSunday": 10,
+    "appSunday": 10,
+    "stations": 1,
+    "officialKm": 1.27,
+    "appKm": 1.66
+   },
+   {
+    "from": "noida_sector_52",
+    "to": "noida_sector_76",
+    "official": 15,
+    "app": 15,
+    "officialSunday": 10,
+    "appSunday": 15,
+    "stations": 2,
+    "officialKm": 2.27,
+    "appKm": 2.79
+   },
+   {
+    "from": "noida_sector_52",
+    "to": "noida_sector_101",
+    "official": 20,
+    "app": 20,
+    "officialSunday": 15,
+    "appSunday": 20,
+    "stations": 3,
+    "officialKm": 3.43,
+    "appKm": 4.08
+   },
+   {
+    "from": "noida_sector_52",
+    "to": "noida_sector_81",
+    "official": 20,
+    "app": 20,
+    "officialSunday": 15,
+    "appSunday": 20,
+    "stations": 4,
+    "officialKm": 4.34,
+    "appKm": 5.08
+   },
+   {
+    "from": "noida_sector_52",
+    "to": "nsez",
+    "official": 20,
+    "app": 25,
+    "officialSunday": 15,
+    "appSunday": 25,
+    "stations": 5,
+    "officialKm": 5.53,
+    "appKm": 7.25
+   },
+   {
+    "from": "noida_sector_52",
+    "to": "noida_sector_83",
+    "official": 20,
+    "app": 25,
+    "officialSunday": 15,
+    "appSunday": 25,
+    "stations": 6,
+    "officialKm": 5.53,
+    "appKm": 8.52
+   },
+   {
+    "from": "noida_sector_52",
+    "to": "noida_sector_137",
+    "official": 30,
+    "app": 30,
+    "officialSunday": 20,
+    "appSunday": 30,
+    "stations": 7,
+    "officialKm": 6.99,
+    "appKm": 10.15
+   },
+   {
+    "from": "noida_sector_52",
+    "to": "noida_sector_142",
+    "official": 30,
+    "app": 30,
+    "officialSunday": 20,
+    "appSunday": 30,
+    "stations": 8,
+    "officialKm": 8.67,
+    "appKm": 11.93
+   },
+   {
+    "from": "noida_sector_52",
+    "to": "noida_sector_143",
+    "official": 30,
+    "app": 40,
+    "officialSunday": 20,
+    "appSunday": 40,
+    "stations": 9,
+    "officialKm": 9.77,
+    "appKm": 13.13
+   },
+   {
+    "from": "noida_sector_52",
+    "to": "noida_sector_144",
+    "official": 40,
+    "app": 40,
+    "officialSunday": 30,
+    "appSunday": 40,
+    "stations": 10,
+    "officialKm": 11.16,
+    "appKm": 14.67
+   },
+   {
+    "from": "noida_sector_52",
+    "to": "noida_sector_145",
+    "official": 40,
+    "app": 45,
+    "officialSunday": 30,
+    "appSunday": 45,
+    "stations": 11,
+    "officialKm": 12.37,
+    "appKm": 16.04
+   },
+   {
+    "from": "noida_sector_52",
+    "to": "noida_sector_146",
+    "official": 40,
+    "app": 45,
+    "officialSunday": 30,
+    "appSunday": 45,
+    "stations": 12,
+    "officialKm": 14.1,
+    "appKm": 17.92
+   },
+   {
+    "from": "noida_sector_52",
+    "to": "noida_sector_147",
+    "official": 40,
+    "app": 50,
+    "officialSunday": 30,
+    "appSunday": 50,
+    "stations": 13,
+    "officialKm": 15.6,
+    "appKm": 19.61
+   },
+   {
+    "from": "noida_sector_52",
+    "to": "noida_sector_148",
+    "official": 40,
+    "app": 50,
+    "officialSunday": 30,
+    "appSunday": 50,
+    "stations": 14,
+    "officialKm": 17.22,
+    "appKm": 21.42
+   },
+   {
+    "from": "noida_sector_52",
+    "to": "knowledge_park_2",
+    "official": 40,
+    "app": 50,
+    "officialSunday": 30,
+    "appSunday": 50,
+    "stations": 15,
+    "officialKm": 20.19,
+    "appKm": 24.24
+   },
+   {
+    "from": "noida_sector_52",
+    "to": "pari_chowk",
+    "official": 40,
+    "app": 50,
+    "officialSunday": 30,
+    "appSunday": 50,
+    "stations": 16,
+    "officialKm": 21.29,
+    "appKm": 25.42
+   },
+   {
+    "from": "noida_sector_52",
+    "to": "alpha_1",
+    "official": 50,
+    "app": 50,
+    "officialSunday": 40,
+    "appSunday": 50,
+    "stations": 17,
+    "officialKm": 22.41,
+    "appKm": 26.48
+   },
+   {
+    "from": "noida_sector_52",
+    "to": "delta_1",
+    "official": 50,
+    "app": 50,
+    "officialSunday": 40,
+    "appSunday": 50,
+    "stations": 18,
+    "officialKm": 23.93,
+    "appKm": 28.18
+   },
+   {
+    "from": "noida_sector_52",
+    "to": "gnida_office",
+    "official": 50,
+    "app": 50,
+    "officialSunday": 40,
+    "appSunday": 50,
+    "stations": 19,
+    "officialKm": 25.2,
+    "appKm": 29.59
+   },
+   {
+    "from": "noida_sector_52",
+    "to": "depot_greater_noida",
+    "official": 50,
+    "app": 50,
+    "officialSunday": 40,
+    "appSunday": 50,
+    "stations": 20,
+    "officialKm": 26.06,
+    "appKm": 30.57
+   },
+   {
+    "from": "noida_sector_50",
+    "to": "noida_sector_76",
+    "official": 10,
+    "app": 10,
+    "officialSunday": 10,
+    "appSunday": 10,
+    "stations": 1,
+    "officialKm": 1.0,
+    "appKm": 1.13
+   },
+   {
+    "from": "noida_sector_50",
+    "to": "noida_sector_101",
+    "official": 15,
+    "app": 15,
+    "officialSunday": 10,
+    "appSunday": 15,
+    "stations": 2,
+    "officialKm": 2.16,
+    "appKm": 2.42
+   },
+   {
+    "from": "noida_sector_50",
+    "to": "noida_sector_81",
+    "official": 20,
+    "app": 15,
+    "officialSunday": 15,
+    "appSunday": 15,
+    "stations": 3,
+    "officialKm": 3.07,
+    "appKm": 3.42
+   },
+   {
+    "from": "noida_sector_50",
+    "to": "nsez",
+    "official": 20,
+    "app": 20,
+    "officialSunday": 15,
+    "appSunday": 20,
+    "stations": 4,
+    "officialKm": 4.26,
+    "appKm": 5.59
+   },
+   {
+    "from": "noida_sector_50",
+    "to": "noida_sector_83",
+    "official": 20,
+    "app": 25,
+    "officialSunday": 15,
+    "appSunday": 25,
+    "stations": 5,
+    "officialKm": 4.26,
+    "appKm": 6.86
+   },
+   {
+    "from": "noida_sector_50",
+    "to": "noida_sector_137",
+    "official": 20,
+    "app": 25,
+    "officialSunday": 15,
+    "appSunday": 25,
+    "stations": 6,
+    "officialKm": 5.72,
+    "appKm": 8.49
+   },
+   {
+    "from": "noida_sector_50",
+    "to": "noida_sector_142",
+    "official": 30,
+    "app": 30,
+    "officialSunday": 20,
+    "appSunday": 30,
+    "stations": 7,
+    "officialKm": 7.4,
+    "appKm": 10.27
+   },
+   {
+    "from": "noida_sector_50",
+    "to": "noida_sector_143",
+    "official": 30,
+    "app": 30,
+    "officialSunday": 20,
+    "appSunday": 30,
+    "stations": 8,
+    "officialKm": 8.5,
+    "appKm": 11.47
+   },
+   {
+    "from": "noida_sector_50",
+    "to": "noida_sector_144",
+    "official": 30,
+    "app": 40,
+    "officialSunday": 20,
+    "appSunday": 40,
+    "stations": 9,
+    "officialKm": 9.89,
+    "appKm": 13.01
+   },
+   {
+    "from": "noida_sector_50",
+    "to": "noida_sector_145",
+    "official": 40,
+    "app": 40,
+    "officialSunday": 30,
+    "appSunday": 40,
+    "stations": 10,
+    "officialKm": 11.1,
+    "appKm": 14.38
+   },
+   {
+    "from": "noida_sector_50",
+    "to": "noida_sector_146",
+    "official": 40,
+    "app": 45,
+    "officialSunday": 30,
+    "appSunday": 45,
+    "stations": 11,
+    "officialKm": 12.83,
+    "appKm": 16.26
+   },
+   {
+    "from": "noida_sector_50",
+    "to": "noida_sector_147",
+    "official": 40,
+    "app": 45,
+    "officialSunday": 30,
+    "appSunday": 45,
+    "stations": 12,
+    "officialKm": 14.33,
+    "appKm": 17.95
+   },
+   {
+    "from": "noida_sector_50",
+    "to": "noida_sector_148",
+    "official": 40,
+    "app": 50,
+    "officialSunday": 30,
+    "appSunday": 50,
+    "stations": 13,
+    "officialKm": 15.95,
+    "appKm": 19.76
+   },
+   {
+    "from": "noida_sector_50",
+    "to": "knowledge_park_2",
+    "official": 40,
+    "app": 50,
+    "officialSunday": 30,
+    "appSunday": 50,
+    "stations": 14,
+    "officialKm": 18.92,
+    "appKm": 22.58
+   },
+   {
+    "from": "noida_sector_50",
+    "to": "pari_chowk",
+    "official": 40,
+    "app": 50,
+    "officialSunday": 30,
+    "appSunday": 50,
+    "stations": 15,
+    "officialKm": 20.02,
+    "appKm": 23.76
+   },
+   {
+    "from": "noida_sector_50",
+    "to": "alpha_1",
+    "official": 40,
+    "app": 50,
+    "officialSunday": 30,
+    "appSunday": 50,
+    "stations": 16,
+    "officialKm": 21.14,
+    "appKm": 24.82
+   },
+   {
+    "from": "noida_sector_50",
+    "to": "delta_1",
+    "official": 50,
+    "app": 50,
+    "officialSunday": 40,
+    "appSunday": 50,
+    "stations": 17,
+    "officialKm": 22.66,
+    "appKm": 26.52
+   },
+   {
+    "from": "noida_sector_50",
+    "to": "gnida_office",
+    "official": 50,
+    "app": 50,
+    "officialSunday": 40,
+    "appSunday": 50,
+    "stations": 18,
+    "officialKm": 23.93,
+    "appKm": 27.93
+   },
+   {
+    "from": "noida_sector_50",
+    "to": "depot_greater_noida",
+    "official": 50,
+    "app": 50,
+    "officialSunday": 40,
+    "appSunday": 50,
+    "stations": 19,
+    "officialKm": 24.79,
+    "appKm": 28.91
+   },
+   {
+    "from": "noida_sector_76",
+    "to": "noida_sector_101",
+    "official": 10,
+    "app": 10,
+    "officialSunday": 10,
+    "appSunday": 10,
+    "stations": 1,
+    "officialKm": 1.16,
+    "appKm": 1.29
+   },
+   {
+    "from": "noida_sector_76",
+    "to": "noida_sector_81",
+    "official": 15,
+    "app": 15,
+    "officialSunday": 10,
+    "appSunday": 15,
+    "stations": 2,
+    "officialKm": 2.07,
+    "appKm": 2.29
+   },
+   {
+    "from": "noida_sector_76",
+    "to": "nsez",
+    "official": 20,
+    "app": 20,
+    "officialSunday": 15,
+    "appSunday": 20,
+    "stations": 3,
+    "officialKm": 3.26,
+    "appKm": 4.46
+   },
+   {
+    "from": "noida_sector_76",
+    "to": "noida_sector_83",
+    "official": 20,
+    "app": 20,
+    "officialSunday": 15,
+    "appSunday": 20,
+    "stations": 4,
+    "officialKm": 3.26,
+    "appKm": 5.73
+   },
+   {
+    "from": "noida_sector_76",
+    "to": "noida_sector_137",
+    "official": 20,
+    "app": 25,
+    "officialSunday": 15,
+    "appSunday": 25,
+    "stations": 5,
+    "officialKm": 4.72,
+    "appKm": 7.36
+   },
+   {
+    "from": "noida_sector_76",
+    "to": "noida_sector_142",
+    "official": 20,
+    "app": 30,
+    "officialSunday": 15,
+    "appSunday": 30,
+    "stations": 6,
+    "officialKm": 6.4,
+    "appKm": 9.14
+   },
+   {
+    "from": "noida_sector_76",
+    "to": "noida_sector_143",
+    "official": 30,
+    "app": 30,
+    "officialSunday": 20,
+    "appSunday": 30,
+    "stations": 7,
+    "officialKm": 7.5,
+    "appKm": 10.34
+   },
+   {
+    "from": "noida_sector_76",
+    "to": "noida_sector_144",
+    "official": 30,
+    "app": 30,
+    "officialSunday": 20,
+    "appSunday": 30,
+    "stations": 8,
+    "officialKm": 8.89,
+    "appKm": 11.88
+   },
+   {
+    "from": "noida_sector_76",
+    "to": "noida_sector_145",
+    "official": 30,
+    "app": 40,
+    "officialSunday": 20,
+    "appSunday": 40,
+    "stations": 9,
+    "officialKm": 10.1,
+    "appKm": 13.25
+   },
+   {
+    "from": "noida_sector_76",
+    "to": "noida_sector_146",
+    "official": 40,
+    "app": 45,
+    "officialSunday": 30,
+    "appSunday": 45,
+    "stations": 10,
+    "officialKm": 11.83,
+    "appKm": 15.13
+   },
+   {
+    "from": "noida_sector_76",
+    "to": "noida_sector_147",
+    "official": 40,
+    "app": 45,
+    "officialSunday": 30,
+    "appSunday": 45,
+    "stations": 11,
+    "officialKm": 13.33,
+    "appKm": 16.82
+   },
+   {
+    "from": "noida_sector_76",
+    "to": "noida_sector_148",
+    "official": 40,
+    "app": 50,
+    "officialSunday": 30,
+    "appSunday": 50,
+    "stations": 12,
+    "officialKm": 14.95,
+    "appKm": 18.63
+   },
+   {
+    "from": "noida_sector_76",
+    "to": "knowledge_park_2",
+    "official": 40,
+    "app": 50,
+    "officialSunday": 30,
+    "appSunday": 50,
+    "stations": 13,
+    "officialKm": 17.92,
+    "appKm": 21.45
+   },
+   {
+    "from": "noida_sector_76",
+    "to": "pari_chowk",
+    "official": 40,
+    "app": 50,
+    "officialSunday": 30,
+    "appSunday": 50,
+    "stations": 14,
+    "officialKm": 19.02,
+    "appKm": 22.63
+   },
+   {
+    "from": "noida_sector_76",
+    "to": "alpha_1",
+    "official": 40,
+    "app": 50,
+    "officialSunday": 30,
+    "appSunday": 50,
+    "stations": 15,
+    "officialKm": 20.14,
+    "appKm": 23.69
+   },
+   {
+    "from": "noida_sector_76",
+    "to": "delta_1",
+    "official": 40,
+    "app": 50,
+    "officialSunday": 30,
+    "appSunday": 50,
+    "stations": 16,
+    "officialKm": 21.66,
+    "appKm": 25.39
+   },
+   {
+    "from": "noida_sector_76",
+    "to": "gnida_office",
+    "official": 50,
+    "app": 50,
+    "officialSunday": 40,
+    "appSunday": 50,
+    "stations": 17,
+    "officialKm": 22.93,
+    "appKm": 26.8
+   },
+   {
+    "from": "noida_sector_76",
+    "to": "depot_greater_noida",
+    "official": 50,
+    "app": 50,
+    "officialSunday": 40,
+    "appSunday": 50,
+    "stations": 18,
+    "officialKm": 23.79,
+    "appKm": 27.78
+   },
+   {
+    "from": "noida_sector_101",
+    "to": "noida_sector_81",
+    "official": 10,
+    "app": 10,
+    "officialSunday": 10,
+    "appSunday": 10,
+    "stations": 1,
+    "officialKm": 0.91,
+    "appKm": 1
+   },
+   {
+    "from": "noida_sector_101",
+    "to": "nsez",
+    "official": 15,
+    "app": 15,
+    "officialSunday": 10,
+    "appSunday": 15,
+    "stations": 2,
+    "officialKm": 2.1,
+    "appKm": 3.17
+   },
+   {
+    "from": "noida_sector_101",
+    "to": "noida_sector_83",
+    "official": 20,
+    "app": 20,
+    "officialSunday": 15,
+    "appSunday": 20,
+    "stations": 3,
+    "officialKm": 2.1,
+    "appKm": 4.44
+   },
+   {
+    "from": "noida_sector_101",
+    "to": "noida_sector_137",
+    "official": 20,
+    "app": 25,
+    "officialSunday": 15,
+    "appSunday": 25,
+    "stations": 4,
+    "officialKm": 3.56,
+    "appKm": 6.07
+   },
+   {
+    "from": "noida_sector_101",
+    "to": "noida_sector_142",
+    "official": 20,
+    "app": 25,
+    "officialSunday": 15,
+    "appSunday": 25,
+    "stations": 5,
+    "officialKm": 5.24,
+    "appKm": 7.85
+   },
+   {
+    "from": "noida_sector_101",
+    "to": "noida_sector_143",
+    "official": 20,
+    "app": 30,
+    "officialSunday": 15,
+    "appSunday": 30,
+    "stations": 6,
+    "officialKm": 6.34,
+    "appKm": 9.05
+   },
+   {
+    "from": "noida_sector_101",
+    "to": "noida_sector_144",
+    "official": 30,
+    "app": 30,
+    "officialSunday": 20,
+    "appSunday": 30,
+    "stations": 7,
+    "officialKm": 7.73,
+    "appKm": 10.59
+   },
+   {
+    "from": "noida_sector_101",
+    "to": "noida_sector_145",
+    "official": 30,
+    "app": 30,
+    "officialSunday": 20,
+    "appSunday": 30,
+    "stations": 8,
+    "officialKm": 8.94,
+    "appKm": 11.96
+   },
+   {
+    "from": "noida_sector_101",
+    "to": "noida_sector_146",
+    "official": 30,
+    "app": 40,
+    "officialSunday": 20,
+    "appSunday": 40,
+    "stations": 9,
+    "officialKm": 10.67,
+    "appKm": 13.84
+   },
+   {
+    "from": "noida_sector_101",
+    "to": "noida_sector_147",
+    "official": 40,
+    "app": 45,
+    "officialSunday": 30,
+    "appSunday": 45,
+    "stations": 10,
+    "officialKm": 12.17,
+    "appKm": 15.53
+   },
+   {
+    "from": "noida_sector_101",
+    "to": "noida_sector_148",
+    "official": 40,
+    "app": 45,
+    "officialSunday": 30,
+    "appSunday": 45,
+    "stations": 11,
+    "officialKm": 13.79,
+    "appKm": 17.34
+   },
+   {
+    "from": "noida_sector_101",
+    "to": "knowledge_park_2",
+    "official": 40,
+    "app": 50,
+    "officialSunday": 30,
+    "appSunday": 50,
+    "stations": 12,
+    "officialKm": 16.76,
+    "appKm": 20.16
+   },
+   {
+    "from": "noida_sector_101",
+    "to": "pari_chowk",
+    "official": 40,
+    "app": 50,
+    "officialSunday": 30,
+    "appSunday": 50,
+    "stations": 13,
+    "officialKm": 17.86,
+    "appKm": 21.34
+   },
+   {
+    "from": "noida_sector_101",
+    "to": "alpha_1",
+    "official": 40,
+    "app": 50,
+    "officialSunday": 30,
+    "appSunday": 50,
+    "stations": 14,
+    "officialKm": 18.98,
+    "appKm": 22.4
+   },
+   {
+    "from": "noida_sector_101",
+    "to": "delta_1",
+    "official": 40,
+    "app": 50,
+    "officialSunday": 30,
+    "appSunday": 50,
+    "stations": 15,
+    "officialKm": 20.5,
+    "appKm": 24.1
+   },
+   {
+    "from": "noida_sector_101",
+    "to": "gnida_office",
+    "official": 40,
+    "app": 50,
+    "officialSunday": 30,
+    "appSunday": 50,
+    "stations": 16,
+    "officialKm": 21.77,
+    "appKm": 25.51
+   },
+   {
+    "from": "noida_sector_101",
+    "to": "depot_greater_noida",
+    "official": 50,
+    "app": 50,
+    "officialSunday": 40,
+    "appSunday": 50,
+    "stations": 17,
+    "officialKm": 22.63,
+    "appKm": 26.49
+   },
+   {
+    "from": "noida_sector_81",
+    "to": "nsez",
+    "official": 10,
+    "app": 15,
+    "officialSunday": 10,
+    "appSunday": 15,
+    "stations": 1,
+    "officialKm": 1.19,
+    "appKm": 2.17
+   },
+   {
+    "from": "noida_sector_81",
+    "to": "noida_sector_83",
+    "official": 15,
+    "app": 15,
+    "officialSunday": 10,
+    "appSunday": 15,
+    "stations": 2,
+    "officialKm": 1.19,
+    "appKm": 3.44
+   },
+   {
+    "from": "noida_sector_81",
+    "to": "noida_sector_137",
+    "official": 20,
+    "app": 20,
+    "officialSunday": 15,
+    "appSunday": 20,
+    "stations": 3,
+    "officialKm": 2.65,
+    "appKm": 5.07
+   },
+   {
+    "from": "noida_sector_81",
+    "to": "noida_sector_142",
+    "official": 20,
+    "app": 25,
+    "officialSunday": 15,
+    "appSunday": 25,
+    "stations": 4,
+    "officialKm": 4.33,
+    "appKm": 6.85
+   },
+   {
+    "from": "noida_sector_81",
+    "to": "noida_sector_143",
+    "official": 20,
+    "app": 25,
+    "officialSunday": 15,
+    "appSunday": 25,
+    "stations": 5,
+    "officialKm": 5.43,
+    "appKm": 8.05
+   },
+   {
+    "from": "noida_sector_81",
+    "to": "noida_sector_144",
+    "official": 20,
+    "app": 30,
+    "officialSunday": 15,
+    "appSunday": 30,
+    "stations": 6,
+    "officialKm": 6.82,
+    "appKm": 9.59
+   },
+   {
+    "from": "noida_sector_81",
+    "to": "noida_sector_145",
+    "official": 30,
+    "app": 30,
+    "officialSunday": 20,
+    "appSunday": 30,
+    "stations": 7,
+    "officialKm": 8.03,
+    "appKm": 10.96
+   },
+   {
+    "from": "noida_sector_81",
+    "to": "noida_sector_146",
+    "official": 30,
+    "app": 40,
+    "officialSunday": 20,
+    "appSunday": 40,
+    "stations": 8,
+    "officialKm": 9.76,
+    "appKm": 12.84
+   },
+   {
+    "from": "noida_sector_81",
+    "to": "noida_sector_147",
+    "official": 30,
+    "app": 40,
+    "officialSunday": 20,
+    "appSunday": 40,
+    "stations": 9,
+    "officialKm": 11.26,
+    "appKm": 14.53
+   },
+   {
+    "from": "noida_sector_81",
+    "to": "noida_sector_148",
+    "official": 40,
+    "app": 45,
+    "officialSunday": 30,
+    "appSunday": 45,
+    "stations": 10,
+    "officialKm": 12.88,
+    "appKm": 16.34
+   },
+   {
+    "from": "noida_sector_81",
+    "to": "knowledge_park_2",
+    "official": 40,
+    "app": 50,
+    "officialSunday": 30,
+    "appSunday": 50,
+    "stations": 11,
+    "officialKm": 15.85,
+    "appKm": 19.16
+   },
+   {
+    "from": "noida_sector_81",
+    "to": "pari_chowk",
+    "official": 40,
+    "app": 50,
+    "officialSunday": 30,
+    "appSunday": 50,
+    "stations": 12,
+    "officialKm": 16.95,
+    "appKm": 20.34
+   },
+   {
+    "from": "noida_sector_81",
+    "to": "alpha_1",
+    "official": 40,
+    "app": 50,
+    "officialSunday": 30,
+    "appSunday": 50,
+    "stations": 13,
+    "officialKm": 18.07,
+    "appKm": 21.4
+   },
+   {
+    "from": "noida_sector_81",
+    "to": "delta_1",
+    "official": 40,
+    "app": 50,
+    "officialSunday": 30,
+    "appSunday": 50,
+    "stations": 14,
+    "officialKm": 19.59,
+    "appKm": 23.1
+   },
+   {
+    "from": "noida_sector_81",
+    "to": "gnida_office",
+    "official": 40,
+    "app": 50,
+    "officialSunday": 30,
+    "appSunday": 50,
+    "stations": 15,
+    "officialKm": 20.86,
+    "appKm": 24.51
+   },
+   {
+    "from": "noida_sector_81",
+    "to": "depot_greater_noida",
+    "official": 40,
+    "app": 50,
+    "officialSunday": 30,
+    "appSunday": 50,
+    "stations": 16,
+    "officialKm": 21.72,
+    "appKm": 25.49
+   },
+   {
+    "from": "nsez",
+    "to": "noida_sector_83",
+    "official": 10,
+    "app": 10,
+    "officialSunday": 10,
+    "appSunday": 10,
+    "stations": 1,
+    "officialKm": 0.0,
+    "appKm": 1.27
+   },
+   {
+    "from": "nsez",
+    "to": "noida_sector_137",
+    "official": 15,
+    "app": 15,
+    "officialSunday": 10,
+    "appSunday": 15,
+    "stations": 2,
+    "officialKm": 1.46,
+    "appKm": 2.9
+   },
+   {
+    "from": "nsez",
+    "to": "noida_sector_142",
+    "official": 20,
+    "app": 20,
+    "officialSunday": 15,
+    "appSunday": 20,
+    "stations": 3,
+    "officialKm": 3.14,
+    "appKm": 4.68
+   },
+   {
+    "from": "nsez",
+    "to": "noida_sector_143",
+    "official": 20,
+    "app": 20,
+    "officialSunday": 15,
+    "appSunday": 20,
+    "stations": 4,
+    "officialKm": 4.24,
+    "appKm": 5.88
+   },
+   {
+    "from": "nsez",
+    "to": "noida_sector_144",
+    "official": 20,
+    "app": 25,
+    "officialSunday": 15,
+    "appSunday": 25,
+    "stations": 5,
+    "officialKm": 5.63,
+    "appKm": 7.42
+   },
+   {
+    "from": "nsez",
+    "to": "noida_sector_145",
+    "official": 20,
+    "app": 25,
+    "officialSunday": 15,
+    "appSunday": 25,
+    "stations": 6,
+    "officialKm": 6.84,
+    "appKm": 8.79
+   },
+   {
+    "from": "nsez",
+    "to": "noida_sector_146",
+    "official": 30,
+    "app": 30,
+    "officialSunday": 20,
+    "appSunday": 30,
+    "stations": 7,
+    "officialKm": 8.57,
+    "appKm": 10.67
+   },
+   {
+    "from": "nsez",
+    "to": "noida_sector_147",
+    "official": 30,
+    "app": 40,
+    "officialSunday": 20,
+    "appSunday": 40,
+    "stations": 8,
+    "officialKm": 10.07,
+    "appKm": 12.36
+   },
+   {
+    "from": "nsez",
+    "to": "noida_sector_148",
+    "official": 30,
+    "app": 40,
+    "officialSunday": 20,
+    "appSunday": 40,
+    "stations": 9,
+    "officialKm": 11.69,
+    "appKm": 14.17
+   },
+   {
+    "from": "nsez",
+    "to": "knowledge_park_2",
+    "official": 40,
+    "app": 45,
+    "officialSunday": 30,
+    "appSunday": 45,
+    "stations": 10,
+    "officialKm": 14.66,
+    "appKm": 16.99
+   },
+   {
+    "from": "nsez",
+    "to": "pari_chowk",
+    "official": 40,
+    "app": 50,
+    "officialSunday": 30,
+    "appSunday": 50,
+    "stations": 11,
+    "officialKm": 15.76,
+    "appKm": 18.17
+   },
+   {
+    "from": "nsez",
+    "to": "alpha_1",
+    "official": 40,
+    "app": 50,
+    "officialSunday": 30,
+    "appSunday": 50,
+    "stations": 12,
+    "officialKm": 16.88,
+    "appKm": 19.23
+   },
+   {
+    "from": "nsez",
+    "to": "delta_1",
+    "official": 40,
+    "app": 50,
+    "officialSunday": 30,
+    "appSunday": 50,
+    "stations": 13,
+    "officialKm": 18.4,
+    "appKm": 20.93
+   },
+   {
+    "from": "nsez",
+    "to": "gnida_office",
+    "official": 40,
+    "app": 50,
+    "officialSunday": 30,
+    "appSunday": 50,
+    "stations": 14,
+    "officialKm": 19.67,
+    "appKm": 22.34
+   },
+   {
+    "from": "nsez",
+    "to": "depot_greater_noida",
+    "official": 40,
+    "app": 50,
+    "officialSunday": 30,
+    "appSunday": 50,
+    "stations": 15,
+    "officialKm": 20.53,
+    "appKm": 23.32
+   },
+   {
+    "from": "noida_sector_83",
+    "to": "noida_sector_137",
+    "official": 10,
+    "app": 10,
+    "officialSunday": 10,
+    "appSunday": 10,
+    "stations": 1,
+    "officialKm": 1.46,
+    "appKm": 1.63
+   },
+   {
+    "from": "noida_sector_83",
+    "to": "noida_sector_142",
+    "official": 15,
+    "app": 15,
+    "officialSunday": 10,
+    "appSunday": 15,
+    "stations": 2,
+    "officialKm": 3.14,
+    "appKm": 3.41
+   },
+   {
+    "from": "noida_sector_83",
+    "to": "noida_sector_143",
+    "official": 20,
+    "app": 20,
+    "officialSunday": 15,
+    "appSunday": 20,
+    "stations": 3,
+    "officialKm": 4.24,
+    "appKm": 4.61
+   },
+   {
+    "from": "noida_sector_83",
+    "to": "noida_sector_144",
+    "official": 20,
+    "app": 25,
+    "officialSunday": 15,
+    "appSunday": 25,
+    "stations": 4,
+    "officialKm": 5.63,
+    "appKm": 6.15
+   },
+   {
+    "from": "noida_sector_83",
+    "to": "noida_sector_145",
+    "official": 20,
+    "app": 25,
+    "officialSunday": 15,
+    "appSunday": 25,
+    "stations": 5,
+    "officialKm": 6.84,
+    "appKm": 7.52
+   },
+   {
+    "from": "noida_sector_83",
+    "to": "noida_sector_146",
+    "official": 20,
+    "app": 30,
+    "officialSunday": 15,
+    "appSunday": 30,
+    "stations": 6,
+    "officialKm": 8.57,
+    "appKm": 9.4
+   },
+   {
+    "from": "noida_sector_83",
+    "to": "noida_sector_147",
+    "official": 30,
+    "app": 30,
+    "officialSunday": 20,
+    "appSunday": 30,
+    "stations": 7,
+    "officialKm": 10.07,
+    "appKm": 11.09
+   },
+   {
+    "from": "noida_sector_83",
+    "to": "noida_sector_148",
+    "official": 30,
+    "app": 40,
+    "officialSunday": 20,
+    "appSunday": 40,
+    "stations": 8,
+    "officialKm": 11.69,
+    "appKm": 12.9
+   },
+   {
+    "from": "noida_sector_83",
+    "to": "knowledge_park_2",
+    "official": 30,
+    "app": 45,
+    "officialSunday": 20,
+    "appSunday": 45,
+    "stations": 9,
+    "officialKm": 14.66,
+    "appKm": 15.72
+   },
+   {
+    "from": "noida_sector_83",
+    "to": "pari_chowk",
+    "official": 40,
+    "app": 45,
+    "officialSunday": 30,
+    "appSunday": 45,
+    "stations": 10,
+    "officialKm": 15.76,
+    "appKm": 16.9
+   },
+   {
+    "from": "noida_sector_83",
+    "to": "alpha_1",
+    "official": 40,
+    "app": 45,
+    "officialSunday": 30,
+    "appSunday": 45,
+    "stations": 11,
+    "officialKm": 16.88,
+    "appKm": 17.96
+   },
+   {
+    "from": "noida_sector_83",
+    "to": "delta_1",
+    "official": 40,
+    "app": 50,
+    "officialSunday": 30,
+    "appSunday": 50,
+    "stations": 12,
+    "officialKm": 18.4,
+    "appKm": 19.66
+   },
+   {
+    "from": "noida_sector_83",
+    "to": "gnida_office",
+    "official": 40,
+    "app": 50,
+    "officialSunday": 30,
+    "appSunday": 50,
+    "stations": 13,
+    "officialKm": 19.67,
+    "appKm": 21.07
+   },
+   {
+    "from": "noida_sector_83",
+    "to": "depot_greater_noida",
+    "official": 40,
+    "app": 50,
+    "officialSunday": 30,
+    "appSunday": 50,
+    "stations": 14,
+    "officialKm": 20.53,
+    "appKm": 22.05
+   },
+   {
+    "from": "noida_sector_137",
+    "to": "noida_sector_142",
+    "official": 10,
+    "app": 10,
+    "officialSunday": 10,
+    "appSunday": 10,
+    "stations": 1,
+    "officialKm": 1.68,
+    "appKm": 1.78
+   },
+   {
+    "from": "noida_sector_137",
+    "to": "noida_sector_143",
+    "official": 15,
+    "app": 15,
+    "officialSunday": 10,
+    "appSunday": 15,
+    "stations": 2,
+    "officialKm": 2.78,
+    "appKm": 2.98
+   },
+   {
+    "from": "noida_sector_137",
+    "to": "noida_sector_144",
+    "official": 20,
+    "app": 20,
+    "officialSunday": 15,
+    "appSunday": 20,
+    "stations": 3,
+    "officialKm": 4.17,
+    "appKm": 4.52
+   },
+   {
+    "from": "noida_sector_137",
+    "to": "noida_sector_145",
+    "official": 20,
+    "app": 20,
+    "officialSunday": 15,
+    "appSunday": 20,
+    "stations": 4,
+    "officialKm": 5.38,
+    "appKm": 5.89
+   },
+   {
+    "from": "noida_sector_137",
+    "to": "noida_sector_146",
+    "official": 20,
+    "app": 25,
+    "officialSunday": 15,
+    "appSunday": 25,
+    "stations": 5,
+    "officialKm": 7.11,
+    "appKm": 7.77
+   },
+   {
+    "from": "noida_sector_137",
+    "to": "noida_sector_147",
+    "official": 20,
+    "app": 30,
+    "officialSunday": 15,
+    "appSunday": 30,
+    "stations": 6,
+    "officialKm": 8.61,
+    "appKm": 9.46
+   },
+   {
+    "from": "noida_sector_137",
+    "to": "noida_sector_148",
+    "official": 30,
+    "app": 30,
+    "officialSunday": 20,
+    "appSunday": 30,
+    "stations": 7,
+    "officialKm": 10.23,
+    "appKm": 11.27
+   },
+   {
+    "from": "noida_sector_137",
+    "to": "knowledge_park_2",
+    "official": 30,
+    "app": 40,
+    "officialSunday": 20,
+    "appSunday": 40,
+    "stations": 8,
+    "officialKm": 13.2,
+    "appKm": 14.09
+   },
+   {
+    "from": "noida_sector_137",
+    "to": "pari_chowk",
+    "official": 30,
+    "app": 45,
+    "officialSunday": 20,
+    "appSunday": 45,
+    "stations": 9,
+    "officialKm": 14.3,
+    "appKm": 15.27
+   },
+   {
+    "from": "noida_sector_137",
+    "to": "alpha_1",
+    "official": 40,
+    "app": 45,
+    "officialSunday": 30,
+    "appSunday": 45,
+    "stations": 10,
+    "officialKm": 15.42,
+    "appKm": 16.33
+   },
+   {
+    "from": "noida_sector_137",
+    "to": "delta_1",
+    "official": 40,
+    "app": 50,
+    "officialSunday": 30,
+    "appSunday": 50,
+    "stations": 11,
+    "officialKm": 16.94,
+    "appKm": 18.03
+   },
+   {
+    "from": "noida_sector_137",
+    "to": "gnida_office",
+    "official": 40,
+    "app": 50,
+    "officialSunday": 30,
+    "appSunday": 50,
+    "stations": 12,
+    "officialKm": 18.21,
+    "appKm": 19.44
+   },
+   {
+    "from": "noida_sector_137",
+    "to": "depot_greater_noida",
+    "official": 40,
+    "app": 50,
+    "officialSunday": 30,
+    "appSunday": 50,
+    "stations": 13,
+    "officialKm": 19.07,
+    "appKm": 20.42
+   },
+   {
+    "from": "noida_sector_142",
+    "to": "noida_sector_143",
+    "official": 10,
+    "app": 10,
+    "officialSunday": 10,
+    "appSunday": 10,
+    "stations": 1,
+    "officialKm": 1.1,
+    "appKm": 1.2
+   },
+   {
+    "from": "noida_sector_142",
+    "to": "noida_sector_144",
+    "official": 15,
+    "app": 15,
+    "officialSunday": 10,
+    "appSunday": 15,
+    "stations": 2,
+    "officialKm": 2.49,
+    "appKm": 2.74
+   },
+   {
+    "from": "noida_sector_142",
+    "to": "noida_sector_145",
+    "official": 20,
+    "app": 20,
+    "officialSunday": 15,
+    "appSunday": 20,
+    "stations": 3,
+    "officialKm": 3.7,
+    "appKm": 4.11
+   },
+   {
+    "from": "noida_sector_142",
+    "to": "noida_sector_146",
+    "official": 20,
+    "app": 20,
+    "officialSunday": 15,
+    "appSunday": 20,
+    "stations": 4,
+    "officialKm": 5.43,
+    "appKm": 5.99
+   },
+   {
+    "from": "noida_sector_142",
+    "to": "noida_sector_147",
+    "official": 20,
+    "app": 25,
+    "officialSunday": 15,
+    "appSunday": 25,
+    "stations": 5,
+    "officialKm": 6.93,
+    "appKm": 7.68
+   },
+   {
+    "from": "noida_sector_142",
+    "to": "noida_sector_148",
+    "official": 20,
+    "app": 30,
+    "officialSunday": 15,
+    "appSunday": 30,
+    "stations": 6,
+    "officialKm": 8.55,
+    "appKm": 9.49
+   },
+   {
+    "from": "noida_sector_142",
+    "to": "knowledge_park_2",
+    "official": 30,
+    "app": 40,
+    "officialSunday": 20,
+    "appSunday": 40,
+    "stations": 7,
+    "officialKm": 11.52,
+    "appKm": 12.31
+   },
+   {
+    "from": "noida_sector_142",
+    "to": "pari_chowk",
+    "official": 30,
+    "app": 40,
+    "officialSunday": 20,
+    "appSunday": 40,
+    "stations": 8,
+    "officialKm": 12.62,
+    "appKm": 13.49
+   },
+   {
+    "from": "noida_sector_142",
+    "to": "alpha_1",
+    "official": 30,
+    "app": 40,
+    "officialSunday": 20,
+    "appSunday": 40,
+    "stations": 9,
+    "officialKm": 13.74,
+    "appKm": 14.55
+   },
+   {
+    "from": "noida_sector_142",
+    "to": "delta_1",
+    "official": 40,
+    "app": 45,
+    "officialSunday": 30,
+    "appSunday": 45,
+    "stations": 10,
+    "officialKm": 15.26,
+    "appKm": 16.25
+   },
+   {
+    "from": "noida_sector_142",
+    "to": "gnida_office",
+    "official": 40,
+    "app": 45,
+    "officialSunday": 30,
+    "appSunday": 45,
+    "stations": 11,
+    "officialKm": 16.53,
+    "appKm": 17.66
+   },
+   {
+    "from": "noida_sector_142",
+    "to": "depot_greater_noida",
+    "official": 40,
+    "app": 50,
+    "officialSunday": 30,
+    "appSunday": 50,
+    "stations": 12,
+    "officialKm": 17.39,
+    "appKm": 18.64
+   },
+   {
+    "from": "noida_sector_143",
+    "to": "noida_sector_144",
+    "official": 10,
+    "app": 10,
+    "officialSunday": 10,
+    "appSunday": 10,
+    "stations": 1,
+    "officialKm": 1.39,
+    "appKm": 1.54
+   },
+   {
+    "from": "noida_sector_143",
+    "to": "noida_sector_145",
+    "official": 15,
+    "app": 15,
+    "officialSunday": 10,
+    "appSunday": 15,
+    "stations": 2,
+    "officialKm": 2.6,
+    "appKm": 2.91
+   },
+   {
+    "from": "noida_sector_143",
+    "to": "noida_sector_146",
+    "official": 20,
+    "app": 20,
+    "officialSunday": 15,
+    "appSunday": 20,
+    "stations": 3,
+    "officialKm": 4.33,
+    "appKm": 4.79
+   },
+   {
+    "from": "noida_sector_143",
+    "to": "noida_sector_147",
+    "official": 20,
+    "app": 25,
+    "officialSunday": 15,
+    "appSunday": 25,
+    "stations": 4,
+    "officialKm": 5.83,
+    "appKm": 6.48
+   },
+   {
+    "from": "noida_sector_143",
+    "to": "noida_sector_148",
+    "official": 20,
+    "app": 25,
+    "officialSunday": 15,
+    "appSunday": 25,
+    "stations": 5,
+    "officialKm": 7.45,
+    "appKm": 8.29
+   },
+   {
+    "from": "noida_sector_143",
+    "to": "knowledge_park_2",
+    "official": 20,
+    "app": 30,
+    "officialSunday": 15,
+    "appSunday": 30,
+    "stations": 6,
+    "officialKm": 10.42,
+    "appKm": 11.11
+   },
+   {
+    "from": "noida_sector_143",
+    "to": "pari_chowk",
+    "official": 30,
+    "app": 40,
+    "officialSunday": 20,
+    "appSunday": 40,
+    "stations": 7,
+    "officialKm": 11.52,
+    "appKm": 12.29
+   },
+   {
+    "from": "noida_sector_143",
+    "to": "alpha_1",
+    "official": 30,
+    "app": 40,
+    "officialSunday": 20,
+    "appSunday": 40,
+    "stations": 8,
+    "officialKm": 12.64,
+    "appKm": 13.35
+   },
+   {
+    "from": "noida_sector_143",
+    "to": "delta_1",
+    "official": 30,
+    "app": 45,
+    "officialSunday": 20,
+    "appSunday": 45,
+    "stations": 9,
+    "officialKm": 14.16,
+    "appKm": 15.05
+   },
+   {
+    "from": "noida_sector_143",
+    "to": "gnida_office",
+    "official": 40,
+    "app": 45,
+    "officialSunday": 30,
+    "appSunday": 45,
+    "stations": 10,
+    "officialKm": 15.43,
+    "appKm": 16.46
+   },
+   {
+    "from": "noida_sector_143",
+    "to": "depot_greater_noida",
+    "official": 40,
+    "app": 45,
+    "officialSunday": 30,
+    "appSunday": 45,
+    "stations": 11,
+    "officialKm": 16.29,
+    "appKm": 17.44
+   },
+   {
+    "from": "noida_sector_144",
+    "to": "noida_sector_145",
+    "official": 10,
+    "app": 10,
+    "officialSunday": 10,
+    "appSunday": 10,
+    "stations": 1,
+    "officialKm": 1.21,
+    "appKm": 1.37
+   },
+   {
+    "from": "noida_sector_144",
+    "to": "noida_sector_146",
+    "official": 15,
+    "app": 15,
+    "officialSunday": 10,
+    "appSunday": 15,
+    "stations": 2,
+    "officialKm": 2.94,
+    "appKm": 3.25
+   },
+   {
+    "from": "noida_sector_144",
+    "to": "noida_sector_147",
+    "official": 20,
+    "app": 20,
+    "officialSunday": 15,
+    "appSunday": 20,
+    "stations": 3,
+    "officialKm": 4.44,
+    "appKm": 4.94
+   },
+   {
+    "from": "noida_sector_144",
+    "to": "noida_sector_148",
+    "official": 20,
+    "app": 25,
+    "officialSunday": 15,
+    "appSunday": 25,
+    "stations": 4,
+    "officialKm": 6.06,
+    "appKm": 6.75
+   },
+   {
+    "from": "noida_sector_144",
+    "to": "knowledge_park_2",
+    "official": 20,
+    "app": 30,
+    "officialSunday": 15,
+    "appSunday": 30,
+    "stations": 5,
+    "officialKm": 9.03,
+    "appKm": 9.57
+   },
+   {
+    "from": "noida_sector_144",
+    "to": "pari_chowk",
+    "official": 20,
+    "app": 30,
+    "officialSunday": 15,
+    "appSunday": 30,
+    "stations": 6,
+    "officialKm": 10.13,
+    "appKm": 10.75
+   },
+   {
+    "from": "noida_sector_144",
+    "to": "alpha_1",
+    "official": 30,
+    "app": 30,
+    "officialSunday": 20,
+    "appSunday": 30,
+    "stations": 7,
+    "officialKm": 11.25,
+    "appKm": 11.81
+   },
+   {
+    "from": "noida_sector_144",
+    "to": "delta_1",
+    "official": 30,
+    "app": 40,
+    "officialSunday": 20,
+    "appSunday": 40,
+    "stations": 8,
+    "officialKm": 12.77,
+    "appKm": 13.51
+   },
+   {
+    "from": "noida_sector_144",
+    "to": "gnida_office",
+    "official": 30,
+    "app": 40,
+    "officialSunday": 20,
+    "appSunday": 40,
+    "stations": 9,
+    "officialKm": 14.04,
+    "appKm": 14.92
+   },
+   {
+    "from": "noida_sector_144",
+    "to": "depot_greater_noida",
+    "official": 40,
+    "app": 45,
+    "officialSunday": 30,
+    "appSunday": 45,
+    "stations": 10,
+    "officialKm": 14.9,
+    "appKm": 15.9
+   },
+   {
+    "from": "noida_sector_145",
+    "to": "noida_sector_146",
+    "official": 10,
+    "app": 10,
+    "officialSunday": 10,
+    "appSunday": 10,
+    "stations": 1,
+    "officialKm": 1.73,
+    "appKm": 1.88
+   },
+   {
+    "from": "noida_sector_145",
+    "to": "noida_sector_147",
+    "official": 15,
+    "app": 15,
+    "officialSunday": 10,
+    "appSunday": 15,
+    "stations": 2,
+    "officialKm": 3.23,
+    "appKm": 3.57
+   },
+   {
+    "from": "noida_sector_145",
+    "to": "noida_sector_148",
+    "official": 20,
+    "app": 20,
+    "officialSunday": 15,
+    "appSunday": 20,
+    "stations": 3,
+    "officialKm": 4.85,
+    "appKm": 5.38
+   },
+   {
+    "from": "noida_sector_145",
+    "to": "knowledge_park_2",
+    "official": 20,
+    "app": 25,
+    "officialSunday": 15,
+    "appSunday": 25,
+    "stations": 4,
+    "officialKm": 7.82,
+    "appKm": 8.2
+   },
+   {
+    "from": "noida_sector_145",
+    "to": "pari_chowk",
+    "official": 20,
+    "app": 30,
+    "officialSunday": 15,
+    "appSunday": 30,
+    "stations": 5,
+    "officialKm": 8.92,
+    "appKm": 9.38
+   },
+   {
+    "from": "noida_sector_145",
+    "to": "alpha_1",
+    "official": 20,
+    "app": 30,
+    "officialSunday": 15,
+    "appSunday": 30,
+    "stations": 6,
+    "officialKm": 10.04,
+    "appKm": 10.44
+   },
+   {
+    "from": "noida_sector_145",
+    "to": "delta_1",
+    "official": 30,
+    "app": 40,
+    "officialSunday": 20,
+    "appSunday": 40,
+    "stations": 7,
+    "officialKm": 11.56,
+    "appKm": 12.14
+   },
+   {
+    "from": "noida_sector_145",
+    "to": "gnida_office",
+    "official": 30,
+    "app": 40,
+    "officialSunday": 20,
+    "appSunday": 40,
+    "stations": 8,
+    "officialKm": 12.83,
+    "appKm": 13.55
+   },
+   {
+    "from": "noida_sector_145",
+    "to": "depot_greater_noida",
+    "official": 30,
+    "app": 40,
+    "officialSunday": 20,
+    "appSunday": 40,
+    "stations": 9,
+    "officialKm": 13.69,
+    "appKm": 14.53
+   },
+   {
+    "from": "noida_sector_146",
+    "to": "noida_sector_147",
+    "official": 10,
+    "app": 10,
+    "officialSunday": 10,
+    "appSunday": 10,
+    "stations": 1,
+    "officialKm": 1.5,
+    "appKm": 1.69
+   },
+   {
+    "from": "noida_sector_146",
+    "to": "noida_sector_148",
+    "official": 15,
+    "app": 15,
+    "officialSunday": 10,
+    "appSunday": 15,
+    "stations": 2,
+    "officialKm": 3.12,
+    "appKm": 3.5
+   },
+   {
+    "from": "noida_sector_146",
+    "to": "knowledge_park_2",
+    "official": 20,
+    "app": 25,
+    "officialSunday": 15,
+    "appSunday": 25,
+    "stations": 3,
+    "officialKm": 6.09,
+    "appKm": 6.32
+   },
+   {
+    "from": "noida_sector_146",
+    "to": "pari_chowk",
+    "official": 20,
+    "app": 25,
+    "officialSunday": 15,
+    "appSunday": 25,
+    "stations": 4,
+    "officialKm": 7.19,
+    "appKm": 7.5
+   },
+   {
+    "from": "noida_sector_146",
+    "to": "alpha_1",
+    "official": 20,
+    "app": 25,
+    "officialSunday": 15,
+    "appSunday": 25,
+    "stations": 5,
+    "officialKm": 8.31,
+    "appKm": 8.56
+   },
+   {
+    "from": "noida_sector_146",
+    "to": "delta_1",
+    "official": 20,
+    "app": 30,
+    "officialSunday": 15,
+    "appSunday": 30,
+    "stations": 6,
+    "officialKm": 9.83,
+    "appKm": 10.26
+   },
+   {
+    "from": "noida_sector_146",
+    "to": "gnida_office",
+    "official": 30,
+    "app": 30,
+    "officialSunday": 20,
+    "appSunday": 30,
+    "stations": 7,
+    "officialKm": 11.1,
+    "appKm": 11.67
+   },
+   {
+    "from": "noida_sector_146",
+    "to": "depot_greater_noida",
+    "official": 30,
+    "app": 40,
+    "officialSunday": 20,
+    "appSunday": 40,
+    "stations": 8,
+    "officialKm": 11.96,
+    "appKm": 12.65
+   },
+   {
+    "from": "noida_sector_147",
+    "to": "noida_sector_148",
+    "official": 10,
+    "app": 10,
+    "officialSunday": 10,
+    "appSunday": 10,
+    "stations": 1,
+    "officialKm": 1.62,
+    "appKm": 1.81
+   },
+   {
+    "from": "noida_sector_147",
+    "to": "knowledge_park_2",
+    "official": 15,
+    "app": 20,
+    "officialSunday": 10,
+    "appSunday": 20,
+    "stations": 2,
+    "officialKm": 4.59,
+    "appKm": 4.63
+   },
+   {
+    "from": "noida_sector_147",
+    "to": "pari_chowk",
+    "official": 20,
+    "app": 20,
+    "officialSunday": 15,
+    "appSunday": 20,
+    "stations": 3,
+    "officialKm": 5.69,
+    "appKm": 5.81
+   },
+   {
+    "from": "noida_sector_147",
+    "to": "alpha_1",
+    "official": 20,
+    "app": 25,
+    "officialSunday": 15,
+    "appSunday": 25,
+    "stations": 4,
+    "officialKm": 6.81,
+    "appKm": 6.87
+   },
+   {
+    "from": "noida_sector_147",
+    "to": "delta_1",
+    "official": 20,
+    "app": 25,
+    "officialSunday": 15,
+    "appSunday": 25,
+    "stations": 5,
+    "officialKm": 8.33,
+    "appKm": 8.57
+   },
+   {
+    "from": "noida_sector_147",
+    "to": "gnida_office",
+    "official": 20,
+    "app": 30,
+    "officialSunday": 15,
+    "appSunday": 30,
+    "stations": 6,
+    "officialKm": 9.6,
+    "appKm": 9.98
+   },
+   {
+    "from": "noida_sector_147",
+    "to": "depot_greater_noida",
+    "official": 30,
+    "app": 30,
+    "officialSunday": 20,
+    "appSunday": 30,
+    "stations": 7,
+    "officialKm": 10.46,
+    "appKm": 10.96
+   },
+   {
+    "from": "noida_sector_148",
+    "to": "knowledge_park_2",
+    "official": 10,
+    "app": 15,
+    "officialSunday": 10,
+    "appSunday": 15,
+    "stations": 1,
+    "officialKm": 2.97,
+    "appKm": 2.82
+   },
+   {
+    "from": "noida_sector_148",
+    "to": "pari_chowk",
+    "official": 15,
+    "app": 15,
+    "officialSunday": 10,
+    "appSunday": 15,
+    "stations": 2,
+    "officialKm": 4.07,
+    "appKm": 4
+   },
+   {
+    "from": "noida_sector_148",
+    "to": "alpha_1",
+    "official": 20,
+    "app": 20,
+    "officialSunday": 15,
+    "appSunday": 20,
+    "stations": 3,
+    "officialKm": 5.19,
+    "appKm": 5.06
+   },
+   {
+    "from": "noida_sector_148",
+    "to": "delta_1",
+    "official": 20,
+    "app": 25,
+    "officialSunday": 15,
+    "appSunday": 25,
+    "stations": 4,
+    "officialKm": 6.71,
+    "appKm": 6.76
+   },
+   {
+    "from": "noida_sector_148",
+    "to": "gnida_office",
+    "official": 20,
+    "app": 25,
+    "officialSunday": 15,
+    "appSunday": 25,
+    "stations": 5,
+    "officialKm": 7.98,
+    "appKm": 8.17
+   },
+   {
+    "from": "noida_sector_148",
+    "to": "depot_greater_noida",
+    "official": 20,
+    "app": 30,
+    "officialSunday": 15,
+    "appSunday": 30,
+    "stations": 6,
+    "officialKm": 8.84,
+    "appKm": 9.15
+   },
+   {
+    "from": "knowledge_park_2",
+    "to": "pari_chowk",
+    "official": 10,
+    "app": 10,
+    "officialSunday": 10,
+    "appSunday": 10,
+    "stations": 1,
+    "officialKm": 1.1,
+    "appKm": 1.18
+   },
+   {
+    "from": "knowledge_park_2",
+    "to": "alpha_1",
+    "official": 15,
+    "app": 15,
+    "officialSunday": 10,
+    "appSunday": 15,
+    "stations": 2,
+    "officialKm": 2.22,
+    "appKm": 2.24
+   },
+   {
+    "from": "knowledge_park_2",
+    "to": "delta_1",
+    "official": 20,
+    "app": 15,
+    "officialSunday": 15,
+    "appSunday": 15,
+    "stations": 3,
+    "officialKm": 3.74,
+    "appKm": 3.94
+   },
+   {
+    "from": "knowledge_park_2",
+    "to": "gnida_office",
+    "official": 20,
+    "app": 20,
+    "officialSunday": 15,
+    "appSunday": 20,
+    "stations": 4,
+    "officialKm": 5.01,
+    "appKm": 5.35
+   },
+   {
+    "from": "knowledge_park_2",
+    "to": "depot_greater_noida",
+    "official": 20,
+    "app": 25,
+    "officialSunday": 15,
+    "appSunday": 25,
+    "stations": 5,
+    "officialKm": 5.87,
+    "appKm": 6.33
+   },
+   {
+    "from": "pari_chowk",
+    "to": "alpha_1",
+    "official": 10,
+    "app": 10,
+    "officialSunday": 10,
+    "appSunday": 10,
+    "stations": 1,
+    "officialKm": 1.12,
+    "appKm": 1.06
+   },
+   {
+    "from": "pari_chowk",
+    "to": "delta_1",
+    "official": 15,
+    "app": 15,
+    "officialSunday": 10,
+    "appSunday": 15,
+    "stations": 2,
+    "officialKm": 2.64,
+    "appKm": 2.76
+   },
+   {
+    "from": "pari_chowk",
+    "to": "gnida_office",
+    "official": 20,
+    "app": 20,
+    "officialSunday": 15,
+    "appSunday": 20,
+    "stations": 3,
+    "officialKm": 3.91,
+    "appKm": 4.17
+   },
+   {
+    "from": "pari_chowk",
+    "to": "depot_greater_noida",
+    "official": 20,
+    "app": 20,
+    "officialSunday": 15,
+    "appSunday": 20,
+    "stations": 4,
+    "officialKm": 4.77,
+    "appKm": 5.15
+   },
+   {
+    "from": "alpha_1",
+    "to": "delta_1",
+    "official": 10,
+    "app": 10,
+    "officialSunday": 10,
+    "appSunday": 10,
+    "stations": 1,
+    "officialKm": 1.52,
+    "appKm": 1.7
+   },
+   {
+    "from": "alpha_1",
+    "to": "gnida_office",
+    "official": 15,
+    "app": 15,
+    "officialSunday": 10,
+    "appSunday": 15,
+    "stations": 2,
+    "officialKm": 2.79,
+    "appKm": 3.11
+   },
+   {
+    "from": "alpha_1",
+    "to": "depot_greater_noida",
+    "official": 20,
+    "app": 20,
+    "officialSunday": 15,
+    "appSunday": 20,
+    "stations": 3,
+    "officialKm": 3.65,
+    "appKm": 4.09
+   },
+   {
+    "from": "delta_1",
+    "to": "gnida_office",
+    "official": 10,
+    "app": 10,
+    "officialSunday": 10,
+    "appSunday": 10,
+    "stations": 1,
+    "officialKm": 1.27,
+    "appKm": 1.41
+   },
+   {
+    "from": "delta_1",
+    "to": "depot_greater_noida",
+    "official": 15,
+    "app": 15,
+    "officialSunday": 10,
+    "appSunday": 15,
+    "stations": 2,
+    "officialKm": 2.13,
+    "appKm": 2.39
+   },
+   {
+    "from": "gnida_office",
+    "to": "depot_greater_noida",
+    "official": 10,
+    "app": 10,
+    "officialSunday": 10,
+    "appSunday": 10,
+    "stations": 1,
+    "officialKm": 0.86,
+    "appKm": 0.98
+   }
+  ],
+  "mismatches": [
+   "124 of 210 Mon-Sat pairs and 190 of 210 Sunday pairs differ. The app prices the Aqua Line by km (10/15/20/25/30/40/45/50 at 2/4/6/9/12/15/18 km, an old estimate) and has no Sunday table for it (the Delhi sunday slabs do not apply to the operator table). NMRC charges by stations travelled; the planner reproduces the station-count slabs for all 210 pairs. E.g. Sector 51–NSEZ (5 stations) official 20, app 25; Sector 51–Pari Chowk (16) official 40, app 50; Sector 50–Sector 81 (3) official 20, app 15."
+  ],
+  "pairsAvailable": true,
+  "notes": "Station-count slabs reproduce every pair, so either wire NOIDA_PAIRS/NOIDA_PAIRS_SUNDAY or just switch the NMRC operator table to mode stations with the slabs above plus a sunday block. Same-station exit minimum Rs 10. The planner page is server-rendered HTML (no JSON API); the EncryptString endpoint is a plain encoder, not a CAPTCHA challenge."
+ },
+ "rapid_metro_gurugram": {
+  "operator": "Rapid Metro Gurugram (run by DMRC for HMRTC)",
+  "source": "DMRC journey planner API https://backend.delhimetrorail.com/api/v2/en/station_route/{from}/{to}/least-distance/{datetime} (Rapid stations PH1, DL2, DL3, BEL, GAT, MAL, S55, AIT, S53, SUL, SKRP); DMRC fare page says Rs 20",
+  "asOf": "2026-12-07",
+  "method": "API, all 110 ordered pairs; RAPID_PAIRS in src/cities/delhi.fares.ts (scripts/delhi_fares.py)",
+  "slabsOfficial": "API: Rs 20 within the network except Rs 35 between the Phase-2 stations Sector 53-54 / Sector 54 Chowk / Sector 55-56 and the loop stations Belvedere Towers / Cyber City / Moulsari Avenue (both ways); third-party guides likewise give Rs 20 within a phase and Rs 35 between Phase 1 and Phase 2",
+  "cardDiscount": 0,
+  "samples": [
+   {
+    "from": "sector_55_56",
+    "to": "sikandarpur",
+    "official": 31,
+    "app": 20,
+    "appLines": "rapid"
+   },
+   {
+    "from": "sector_54_chowk",
+    "to": "sector_55_56",
+    "official": 20,
+    "app": 20,
+    "appLines": "rapid"
+   },
+   {
+    "from": "sector_54_chowk",
+    "to": "sikandarpur",
+    "official": 31,
+    "app": 20,
+    "appLines": "rapid"
+   },
+   {
+    "from": "sector_53_54",
+    "to": "sector_55_56",
+    "official": 20,
+    "app": 20,
+    "appLines": "rapid"
+   },
+   {
+    "from": "sector_53_54",
+    "to": "sector_54_chowk",
+    "official": 20,
+    "app": 20,
+    "appLines": "rapid"
+   },
+   {
+    "from": "sector_53_54",
+    "to": "sikandarpur",
+    "official": 31,
+    "app": 20,
+    "appLines": "rapid"
+   },
+   {
+    "from": "sector_42_43",
+    "to": "sector_55_56",
+    "official": 20,
+    "app": 20,
+    "appLines": "rapid"
+   },
+   {
+    "from": "sector_42_43",
+    "to": "sector_54_chowk",
+    "official": 20,
+    "app": 20,
+    "appLines": "rapid"
+   },
+   {
+    "from": "sector_42_43",
+    "to": "sector_53_54",
+    "official": 20,
+    "app": 20,
+    "appLines": "rapid"
+   },
+   {
+    "from": "sector_42_43",
+    "to": "sikandarpur",
+    "official": 31,
+    "app": 20,
+    "appLines": "rapid"
+   },
+   {
+    "from": "dlf_phase_1",
+    "to": "sector_55_56",
+    "official": 20,
+    "app": 20,
+    "appLines": "rapid"
+   },
+   {
+    "from": "dlf_phase_1",
+    "to": "sector_54_chowk",
+    "official": 20,
+    "app": 20,
+    "appLines": "rapid"
+   },
+   {
+    "from": "dlf_phase_1",
+    "to": "sector_53_54",
+    "official": 20,
+    "app": 20,
+    "appLines": "rapid"
+   },
+   {
+    "from": "dlf_phase_1",
+    "to": "sector_42_43",
+    "official": 20,
+    "app": 20,
+    "appLines": "rapid"
+   },
+   {
+    "from": "dlf_phase_1",
+    "to": "sikandarpur",
+    "official": 31,
+    "app": 20,
+    "appLines": "rapid"
+   },
+   {
+    "from": "dlf_phase_1",
+    "to": "dlf_phase_2",
+    "official": 20,
+    "app": 20,
+    "appLines": "rapid"
+   },
+   {
+    "from": "dlf_phase_1",
+    "to": "moulsari_avenue",
+    "official": 20,
+    "app": 20,
+    "appLines": "rapid+rapid_loop"
+   },
+   {
+    "from": "dlf_phase_1",
+    "to": "phase_3",
+    "official": 20,
+    "app": 20,
+    "appLines": "rapid+rapid_loop"
+   },
+   {
+    "from": "dlf_phase_2",
+    "to": "sector_55_56",
+    "official": 20,
+    "app": 20,
+    "appLines": "rapid"
+   },
+   {
+    "from": "dlf_phase_2",
+    "to": "sector_54_chowk",
+    "official": 20,
+    "app": 20,
+    "appLines": "rapid"
+   },
+   {
+    "from": "dlf_phase_2",
+    "to": "sector_53_54",
+    "official": 20,
+    "app": 20,
+    "appLines": "rapid"
+   },
+   {
+    "from": "dlf_phase_2",
+    "to": "sector_42_43",
+    "official": 20,
+    "app": 20,
+    "appLines": "rapid"
+   },
+   {
+    "from": "dlf_phase_2",
+    "to": "sikandarpur",
+    "official": 31,
+    "app": 20,
+    "appLines": "rapid"
+   },
+   {
+    "from": "dlf_phase_2",
+    "to": "moulsari_avenue",
+    "official": 20,
+    "app": 20,
+    "appLines": "rapid_loop"
+   },
+   {
+    "from": "dlf_phase_2",
+    "to": "phase_3",
+    "official": 20,
+    "app": 20,
+    "appLines": "rapid_loop"
+   },
+   {
+    "from": "belvedere_towers",
+    "to": "sector_55_56",
+    "official": 35,
+    "app": 20,
+    "appLines": "rapid_loop+rapid_back+rapid"
+   },
+   {
+    "from": "belvedere_towers",
+    "to": "sector_54_chowk",
+    "official": 35,
+    "app": 20,
+    "appLines": "rapid_loop+rapid_back+rapid"
+   },
+   {
+    "from": "belvedere_towers",
+    "to": "sector_53_54",
+    "official": 35,
+    "app": 20,
+    "appLines": "rapid_loop+rapid_back+rapid"
+   },
+   {
+    "from": "belvedere_towers",
+    "to": "sector_42_43",
+    "official": 20,
+    "app": 20,
+    "appLines": "rapid_loop+rapid_back+rapid"
+   },
+   {
+    "from": "belvedere_towers",
+    "to": "dlf_phase_1",
+    "official": 20,
+    "app": 20,
+    "appLines": "rapid_loop+rapid_back+rapid"
+   },
+   {
+    "from": "belvedere_towers",
+    "to": "sikandarpur",
+    "official": 31,
+    "app": 20,
+    "appLines": "rapid_loop+rapid_back+rapid"
+   },
+   {
+    "from": "belvedere_towers",
+    "to": "dlf_phase_2",
+    "official": 20,
+    "app": 20,
+    "appLines": "rapid_loop+rapid_back"
+   },
+   {
+    "from": "belvedere_towers",
+    "to": "cyber_city",
+    "official": 20,
+    "app": 20,
+    "appLines": "rapid_loop"
+   },
+   {
+    "from": "belvedere_towers",
+    "to": "moulsari_avenue",
+    "official": 20,
+    "app": 20,
+    "appLines": "rapid_loop"
+   },
+   {
+    "from": "belvedere_towers",
+    "to": "phase_3",
+    "official": 20,
+    "app": 20,
+    "appLines": "rapid_loop"
+   },
+   {
+    "from": "cyber_city",
+    "to": "sector_55_56",
+    "official": 35,
+    "app": 20,
+    "appLines": "rapid_loop+rapid_back+rapid"
+   },
+   {
+    "from": "cyber_city",
+    "to": "sector_54_chowk",
+    "official": 35,
+    "app": 20,
+    "appLines": "rapid_loop+rapid_back+rapid"
+   },
+   {
+    "from": "cyber_city",
+    "to": "sector_53_54",
+    "official": 35,
+    "app": 20,
+    "appLines": "rapid_loop+rapid_back+rapid"
+   },
+   {
+    "from": "cyber_city",
+    "to": "sector_42_43",
+    "official": 20,
+    "app": 20,
+    "appLines": "rapid_loop+rapid_back+rapid"
+   },
+   {
+    "from": "cyber_city",
+    "to": "dlf_phase_1",
+    "official": 20,
+    "app": 20,
+    "appLines": "rapid_loop+rapid_back+rapid"
+   },
+   {
+    "from": "cyber_city",
+    "to": "sikandarpur",
+    "official": 31,
+    "app": 20,
+    "appLines": "rapid_loop+rapid_back+rapid"
+   },
+   {
+    "from": "cyber_city",
+    "to": "dlf_phase_2",
+    "official": 20,
+    "app": 20,
+    "appLines": "rapid_loop+rapid_back"
+   },
+   {
+    "from": "cyber_city",
+    "to": "moulsari_avenue",
+    "official": 20,
+    "app": 20,
+    "appLines": "rapid_loop"
+   },
+   {
+    "from": "cyber_city",
+    "to": "phase_3",
+    "official": 20,
+    "app": 20,
+    "appLines": "rapid_loop"
+   },
+   {
+    "from": "moulsari_avenue",
+    "to": "sector_55_56",
+    "official": 35,
+    "app": 20,
+    "appLines": "rapid_loop+rapid_back+rapid"
+   },
+   {
+    "from": "moulsari_avenue",
+    "to": "sector_54_chowk",
+    "official": 35,
+    "app": 20,
+    "appLines": "rapid_loop+rapid_back+rapid"
+   },
+   {
+    "from": "moulsari_avenue",
+    "to": "sector_53_54",
+    "official": 35,
+    "app": 20,
+    "appLines": "rapid_loop+rapid_back+rapid"
+   },
+   {
+    "from": "moulsari_avenue",
+    "to": "sector_42_43",
+    "official": 20,
+    "app": 20,
+    "appLines": "rapid_loop+rapid_back+rapid"
+   },
+   {
+    "from": "moulsari_avenue",
+    "to": "sikandarpur",
+    "official": 31,
+    "app": 20,
+    "appLines": "rapid_loop+rapid_back+rapid"
+   },
+   {
+    "from": "moulsari_avenue",
+    "to": "phase_3",
+    "official": 20,
+    "app": 20,
+    "appLines": "rapid_loop"
+   },
+   {
+    "from": "phase_3",
+    "to": "sector_55_56",
+    "official": 20,
+    "app": 20,
+    "appLines": "rapid_back+rapid"
+   },
+   {
+    "from": "phase_3",
+    "to": "sector_54_chowk",
+    "official": 20,
+    "app": 20,
+    "appLines": "rapid_back+rapid"
+   },
+   {
+    "from": "phase_3",
+    "to": "sector_53_54",
+    "official": 20,
+    "app": 20,
+    "appLines": "rapid_back+rapid"
+   },
+   {
+    "from": "phase_3",
+    "to": "sector_42_43",
+    "official": 20,
+    "app": 20,
+    "appLines": "rapid_back+rapid"
+   },
+   {
+    "from": "phase_3",
+    "to": "sikandarpur",
+    "official": 31,
+    "app": 20,
+    "appLines": "rapid_back+rapid"
+   }
+  ],
+  "mismatches": [
+   "9 pairs official Rs 35 where the app charges Rs 20 (flat). Pairs with Sikanderpur: the API gives Rs 31 (DMRC Rs 11 minimum + Rs 20, it prices from the Yellow Line station code SKRP), except Sikanderpur-DLF Phase 1 Rs 20; RAPID_PAIRS takes Rs 11 off (Rs 20), matching the app. Sector 55-56 -> DLF Phase 1 answers Rs 0 (API bug; reverse Rs 20).",
+   "belvedere_towers-sector_55_56: official 35, app 20",
+   "belvedere_towers-sector_54_chowk: official 35, app 20",
+   "belvedere_towers-sector_53_54: official 35, app 20",
+   "cyber_city-sector_55_56: official 35, app 20",
+   "cyber_city-sector_54_chowk: official 35, app 20",
+   "cyber_city-sector_53_54: official 35, app 20",
+   "moulsari_avenue-sector_55_56: official 35, app 20",
+   "moulsari_avenue-sector_54_chowk: official 35, app 20",
+   "moulsari_avenue-sector_53_54: official 35, app 20"
+  ],
+  "pairsAvailable": true,
+  "notes": "Asymmetric/odd API answers make this table semi-official; the DMRC fare page only says \"Rs. 20/- only\". If you prefer the fare page, keep flat Rs 20; if the API, wire RAPID_PAIRS into the Rapid operator table. No Sunday reduction observed (API same on Sunday not checked for Rapid)."
+ },
+ "lucknow": {
+  "operator": "UPMRC",
+  "source": "https://portal.upmetrorail.com/en/api/v2/travel_distance_time_fare/{cityId}/{from}/{to}/",
+  "asOf": "2026-12-07",
+  "method": "GET UPMRC fare API (open JSON, no key) for every pair, both directions; station codes from /stations_by_keyword/{cityId}/{A..Z}/ — scripts/upmrc_fares.py",
+  "slabsOfficial": {
+   "mode": "stations",
+   "slabs": [
+    {
+     "upTo": 1,
+     "fare": 10
+    },
+    {
+     "upTo": 2,
+     "fare": 15
+    },
+    {
+     "upTo": 6,
+     "fare": 20
+    },
+    {
+     "upTo": 9,
+     "fare": 30
+    },
+    {
+     "upTo": 13,
+     "fare": 40
+    },
+    {
+     "upTo": 17,
+     "fare": 50
+    },
+    {
+     "upTo": 999,
+     "fare": 60
+    }
+   ]
+  },
+  "cardDiscount": 0.1,
+  "cardSource": "UPMRC Save While You Travel (pages/save-while-you-travel): flat 10% with GoSmart card",
+  "samples": [
+   {
+    "from": "ccs_airport",
+    "to": "amausi",
+    "official": 10,
+    "app": 10
+   },
+   {
+    "from": "ccs_airport",
+    "to": "transport_nagar",
+    "official": 15,
+    "app": 15
+   },
+   {
+    "from": "ccs_airport",
+    "to": "krishna_nagar",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "ccs_airport",
+    "to": "singar_nagar",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "ccs_airport",
+    "to": "alambagh",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "ccs_airport",
+    "to": "alambagh_bus_station",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "ccs_airport",
+    "to": "mawaiya",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "ccs_airport",
+    "to": "durgapuri",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "ccs_airport",
+    "to": "charbagh",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "ccs_airport",
+    "to": "hussainganj",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "ccs_airport",
+    "to": "sachivalaya",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "ccs_airport",
+    "to": "hazratganj",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "ccs_airport",
+    "to": "kd_singh_babu_stadium",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "ccs_airport",
+    "to": "vishwavidyalaya",
+    "official": 50,
+    "app": 50
+   },
+   {
+    "from": "ccs_airport",
+    "to": "it_college",
+    "official": 50,
+    "app": 50
+   },
+   {
+    "from": "ccs_airport",
+    "to": "badshah_nagar",
+    "official": 50,
+    "app": 50
+   },
+   {
+    "from": "ccs_airport",
+    "to": "lekhraj_market",
+    "official": 50,
+    "app": 50
+   },
+   {
+    "from": "ccs_airport",
+    "to": "bhootnath_market",
+    "official": 60,
+    "app": 60
+   },
+   {
+    "from": "ccs_airport",
+    "to": "indira_nagar",
+    "official": 60,
+    "app": 60
+   },
+   {
+    "from": "ccs_airport",
+    "to": "munshipulia",
+    "official": 60,
+    "app": 60
+   },
+   {
+    "from": "amausi",
+    "to": "transport_nagar",
+    "official": 10,
+    "app": 10
+   },
+   {
+    "from": "amausi",
+    "to": "krishna_nagar",
+    "official": 15,
+    "app": 15
+   },
+   {
+    "from": "amausi",
+    "to": "singar_nagar",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "amausi",
+    "to": "alambagh",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "amausi",
+    "to": "alambagh_bus_station",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "amausi",
+    "to": "mawaiya",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "amausi",
+    "to": "durgapuri",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "amausi",
+    "to": "charbagh",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "amausi",
+    "to": "hussainganj",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "amausi",
+    "to": "sachivalaya",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "amausi",
+    "to": "hazratganj",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "amausi",
+    "to": "kd_singh_babu_stadium",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "amausi",
+    "to": "vishwavidyalaya",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "amausi",
+    "to": "it_college",
+    "official": 50,
+    "app": 50
+   },
+   {
+    "from": "amausi",
+    "to": "badshah_nagar",
+    "official": 50,
+    "app": 50
+   },
+   {
+    "from": "amausi",
+    "to": "lekhraj_market",
+    "official": 50,
+    "app": 50
+   },
+   {
+    "from": "amausi",
+    "to": "bhootnath_market",
+    "official": 50,
+    "app": 50
+   },
+   {
+    "from": "amausi",
+    "to": "indira_nagar",
+    "official": 60,
+    "app": 60
+   },
+   {
+    "from": "amausi",
+    "to": "munshipulia",
+    "official": 60,
+    "app": 60
+   },
+   {
+    "from": "transport_nagar",
+    "to": "krishna_nagar",
+    "official": 10,
+    "app": 10
+   },
+   {
+    "from": "transport_nagar",
+    "to": "singar_nagar",
+    "official": 15,
+    "app": 15
+   },
+   {
+    "from": "transport_nagar",
+    "to": "alambagh",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "transport_nagar",
+    "to": "alambagh_bus_station",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "transport_nagar",
+    "to": "mawaiya",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "transport_nagar",
+    "to": "durgapuri",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "transport_nagar",
+    "to": "charbagh",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "transport_nagar",
+    "to": "hussainganj",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "transport_nagar",
+    "to": "sachivalaya",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "transport_nagar",
+    "to": "hazratganj",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "transport_nagar",
+    "to": "kd_singh_babu_stadium",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "transport_nagar",
+    "to": "vishwavidyalaya",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "transport_nagar",
+    "to": "it_college",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "transport_nagar",
+    "to": "badshah_nagar",
+    "official": 50,
+    "app": 50
+   },
+   {
+    "from": "transport_nagar",
+    "to": "lekhraj_market",
+    "official": 50,
+    "app": 50
+   },
+   {
+    "from": "transport_nagar",
+    "to": "bhootnath_market",
+    "official": 50,
+    "app": 50
+   },
+   {
+    "from": "transport_nagar",
+    "to": "indira_nagar",
+    "official": 50,
+    "app": 50
+   },
+   {
+    "from": "transport_nagar",
+    "to": "munshipulia",
+    "official": 60,
+    "app": 60
+   },
+   {
+    "from": "krishna_nagar",
+    "to": "singar_nagar",
+    "official": 10,
+    "app": 10
+   },
+   {
+    "from": "krishna_nagar",
+    "to": "alambagh",
+    "official": 15,
+    "app": 15
+   },
+   {
+    "from": "krishna_nagar",
+    "to": "alambagh_bus_station",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "krishna_nagar",
+    "to": "mawaiya",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "krishna_nagar",
+    "to": "durgapuri",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "krishna_nagar",
+    "to": "charbagh",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "krishna_nagar",
+    "to": "hussainganj",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "krishna_nagar",
+    "to": "sachivalaya",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "krishna_nagar",
+    "to": "hazratganj",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "krishna_nagar",
+    "to": "kd_singh_babu_stadium",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "krishna_nagar",
+    "to": "vishwavidyalaya",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "krishna_nagar",
+    "to": "it_college",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "krishna_nagar",
+    "to": "badshah_nagar",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "krishna_nagar",
+    "to": "lekhraj_market",
+    "official": 50,
+    "app": 50
+   },
+   {
+    "from": "krishna_nagar",
+    "to": "bhootnath_market",
+    "official": 50,
+    "app": 50
+   },
+   {
+    "from": "krishna_nagar",
+    "to": "indira_nagar",
+    "official": 50,
+    "app": 50
+   },
+   {
+    "from": "krishna_nagar",
+    "to": "munshipulia",
+    "official": 50,
+    "app": 50
+   },
+   {
+    "from": "singar_nagar",
+    "to": "alambagh",
+    "official": 10,
+    "app": 10
+   },
+   {
+    "from": "singar_nagar",
+    "to": "alambagh_bus_station",
+    "official": 15,
+    "app": 15
+   },
+   {
+    "from": "singar_nagar",
+    "to": "mawaiya",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "singar_nagar",
+    "to": "durgapuri",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "singar_nagar",
+    "to": "charbagh",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "singar_nagar",
+    "to": "hussainganj",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "singar_nagar",
+    "to": "sachivalaya",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "singar_nagar",
+    "to": "hazratganj",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "singar_nagar",
+    "to": "kd_singh_babu_stadium",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "singar_nagar",
+    "to": "vishwavidyalaya",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "singar_nagar",
+    "to": "it_college",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "singar_nagar",
+    "to": "badshah_nagar",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "singar_nagar",
+    "to": "lekhraj_market",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "singar_nagar",
+    "to": "bhootnath_market",
+    "official": 50,
+    "app": 50
+   },
+   {
+    "from": "singar_nagar",
+    "to": "indira_nagar",
+    "official": 50,
+    "app": 50
+   },
+   {
+    "from": "singar_nagar",
+    "to": "munshipulia",
+    "official": 50,
+    "app": 50
+   },
+   {
+    "from": "alambagh",
+    "to": "alambagh_bus_station",
+    "official": 10,
+    "app": 10
+   },
+   {
+    "from": "alambagh",
+    "to": "mawaiya",
+    "official": 15,
+    "app": 15
+   },
+   {
+    "from": "alambagh",
+    "to": "durgapuri",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "alambagh",
+    "to": "charbagh",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "alambagh",
+    "to": "hussainganj",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "alambagh",
+    "to": "sachivalaya",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "alambagh",
+    "to": "hazratganj",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "alambagh",
+    "to": "kd_singh_babu_stadium",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "alambagh",
+    "to": "vishwavidyalaya",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "alambagh",
+    "to": "it_college",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "alambagh",
+    "to": "badshah_nagar",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "alambagh",
+    "to": "lekhraj_market",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "alambagh",
+    "to": "bhootnath_market",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "alambagh",
+    "to": "indira_nagar",
+    "official": 50,
+    "app": 50
+   },
+   {
+    "from": "alambagh",
+    "to": "munshipulia",
+    "official": 50,
+    "app": 50
+   },
+   {
+    "from": "alambagh_bus_station",
+    "to": "mawaiya",
+    "official": 10,
+    "app": 10
+   },
+   {
+    "from": "alambagh_bus_station",
+    "to": "durgapuri",
+    "official": 15,
+    "app": 15
+   },
+   {
+    "from": "alambagh_bus_station",
+    "to": "charbagh",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "alambagh_bus_station",
+    "to": "hussainganj",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "alambagh_bus_station",
+    "to": "sachivalaya",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "alambagh_bus_station",
+    "to": "hazratganj",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "alambagh_bus_station",
+    "to": "kd_singh_babu_stadium",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "alambagh_bus_station",
+    "to": "vishwavidyalaya",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "alambagh_bus_station",
+    "to": "it_college",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "alambagh_bus_station",
+    "to": "badshah_nagar",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "alambagh_bus_station",
+    "to": "lekhraj_market",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "alambagh_bus_station",
+    "to": "bhootnath_market",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "alambagh_bus_station",
+    "to": "indira_nagar",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "alambagh_bus_station",
+    "to": "munshipulia",
+    "official": 50,
+    "app": 50
+   },
+   {
+    "from": "mawaiya",
+    "to": "durgapuri",
+    "official": 10,
+    "app": 10
+   },
+   {
+    "from": "mawaiya",
+    "to": "charbagh",
+    "official": 15,
+    "app": 15
+   },
+   {
+    "from": "mawaiya",
+    "to": "hussainganj",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "mawaiya",
+    "to": "sachivalaya",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "mawaiya",
+    "to": "hazratganj",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "mawaiya",
+    "to": "kd_singh_babu_stadium",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "mawaiya",
+    "to": "vishwavidyalaya",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "mawaiya",
+    "to": "it_college",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "mawaiya",
+    "to": "badshah_nagar",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "mawaiya",
+    "to": "lekhraj_market",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "mawaiya",
+    "to": "bhootnath_market",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "mawaiya",
+    "to": "indira_nagar",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "mawaiya",
+    "to": "munshipulia",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "durgapuri",
+    "to": "charbagh",
+    "official": 10,
+    "app": 10
+   },
+   {
+    "from": "durgapuri",
+    "to": "hussainganj",
+    "official": 15,
+    "app": 15
+   },
+   {
+    "from": "durgapuri",
+    "to": "sachivalaya",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "durgapuri",
+    "to": "hazratganj",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "durgapuri",
+    "to": "kd_singh_babu_stadium",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "durgapuri",
+    "to": "vishwavidyalaya",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "durgapuri",
+    "to": "it_college",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "durgapuri",
+    "to": "badshah_nagar",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "durgapuri",
+    "to": "lekhraj_market",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "durgapuri",
+    "to": "bhootnath_market",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "durgapuri",
+    "to": "indira_nagar",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "durgapuri",
+    "to": "munshipulia",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "charbagh",
+    "to": "hussainganj",
+    "official": 10,
+    "app": 10
+   },
+   {
+    "from": "charbagh",
+    "to": "sachivalaya",
+    "official": 15,
+    "app": 15
+   },
+   {
+    "from": "charbagh",
+    "to": "hazratganj",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "charbagh",
+    "to": "kd_singh_babu_stadium",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "charbagh",
+    "to": "vishwavidyalaya",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "charbagh",
+    "to": "it_college",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "charbagh",
+    "to": "badshah_nagar",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "charbagh",
+    "to": "lekhraj_market",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "charbagh",
+    "to": "bhootnath_market",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "charbagh",
+    "to": "indira_nagar",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "charbagh",
+    "to": "munshipulia",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "hussainganj",
+    "to": "sachivalaya",
+    "official": 10,
+    "app": 10
+   },
+   {
+    "from": "hussainganj",
+    "to": "hazratganj",
+    "official": 15,
+    "app": 15
+   },
+   {
+    "from": "hussainganj",
+    "to": "kd_singh_babu_stadium",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "hussainganj",
+    "to": "vishwavidyalaya",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "hussainganj",
+    "to": "it_college",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "hussainganj",
+    "to": "badshah_nagar",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "hussainganj",
+    "to": "lekhraj_market",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "hussainganj",
+    "to": "bhootnath_market",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "hussainganj",
+    "to": "indira_nagar",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "hussainganj",
+    "to": "munshipulia",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "sachivalaya",
+    "to": "hazratganj",
+    "official": 10,
+    "app": 10
+   },
+   {
+    "from": "sachivalaya",
+    "to": "kd_singh_babu_stadium",
+    "official": 15,
+    "app": 15
+   },
+   {
+    "from": "sachivalaya",
+    "to": "vishwavidyalaya",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "sachivalaya",
+    "to": "it_college",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "sachivalaya",
+    "to": "badshah_nagar",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "sachivalaya",
+    "to": "lekhraj_market",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "sachivalaya",
+    "to": "bhootnath_market",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "sachivalaya",
+    "to": "indira_nagar",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "sachivalaya",
+    "to": "munshipulia",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "hazratganj",
+    "to": "kd_singh_babu_stadium",
+    "official": 10,
+    "app": 10
+   },
+   {
+    "from": "hazratganj",
+    "to": "vishwavidyalaya",
+    "official": 15,
+    "app": 15
+   },
+   {
+    "from": "hazratganj",
+    "to": "it_college",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "hazratganj",
+    "to": "badshah_nagar",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "hazratganj",
+    "to": "lekhraj_market",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "hazratganj",
+    "to": "bhootnath_market",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "hazratganj",
+    "to": "indira_nagar",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "hazratganj",
+    "to": "munshipulia",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "kd_singh_babu_stadium",
+    "to": "vishwavidyalaya",
+    "official": 10,
+    "app": 10
+   },
+   {
+    "from": "kd_singh_babu_stadium",
+    "to": "it_college",
+    "official": 15,
+    "app": 15
+   },
+   {
+    "from": "kd_singh_babu_stadium",
+    "to": "badshah_nagar",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "kd_singh_babu_stadium",
+    "to": "lekhraj_market",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "kd_singh_babu_stadium",
+    "to": "bhootnath_market",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "kd_singh_babu_stadium",
+    "to": "indira_nagar",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "kd_singh_babu_stadium",
+    "to": "munshipulia",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "vishwavidyalaya",
+    "to": "it_college",
+    "official": 10,
+    "app": 10
+   },
+   {
+    "from": "vishwavidyalaya",
+    "to": "badshah_nagar",
+    "official": 15,
+    "app": 15
+   },
+   {
+    "from": "vishwavidyalaya",
+    "to": "lekhraj_market",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "vishwavidyalaya",
+    "to": "bhootnath_market",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "vishwavidyalaya",
+    "to": "indira_nagar",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "vishwavidyalaya",
+    "to": "munshipulia",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "it_college",
+    "to": "badshah_nagar",
+    "official": 10,
+    "app": 10
+   },
+   {
+    "from": "it_college",
+    "to": "lekhraj_market",
+    "official": 15,
+    "app": 15
+   },
+   {
+    "from": "it_college",
+    "to": "bhootnath_market",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "it_college",
+    "to": "indira_nagar",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "it_college",
+    "to": "munshipulia",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "badshah_nagar",
+    "to": "lekhraj_market",
+    "official": 10,
+    "app": 10
+   },
+   {
+    "from": "badshah_nagar",
+    "to": "bhootnath_market",
+    "official": 15,
+    "app": 15
+   },
+   {
+    "from": "badshah_nagar",
+    "to": "indira_nagar",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "badshah_nagar",
+    "to": "munshipulia",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "lekhraj_market",
+    "to": "bhootnath_market",
+    "official": 10,
+    "app": 10
+   },
+   {
+    "from": "lekhraj_market",
+    "to": "indira_nagar",
+    "official": 15,
+    "app": 15
+   },
+   {
+    "from": "lekhraj_market",
+    "to": "munshipulia",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "bhootnath_market",
+    "to": "indira_nagar",
+    "official": 10,
+    "app": 10
+   },
+   {
+    "from": "bhootnath_market",
+    "to": "munshipulia",
+    "official": 15,
+    "app": 15
+   },
+   {
+    "from": "indira_nagar",
+    "to": "munshipulia",
+    "official": 10,
+    "app": 10
+   }
+  ],
+  "mismatches": [],
+  "pairsAvailable": true,
+  "notes": "All 210 pairs of the open Red Line (21 stations) equal the app (station-count slabs). Blue Line not open (not in the API). LUCKNOW_PAIRS written; optional to wire."
+ },
+ "kanpur": {
+  "operator": "UPMRC",
+  "source": "https://portal.upmetrorail.com/en/api/v2/travel_distance_time_fare/{cityId}/{from}/{to}/",
+  "asOf": "2026-12-07",
+  "method": "GET UPMRC fare API (open JSON, no key) for every pair, both directions; station codes from /stations_by_keyword/{cityId}/{A..Z}/ — scripts/upmrc_fares.py",
+  "slabsOfficial": {
+   "mode": "stations",
+   "slabs": [
+    {
+     "upTo": 1,
+     "fare": 10
+    },
+    {
+     "upTo": 2,
+     "fare": 15
+    },
+    {
+     "upTo": 6,
+     "fare": 20
+    },
+    {
+     "upTo": 9,
+     "fare": 30
+    },
+    {
+     "upTo": 13,
+     "fare": 40
+    },
+    {
+     "upTo": 17,
+     "fare": 50
+    },
+    {
+     "upTo": 999,
+     "fare": 60
+    }
+   ]
+  },
+  "cardDiscount": 0.05,
+  "cardSource": "UPMRC Save While You Travel, Kanpur section: \"Get flat 5% Discount on fare with your NCMC (Card)\" (checked 2026-12-07)",
+  "samples": [
+   {
+    "from": "iit_kanpur",
+    "to": "kalyanpur",
+    "official": 10,
+    "app": 10
+   },
+   {
+    "from": "iit_kanpur",
+    "to": "spm_hospital",
+    "official": 15,
+    "app": 15
+   },
+   {
+    "from": "iit_kanpur",
+    "to": "vishwavidyalaya",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "iit_kanpur",
+    "to": "gurudev_chauraha",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "iit_kanpur",
+    "to": "geeta_nagar",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "iit_kanpur",
+    "to": "rawatpur",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "iit_kanpur",
+    "to": "llr_hospital",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "iit_kanpur",
+    "to": "moti_jheel",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "iit_kanpur",
+    "to": "chunniganj",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "iit_kanpur",
+    "to": "naveen_market",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "iit_kanpur",
+    "to": "bada_chauraha",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "iit_kanpur",
+    "to": "nayaganj",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "iit_kanpur",
+    "to": "kanpur_central",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "kalyanpur",
+    "to": "spm_hospital",
+    "official": 10,
+    "app": 10
+   },
+   {
+    "from": "kalyanpur",
+    "to": "vishwavidyalaya",
+    "official": 15,
+    "app": 15
+   },
+   {
+    "from": "kalyanpur",
+    "to": "gurudev_chauraha",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "kalyanpur",
+    "to": "geeta_nagar",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "kalyanpur",
+    "to": "rawatpur",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "kalyanpur",
+    "to": "llr_hospital",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "kalyanpur",
+    "to": "moti_jheel",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "kalyanpur",
+    "to": "chunniganj",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "kalyanpur",
+    "to": "naveen_market",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "kalyanpur",
+    "to": "bada_chauraha",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "kalyanpur",
+    "to": "nayaganj",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "kalyanpur",
+    "to": "kanpur_central",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "spm_hospital",
+    "to": "vishwavidyalaya",
+    "official": 10,
+    "app": 10
+   },
+   {
+    "from": "spm_hospital",
+    "to": "gurudev_chauraha",
+    "official": 15,
+    "app": 15
+   },
+   {
+    "from": "spm_hospital",
+    "to": "geeta_nagar",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "spm_hospital",
+    "to": "rawatpur",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "spm_hospital",
+    "to": "llr_hospital",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "spm_hospital",
+    "to": "moti_jheel",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "spm_hospital",
+    "to": "chunniganj",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "spm_hospital",
+    "to": "naveen_market",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "spm_hospital",
+    "to": "bada_chauraha",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "spm_hospital",
+    "to": "nayaganj",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "spm_hospital",
+    "to": "kanpur_central",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "vishwavidyalaya",
+    "to": "gurudev_chauraha",
+    "official": 10,
+    "app": 10
+   },
+   {
+    "from": "vishwavidyalaya",
+    "to": "geeta_nagar",
+    "official": 15,
+    "app": 15
+   },
+   {
+    "from": "vishwavidyalaya",
+    "to": "rawatpur",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "vishwavidyalaya",
+    "to": "llr_hospital",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "vishwavidyalaya",
+    "to": "moti_jheel",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "vishwavidyalaya",
+    "to": "chunniganj",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "vishwavidyalaya",
+    "to": "naveen_market",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "vishwavidyalaya",
+    "to": "bada_chauraha",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "vishwavidyalaya",
+    "to": "nayaganj",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "vishwavidyalaya",
+    "to": "kanpur_central",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "gurudev_chauraha",
+    "to": "geeta_nagar",
+    "official": 10,
+    "app": 10
+   },
+   {
+    "from": "gurudev_chauraha",
+    "to": "rawatpur",
+    "official": 15,
+    "app": 15
+   },
+   {
+    "from": "gurudev_chauraha",
+    "to": "llr_hospital",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "gurudev_chauraha",
+    "to": "moti_jheel",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "gurudev_chauraha",
+    "to": "chunniganj",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "gurudev_chauraha",
+    "to": "naveen_market",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "gurudev_chauraha",
+    "to": "bada_chauraha",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "gurudev_chauraha",
+    "to": "nayaganj",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "gurudev_chauraha",
+    "to": "kanpur_central",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "geeta_nagar",
+    "to": "rawatpur",
+    "official": 10,
+    "app": 10
+   },
+   {
+    "from": "geeta_nagar",
+    "to": "llr_hospital",
+    "official": 15,
+    "app": 15
+   },
+   {
+    "from": "geeta_nagar",
+    "to": "moti_jheel",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "geeta_nagar",
+    "to": "chunniganj",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "geeta_nagar",
+    "to": "naveen_market",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "geeta_nagar",
+    "to": "bada_chauraha",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "geeta_nagar",
+    "to": "nayaganj",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "geeta_nagar",
+    "to": "kanpur_central",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "rawatpur",
+    "to": "llr_hospital",
+    "official": 10,
+    "app": 10
+   },
+   {
+    "from": "rawatpur",
+    "to": "moti_jheel",
+    "official": 15,
+    "app": 15
+   },
+   {
+    "from": "rawatpur",
+    "to": "chunniganj",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "rawatpur",
+    "to": "naveen_market",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "rawatpur",
+    "to": "bada_chauraha",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "rawatpur",
+    "to": "nayaganj",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "rawatpur",
+    "to": "kanpur_central",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "llr_hospital",
+    "to": "moti_jheel",
+    "official": 10,
+    "app": 10
+   },
+   {
+    "from": "llr_hospital",
+    "to": "chunniganj",
+    "official": 15,
+    "app": 15
+   },
+   {
+    "from": "llr_hospital",
+    "to": "naveen_market",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "llr_hospital",
+    "to": "bada_chauraha",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "llr_hospital",
+    "to": "nayaganj",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "llr_hospital",
+    "to": "kanpur_central",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "moti_jheel",
+    "to": "chunniganj",
+    "official": 10,
+    "app": 10
+   },
+   {
+    "from": "moti_jheel",
+    "to": "naveen_market",
+    "official": 15,
+    "app": 15
+   },
+   {
+    "from": "moti_jheel",
+    "to": "bada_chauraha",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "moti_jheel",
+    "to": "nayaganj",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "moti_jheel",
+    "to": "kanpur_central",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "chunniganj",
+    "to": "naveen_market",
+    "official": 10,
+    "app": 10
+   },
+   {
+    "from": "chunniganj",
+    "to": "bada_chauraha",
+    "official": 15,
+    "app": 15
+   },
+   {
+    "from": "chunniganj",
+    "to": "nayaganj",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "chunniganj",
+    "to": "kanpur_central",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "naveen_market",
+    "to": "bada_chauraha",
+    "official": 10,
+    "app": 10
+   },
+   {
+    "from": "naveen_market",
+    "to": "nayaganj",
+    "official": 15,
+    "app": 15
+   },
+   {
+    "from": "naveen_market",
+    "to": "kanpur_central",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "bada_chauraha",
+    "to": "nayaganj",
+    "official": 10,
+    "app": 10
+   },
+   {
+    "from": "bada_chauraha",
+    "to": "kanpur_central",
+    "official": 15,
+    "app": 15
+   },
+   {
+    "from": "nayaganj",
+    "to": "kanpur_central",
+    "official": 10,
+    "app": 10
+   }
+  ],
+  "mismatches": [
+   "cardDiscount: app 0.10, official 0.05 (NCMC)"
+  ],
+  "pairsAvailable": true,
+  "notes": "All 91 pairs of the open 14 stations (IIT Kanpur–Kanpur Central) equal the app. Naubasta extension still absent from the API on 2026-12-07. Card discount in the app (0.1) is wrong: 0.05."
+ },
+ "agra": {
+  "operator": "UPMRC",
+  "source": "https://portal.upmetrorail.com/en/api/v2/travel_distance_time_fare/{cityId}/{from}/{to}/",
+  "asOf": "2026-12-07",
+  "method": "GET UPMRC fare API (open JSON, no key) for every pair, both directions; station codes from /stations_by_keyword/{cityId}/{A..Z}/ — scripts/upmrc_fares.py",
+  "slabsOfficial": {
+   "mode": "stations",
+   "slabs": [
+    {
+     "upTo": 1,
+     "fare": 10
+    },
+    {
+     "upTo": 2,
+     "fare": 15
+    },
+    {
+     "upTo": 6,
+     "fare": 20
+    },
+    {
+     "upTo": 9,
+     "fare": 30
+    },
+    {
+     "upTo": 13,
+     "fare": 40
+    },
+    {
+     "upTo": 17,
+     "fare": 50
+    },
+    {
+     "upTo": 999,
+     "fare": 60
+    }
+   ]
+  },
+  "cardDiscount": 0.1,
+  "cardSource": "NPCI press release 2025 (10% on NCMC at tap-out); UPMRC Agra page lists none",
+  "samples": [
+   {
+    "from": "taj_east_gate",
+    "to": "shaheed_captain_shubham_gupta",
+    "official": 10,
+    "app": 10
+   },
+   {
+    "from": "taj_east_gate",
+    "to": "fatehabad_road",
+    "official": 15,
+    "app": 15
+   },
+   {
+    "from": "taj_east_gate",
+    "to": "taj_mahal",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "taj_east_gate",
+    "to": "dr_ambedkar_chowk",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "taj_east_gate",
+    "to": "mankameshwar",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "shaheed_captain_shubham_gupta",
+    "to": "fatehabad_road",
+    "official": 10,
+    "app": 10
+   },
+   {
+    "from": "shaheed_captain_shubham_gupta",
+    "to": "taj_mahal",
+    "official": 15,
+    "app": 15
+   },
+   {
+    "from": "shaheed_captain_shubham_gupta",
+    "to": "dr_ambedkar_chowk",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "shaheed_captain_shubham_gupta",
+    "to": "mankameshwar",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "fatehabad_road",
+    "to": "taj_mahal",
+    "official": 10,
+    "app": 10
+   },
+   {
+    "from": "fatehabad_road",
+    "to": "dr_ambedkar_chowk",
+    "official": 15,
+    "app": 15
+   },
+   {
+    "from": "fatehabad_road",
+    "to": "mankameshwar",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "taj_mahal",
+    "to": "dr_ambedkar_chowk",
+    "official": 10,
+    "app": 10
+   },
+   {
+    "from": "taj_mahal",
+    "to": "mankameshwar",
+    "official": 15,
+    "app": 15
+   },
+   {
+    "from": "dr_ambedkar_chowk",
+    "to": "mankameshwar",
+    "official": 10,
+    "app": 10
+   }
+  ],
+  "mismatches": [],
+  "pairsAvailable": true,
+  "notes": "All 15 pairs of the 6 open stations (Taj East Gate–Mankameshwar) equal the app. API name for dr_ambedkar_chowk is AGRA FORT (AFTM). Mankameshwar–ISBT not yet in the API."
+ },
+ "patna": {
+  "operator": "PMRCL (Patna Metro Rail Corporation)",
+  "source": "news only: oneindia.com 6 Oct 2025 (ISBT–Zero Mile Rs 15; New ISBT–Bhootnath Rs 30), patrika.com 4 Jul 2025 (Rs 15 for 0–3 km, Rs 30 for 3–6 km; Malahi Pakri–Patliputra Bus Terminal Rs 30)",
+  "asOf": "2026-12-07",
+  "method": "none official: patnametro.bihar.gov.in serves an expired TLS certificate (not fetched); no PMRCL chart, calculator or API found",
+  "slabsOfficial": null,
+  "slabsReported": "Rs 15 minimum (one station / 0–3 km), Rs 30 maximum",
+  "cardDiscount": null,
+  "samples": [
+   {
+    "from": "patliputra_bus_terminal",
+    "to": "zero_mile",
+    "official": 15,
+    "app": 15,
+    "officialSource": "news"
+   },
+   {
+    "from": "patliputra_bus_terminal",
+    "to": "bhootnath",
+    "official": 30,
+    "app": 15,
+    "officialSource": "news"
+   },
+   {
+    "from": "patliputra_bus_terminal",
+    "to": "malahi_pakri",
+    "official": 30,
+    "app": 30,
+    "officialSource": "news"
+   },
+   {
+    "from": "zero_mile",
+    "to": "bhootnath",
+    "official": null,
+    "app": 15
+   },
+   {
+    "from": "zero_mile",
+    "to": "malahi_pakri",
+    "official": null,
+    "app": 30
+   },
+   {
+    "from": "bhootnath",
+    "to": "malahi_pakri",
+    "official": null,
+    "app": 15
+   }
+  ],
+  "mismatches": [
+   "patliputra_bus_terminal–bhootnath: news Rs 30, app Rs 15 (app 2.69 km < its 3 km edge). The 3 km edge was inferred from this very pair; with the app's distances it falls on the wrong side. A station-count rule (1 station Rs 15, 2+ Rs 30) fits all three reported fares (and Business Standard: \"single station Rs 15, entire stretch Rs 30\")."
+  ],
+  "pairsAvailable": false,
+  "notes": "Unverifiable officially. Recommended (news-based): mode \"stations\", slabs [{upTo:1,fare:15},{upTo:999,fare:30}]. Khemnichak is not routable in the app (station not open), routes pass through it. No card discount reported."
+ },
+ "indore": {
+  "operator": "MPMRCL",
+  "source": "https://mpmetrorail.com/uploads/media/Fare_Chart_(English_Hindi)_Indore_Metro.pdf (official, created 5 Dec 2025, still the only chart on 2026-12-07; 5 stations Gandhi Nagar–Super Corridor 3)",
+  "asOf": "2026-12-07",
+  "method": "official PDF chart (5x5) for the first 5 stations; nothing official for the 16-station section open since 6 Sep 2026",
+  "slabsOfficial": {
+   "mode": "stations",
+   "slabs": [
+    {
+     "upTo": 2,
+     "fare": 20
+    },
+    {
+     "upTo": 5,
+     "fare": 30
+    }
+   ],
+   "note": "only these two slabs are shown officially; 6–8 Rs 40, 9–11 Rs 50, 12–14 Rs 60 from ETV Bharat 16 Sep 2026; 15+ Rs 65 (FPJ 30 Sep 2026) or Rs 80 (ETV Bharat; Patrika says Rs 80 is the Gandhi Nagar–Airport maximum)"
+  },
+  "cardDiscount": 0,
+  "samples": [
+   {
+    "from": "gandhi_nagar",
+    "to": "maharani_lakshmi_bai",
+    "official": 20,
+    "app": 20,
+    "officialSource": "MPMRCL chart Dec 2025"
+   },
+   {
+    "from": "gandhi_nagar",
+    "to": "rani_avanti_bai_lodhi",
+    "official": 20,
+    "app": 20,
+    "officialSource": "MPMRCL chart Dec 2025"
+   },
+   {
+    "from": "gandhi_nagar",
+    "to": "rani_durgavati",
+    "official": 30,
+    "app": 30,
+    "officialSource": "MPMRCL chart Dec 2025"
+   },
+   {
+    "from": "gandhi_nagar",
+    "to": "veerangana_jhalkari_bai",
+    "official": 30,
+    "app": 30,
+    "officialSource": "MPMRCL chart Dec 2025"
+   },
+   {
+    "from": "maharani_lakshmi_bai",
+    "to": "veerangana_jhalkari_bai",
+    "official": 30,
+    "app": 30,
+    "officialSource": "MPMRCL chart Dec 2025"
+   },
+   {
+    "from": "maharani_lakshmi_bai",
+    "to": "rani_durgavati",
+    "official": 20,
+    "app": 20,
+    "officialSource": "MPMRCL chart Dec 2025"
+   },
+   {
+    "from": "rani_avanti_bai_lodhi",
+    "to": "veerangana_jhalkari_bai",
+    "official": 20,
+    "app": 20,
+    "officialSource": "MPMRCL chart Dec 2025"
+   },
+   {
+    "from": "gandhi_nagar",
+    "to": "malviya_nagar_square",
+    "official": null,
+    "app": 65,
+    "officialSource": "news: FPJ Rs 65 / ETV Rs 80"
+   },
+   {
+    "from": "gandhi_nagar",
+    "to": "super_corridor_1",
+    "official": null,
+    "app": 40,
+    "officialSource": null
+   },
+   {
+    "from": "gandhi_nagar",
+    "to": "isbt",
+    "official": null,
+    "app": 50,
+    "officialSource": null
+   },
+   {
+    "from": "gandhi_nagar",
+    "to": "vijay_nagar_square",
+    "official": null,
+    "app": 60,
+    "officialSource": null
+   },
+   {
+    "from": "veerangana_jhalkari_bai",
+    "to": "malviya_nagar_square",
+    "official": null,
+    "app": 50,
+    "officialSource": null
+   }
+  ],
+  "mismatches": [],
+  "pairsAvailable": false,
+  "notes": "The old chart's Super Corridor 6/5/4/3 are taken to be the app's maharani_lakshmi_bai, rani_avanti_bai_lodhi, rani_durgavati, veerangana_jhalkari_bai (renamed). All 7 checkable pairs match. Slabs above 5 stations and the 15-station top fare (app Rs 65) remain unverified; MPMRCL has no calculator or API. Re-check mpmetrorail.com for a 16-station chart."
+ },
+ "bhopal": {
+  "operator": "MPMRCL",
+  "source": "https://www.mpmetrorail.com/uploads/media/bhopal_metro_fare_matrix.pdf (Aug 2026) and https://www.mpmetrorail.com/uploads/files/Bhopal_Fare_matrix1.pdf (Dec 2025)",
+  "asOf": "2026-12-07",
+  "method": "official matrix (already wired as OFFICIAL_FARES.bhopal); all 28 pairs compared",
+  "slabsOfficial": {
+   "mode": "stations",
+   "slabs": [
+    {
+     "upTo": 2,
+     "fare": 20
+    },
+    {
+     "upTo": 5,
+     "fare": 30
+    },
+    {
+     "upTo": 999,
+     "fare": 40
+    }
+   ]
+  },
+  "cardDiscount": 0,
+  "samples": [
+   {
+    "from": "subhash_nagar",
+    "to": "kendriya_vidyalaya",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "subhash_nagar",
+    "to": "board_office_chauraha",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "subhash_nagar",
+    "to": "mp_nagar",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "subhash_nagar",
+    "to": "rani_kamalapati",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "subhash_nagar",
+    "to": "drm_office",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "subhash_nagar",
+    "to": "alkapuri",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "subhash_nagar",
+    "to": "aiims",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "kendriya_vidyalaya",
+    "to": "board_office_chauraha",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "kendriya_vidyalaya",
+    "to": "mp_nagar",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "kendriya_vidyalaya",
+    "to": "rani_kamalapati",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "kendriya_vidyalaya",
+    "to": "drm_office",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "kendriya_vidyalaya",
+    "to": "alkapuri",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "kendriya_vidyalaya",
+    "to": "aiims",
+    "official": 40,
+    "app": 40
+   },
+   {
+    "from": "board_office_chauraha",
+    "to": "mp_nagar",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "board_office_chauraha",
+    "to": "rani_kamalapati",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "board_office_chauraha",
+    "to": "drm_office",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "board_office_chauraha",
+    "to": "alkapuri",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "board_office_chauraha",
+    "to": "aiims",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "mp_nagar",
+    "to": "rani_kamalapati",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "mp_nagar",
+    "to": "drm_office",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "mp_nagar",
+    "to": "alkapuri",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "mp_nagar",
+    "to": "aiims",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "rani_kamalapati",
+    "to": "drm_office",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "rani_kamalapati",
+    "to": "alkapuri",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "rani_kamalapati",
+    "to": "aiims",
+    "official": 30,
+    "app": 30
+   },
+   {
+    "from": "drm_office",
+    "to": "alkapuri",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "drm_office",
+    "to": "aiims",
+    "official": 20,
+    "app": 20
+   },
+   {
+    "from": "alkapuri",
+    "to": "aiims",
+    "official": 20,
+    "app": 20
+   }
+  ],
+  "mismatches": [],
+  "pairsAvailable": true,
+  "notes": "All 28 pairs correct. No section beyond the 8 stations (Subhash Nagar–AIIMS) is open: Subhash Nagar–Karond expected 2028 (app agrees). For future stations MPMRCL will presumably extend the same slabs (Indore uses 6–8 Rs 40, 9–11 Rs 50, 12–14 Rs 60 per news); nothing official yet. Return-journey 5%, group 10%, wallet bonus 8–15% not modelled."
+ },
+ "surat": {
+  "operator": "GMRC (Gujarat Metro Rail Corporation)",
+  "source": "https://deshgujarat.com/2026/08/30/surat-metro-likely-to-begin-operations-on-dream-city-althan-stretch-by-november-end/ ; https://themetrorailguy.com/surat-metro-information-route-maps-fares-tenders-updates/",
+  "asOf": "2026-12-07",
+  "method": "none: no section open, no fare notified",
+  "slabsOfficial": null,
+  "cardDiscount": null,
+  "samples": [],
+  "mismatches": [],
+  "pairsAvailable": false,
+  "notes": "Unverifiable: Dream City–Althan Tenement still in trials (opening \"by November end\" 2026 per news; no opening or fare notice found on 2026-12-07). The app slabs (Rs 5–25 by km, copied from an old Ahmedabad table) are a placeholder; even Ahmedabad is now Rs 5–40. When GMRC opens Surat, expect a station-pair chart like Ahmedabad's (GMRC fare calculator)."
+ },
+ "pune_line3": {
+  "operator": "Pune IT City Metro Rail Ltd (PITCMRL, Tata–Siemens/Trillium) for PMRDA",
+  "source": "news: PMRDA announcement 1 Nov 2026 via mypunepulse.com, freepressjournal.in (8 things to know), swarajyamag.com 1 Nov 2026",
+  "asOf": "2026-12-07",
+  "method": "none official: the operator's site publishes no fare table; no calculator or API found",
+  "slabsOfficial": null,
+  "slabsReported": [
+   {
+    "upTo": 2,
+    "fare": 12
+   },
+   {
+    "upTo": 4,
+    "fare": 25
+   },
+   {
+    "upTo": 8,
+    "fare": 37
+   },
+   {
+    "upTo": 12,
+    "fare": 43
+   },
+   {
+    "upTo": 18,
+    "fare": 49
+   },
+   {
+    "upTo": 999,
+    "fare": 62
+   }
+  ],
+  "cardDiscount": null,
+  "samples": [
+   {
+    "from": "maan",
+    "to": "maan_midc_circle",
+    "official": null,
+    "app": 12,
+    "officialSource": null
+   },
+   {
+    "from": "maan",
+    "to": "maan_bus_depot",
+    "official": null,
+    "app": 25,
+    "officialSource": null
+   },
+   {
+    "from": "maan",
+    "to": "hinjawadi_ph2_circle2",
+    "official": null,
+    "app": 25,
+    "officialSource": null
+   },
+   {
+    "from": "maan",
+    "to": "hinjawadi_ph2_circle1",
+    "official": null,
+    "app": 37,
+    "officialSource": null
+   },
+   {
+    "from": "maan",
+    "to": "padmabhushan_chowk",
+    "official": null,
+    "app": 37,
+    "officialSource": null
+   },
+   {
+    "from": "maan",
+    "to": "shivaji_chowk_hinjawadi",
+    "official": null,
+    "app": 37,
+    "officialSource": null
+   },
+   {
+    "from": "maan",
+    "to": "hinjawadi_ph1",
+    "official": null,
+    "app": 37,
+    "officialSource": null
+   },
+   {
+    "from": "maan",
+    "to": "wakad_chowk",
+    "official": null,
+    "app": 43,
+    "officialSource": null
+   },
+   {
+    "from": "maan",
+    "to": "mahalunge_sports_complex",
+    "official": null,
+    "app": 43,
+    "officialSource": null
+   },
+   {
+    "from": "maan",
+    "to": "mitcon_balewadi",
+    "official": null,
+    "app": 43,
+    "officialSource": null
+   },
+   {
+    "from": "maan",
+    "to": "rk_laxman_museum",
+    "official": null,
+    "app": 43,
+    "officialSource": null
+   },
+   {
+    "from": "maan",
+    "to": "aundh",
+    "official": null,
+    "app": 49,
+    "officialSource": null
+   },
+   {
+    "from": "maan",
+    "to": "sakal_nagar",
+    "official": null,
+    "app": 62,
+    "officialSource": null
+   },
+   {
+    "from": "maan",
+    "to": "sppu",
+    "official": null,
+    "app": 62,
+    "officialSource": null
+   },
+   {
+    "from": "maan",
+    "to": "agriculture_college",
+    "official": null,
+    "app": 62,
+    "officialSource": null
+   },
+   {
+    "from": "maan",
+    "to": "district_court",
+    "official": 62,
+    "app": 62,
+    "officialSource": "news: Maan–District Court Rs 62"
+   },
+   {
+    "from": "hinjawadi_ph1",
+    "to": "district_court",
+    "official": null,
+    "app": 49,
+    "officialSource": null
+   },
+   {
+    "from": "wakad_chowk",
+    "to": "sppu",
+    "official": null,
+    "app": 43,
+    "officialSource": null
+   },
+   {
+    "from": "rk_laxman_museum",
+    "to": "district_court",
+    "official": null,
+    "app": 43,
+    "officialSource": null
+   }
+  ],
+  "mismatches": [],
+  "pairsAvailable": false,
+  "notes": "App slabs equal the reported ones and Maan–District Court is Rs 62 as reported. Pairs near a km edge depend on the app's distances (e.g. Maan–Sakal Nagar 18.2 km -> Rs 62, Maan–Hinjawadi Ph2 Circle 1 4.11 km -> Rs 37, Maan–Maan Bus Depot 2.13 km -> Rs 25) and cannot be checked. 17 of 23 stations open (six expected by Jan 2027). Fares to be reviewed after six months. One Pune Card (NCMC) accepted; no discount reported."
+ },
+ "navi_mumbai": {
+  "operator": "CIDCO (operated by Maha Metro)",
+  "source": "news: PTI via theprint.in 5 Sep 2024 (CIDCO release): 0–2 km Rs 10, 2–4 Rs 10, 4–6 Rs 20, 6–8 Rs 20, 8–10 and beyond Rs 30, from 7 Sep 2024",
+  "asOf": "2026-12-07",
+  "method": "none official online: no CIDCO/Maha Metro fare page, chart or API found",
+  "slabsOfficial": null,
+  "slabsReported": [
+   {
+    "upTo": 4,
+    "fare": 10
+   },
+   {
+    "upTo": 8,
+    "fare": 20
+   },
+   {
+    "upTo": 999,
+    "fare": 30
+   }
+  ],
+  "cardDiscount": null,
+  "samples": [
+   {
+    "from": "cbd_belapur",
+    "to": "rbi_colony",
+    "official": null,
+    "app": 10,
+    "officialSource": null
+   },
+   {
+    "from": "cbd_belapur",
+    "to": "belpada",
+    "official": null,
+    "app": 10,
+    "officialSource": null
+   },
+   {
+    "from": "cbd_belapur",
+    "to": "utsav_chowk",
+    "official": null,
+    "app": 10,
+    "officialSource": null
+   },
+   {
+    "from": "cbd_belapur",
+    "to": "kendriya_vihar",
+    "official": null,
+    "app": 10,
+    "officialSource": null
+   },
+   {
+    "from": "cbd_belapur",
+    "to": "kharghar_village",
+    "official": null,
+    "app": 20,
+    "officialSource": null
+   },
+   {
+    "from": "cbd_belapur",
+    "to": "central_park",
+    "official": null,
+    "app": 20,
+    "officialSource": null
+   },
+   {
+    "from": "cbd_belapur",
+    "to": "pethpada",
+    "official": null,
+    "app": 20,
+    "officialSource": null
+   },
+   {
+    "from": "cbd_belapur",
+    "to": "sector_34",
+    "official": null,
+    "app": 30,
+    "officialSource": null
+   },
+   {
+    "from": "cbd_belapur",
+    "to": "panchanand",
+    "official": null,
+    "app": 30,
+    "officialSource": null
+   },
+   {
+    "from": "cbd_belapur",
+    "to": "pendhar",
+    "official": 30,
+    "app": 30,
+    "officialSource": "news: Belapur–Pendhar Rs 30"
+   },
+   {
+    "from": "pendhar",
+    "to": "rbi_colony",
+    "official": null,
+    "app": 30,
+    "officialSource": null
+   },
+   {
+    "from": "pendhar",
+    "to": "belpada",
+    "official": null,
+    "app": 30,
+    "officialSource": null
+   },
+   {
+    "from": "pendhar",
+    "to": "utsav_chowk",
+    "official": null,
+    "app": 30,
+    "officialSource": null
+   },
+   {
+    "from": "pendhar",
+    "to": "kendriya_vihar",
+    "official": null,
+    "app": 20,
+    "officialSource": null
+   },
+   {
+    "from": "pendhar",
+    "to": "kharghar_village",
+    "official": null,
+    "app": 20,
+    "officialSource": null
+   },
+   {
+    "from": "pendhar",
+    "to": "central_park",
+    "official": null,
+    "app": 20,
+    "officialSource": null
+   },
+   {
+    "from": "pendhar",
+    "to": "pethpada",
+    "official": null,
+    "app": 10,
+    "officialSource": null
+   },
+   {
+    "from": "pendhar",
+    "to": "sector_34",
+    "official": null,
+    "app": 10,
+    "officialSource": null
+   },
+   {
+    "from": "pendhar",
+    "to": "panchanand",
+    "official": null,
+    "app": 10,
+    "officialSource": null
+   }
+  ],
+  "mismatches": [],
+  "pairsAvailable": false,
+  "notes": "App (operators CIDCO in mumbai.ts) equals the reported slabs; Belapur–Pendhar Rs 30 matches. Pairs near 4 km/8 km (Belapur–Kendriya Vihar 3.72 km Rs 10, Pendhar–Utsav Chowk 8.14 km Rs 30, Belapur–Pethpada 7.72 km Rs 20) rest on the app's distances and cannot be checked. A March 2026 guide claiming Rs 10–50 is not corroborated."
+ }
+}

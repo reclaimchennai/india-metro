@@ -1,0 +1,16 @@
+{
+ "iit_kanpur": [
+  {
+   "alias": "IIT",
+   "kind": "nickname",
+   "source": "local usage"
+  }
+ ],
+ "kanpur_central": [
+  {
+   "alias": "Central Station",
+   "kind": "nickname",
+   "source": "local usage"
+  }
+ ]
+}

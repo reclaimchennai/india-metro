@@ -1,0 +1,309 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Noto+Sans+Gurmukhi:wght@500;700&family=Noto+Nastaliq+Urdu:wght@500;700&display=swap');
+
+html, body, #root { height: auto !important; overflow: visible !important; }
+body.poster-mode { touch-action: auto; background: #fff; }
+
+/* ── metro-app style network map ───────────────────────────────── */
+
+.poster-y {
+  position: relative;
+  /* A-series, drawn large so every name has room (rendered at 4800 × 6788) */
+  width: 3200px;
+  height: 4525px;
+  background: #fff;
+  overflow: hidden;
+  font-family: var(--font-display);
+  color: #17181a;
+  --paper: #ffffff;
+  --halo: #ffffff;
+  --paper-raised: #ffffff;
+}
+.poster-y .poster-map { position: absolute; inset: 0; }
+.poster-y .mapwrap { background: #fff; }
+.poster-y .st-sub { fill: #8b8d92; }
+
+.py-head {
+  position: absolute; left: 60px; top: 50px; z-index: 2;
+  padding: 30px 40px 26px 30px; border-radius: 28px;
+  background: rgba(255,255,255,0.88);
+  display: flex; gap: 36px; align-items: flex-start;
+}
+.py-roundel {
+  flex: none; width: 128px; height: 128px; border-radius: 50%;
+  border: 22px solid var(--c); position: relative; margin-top: 12px;
+}
+.py-roundel::after {
+  content: ''; position: absolute; left: -34px; right: -34px; top: 50%; height: 24px; margin-top: -12px;
+  background: #17181a; border-radius: 4px;
+}
+.py-head h1 { font-size: 132px; line-height: 1; font-weight: 820; letter-spacing: -0.035em; }
+.py-scripts { display: flex; gap: 40px; margin-top: 18px; font-size: 54px; font-weight: 600; color: #55575c; line-height: 1.3; }
+[data-lang='pa'] { font-family: 'Noto Sans Gurmukhi', sans-serif; }
+.py-scripts [data-lang='ur'], .card-scripts [data-lang='ur'] { font-family: 'Noto Nastaliq Urdu', serif; font-size: 0.85em; direction: rtl; }
+.py-head p { margin-top: 18px; font-size: 32px; font-weight: 500; color: #6d6f75; }
+
+.py-legend {
+  position: absolute; left: 0; right: 0; bottom: 0;
+  padding: 44px 90px 40px;
+  background: linear-gradient(to bottom, rgba(255,255,255,0), #fff 40px);
+  display: flex; flex-direction: column; gap: 26px;
+}
+.py-lines { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px 30px; align-content: start; }
+.py-line { display: flex; align-items: center; gap: 16px; }
+.py-line i {
+  flex: none; min-width: 52px; height: 52px; border-radius: 26px; padding: 0 12px;
+  color: #fff; font-style: normal; font-weight: 800; font-size: 28px;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+.py-line.future i { opacity: 0.4; }
+.py-line span { display: flex; flex-direction: column; line-height: 1.15; }
+.py-line b { font-size: 27px; font-weight: 700; }
+.py-line em { font-style: normal; font-size: 22px; color: #8b8d92; font-weight: 500; }
+.py-line small { font-size: 20px; color: #8b8d92; font-weight: 600; }
+.py-keys { width: 100%; height: auto; }
+.py-landmarks {
+  display: flex; justify-content: space-between; align-items: flex-end;
+  border-top: 2px solid #ececec; padding-top: 26px;
+}
+.py-landmarks figure { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.py-landmarks figcaption { display: flex; flex-direction: column; align-items: center; line-height: 1.2; }
+.py-landmarks b { font-size: 22px; font-weight: 700; }
+.py-landmarks em { font-style: normal; font-size: 20px; color: #8b8d92; }
+.py-landmarks small { font-size: 17px; color: #9a9ca1; }
+img.px { image-rendering: pixelated; display: block; }
+.py-foot { font-size: 19px; color: #9a9ca1; font-weight: 500; }
+
+/* ── TASMAC Ledger-style sheet ──────────────────────────────── */
+
+.poster-t {
+  width: 1386px;
+  padding: 56px 56px 48px;
+  background: #f2ede1;
+  color: #17140f;
+  font-family: 'IBM Plex Sans', var(--font-display);
+  font-feature-settings: 'tnum';
+  --paper: #f2ede1;
+  --halo: #f2ede1;
+  --paper-raised: #f8f4ea;
+  --art-hi: #fbf8f0;
+}
+.poster-t .kicker { color: #9a6b1e; font-weight: 700; font-size: 19px; letter-spacing: 0.035em; text-transform: uppercase; }
+.poster-t h1 { font-size: 41px; font-weight: 700; letter-spacing: -0.01em; margin-top: 10px; line-height: 1.15; }
+.poster-t .deck { font-size: 22px; line-height: 1.5; color: #4a4336; margin-top: 12px; max-width: 1240px; }
+.poster-t .stats {
+  display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 30px;
+  border-top: 1px solid #cdc3ab; border-bottom: 1px solid #cdc3ab;
+}
+.poster-t .stats div { padding: 18px 0 16px; display: flex; flex-direction: column; gap: 4px; }
+.poster-t .stats div + div { padding-left: 22px; border-left: 1px solid #ded6c4; }
+.poster-t .stats b { font-size: 40px; font-weight: 700; line-height: 1; }
+.poster-t .stats span { font-size: 17px; color: #7c7361; }
+.poster-t .t-map {
+  position: relative; width: 1274px; height: 1274px; margin-top: 26px;
+  border: 1px solid #cdc3ab; border-radius: 6px; overflow: hidden; background: #fff;
+  --paper: #ffffff; --halo: #ffffff; --paper-raised: #ffffff; --art-hi: #ffffff;
+}
+.poster-t .t-map-inner {
+  position: absolute; left: 0; top: 0; width: 2400px; height: 2400px;
+  transform: scale(0.53083); transform-origin: 0 0;
+}
+.poster-t .t-map .mapwrap { background: #fff; }
+.poster-t .t-map .st-sub { fill: #8b8d92; }
+.poster-t .t-map .closed-x line { stroke-width: 3.2; }
+.poster-t .t-map-key {
+  position: absolute; left: 18px; bottom: 14px; font-size: 17px; color: #4a4336;
+  background: rgba(255,255,255,0.92); padding: 6px 10px; border-radius: 4px;
+}
+.poster-t .t-map-key .x { color: #d33f2e; font-weight: 700; margin-right: 6px; }
+.poster-t h2 { font-size: 27px; font-weight: 700; margin-top: 40px; }
+.poster-t .h2-deck { font-size: 19px; color: #7c7361; margin-top: 4px; }
+.poster-t .bars { margin-top: 18px; display: flex; flex-direction: column; gap: 10px; }
+.poster-t .bar { display: grid; grid-template-columns: 420px 1fr; align-items: center; }
+.poster-t .bar .lbl { font-size: 21px; display: flex; align-items: center; gap: 10px; }
+.poster-t .bar .lbl i { width: 14px; height: 14px; border-radius: 3px; display: inline-block; }
+.poster-t .bar .track { display: flex; align-items: center; gap: 12px; }
+.poster-t .bar .fill { height: 30px; border-radius: 3px; display: block; }
+.poster-t .bar .val { font-size: 20px; color: #4a4336; }
+.poster-t .list {
+  margin-top: 18px; padding-left: 0; list-style: none; counter-reset: n;
+  columns: 3; column-gap: 40px;
+}
+.poster-t .list li {
+  counter-increment: n; break-inside: avoid;
+  display: flex; align-items: center; gap: 8px;
+  font-size: 20px; padding: 7px 0; border-bottom: 1px solid #ded6c4;
+}
+.poster-t .list li::before { content: counter(n); width: 32px; color: #7c7361; font-size: 17px; text-align: right; margin-right: 6px; }
+.poster-t .list .dots { display: inline-flex; gap: 3px; margin-left: auto; }
+.poster-t .list .dots i { width: 11px; height: 11px; border-radius: 50%; display: inline-block; }
+.poster-t .list .flag { font-size: 14px; font-weight: 700; color: #7d1f2a; text-transform: uppercase; letter-spacing: 0.04em; }
+.poster-t .source { margin-top: 36px; font-size: 17px; line-height: 1.5; color: #7c7361; max-width: 1240px; }
+
+/* ── share cards (1200×630) ─────────────────────────────────── */
+
+.card {
+  position: relative; width: 1200px; height: 630px; overflow: hidden;
+  background: #fff; color: #17181a; font-family: var(--font-display);
+  display: flex;
+  --paper: #ffffff; --halo: #ffffff; --paper-raised: #ffffff;
+}
+.card .card-map { position: absolute; left: 470px; right: 0; top: 0; bottom: 0; }
+.card .mapwrap { background: #fff; }
+.card-text {
+  position: relative; z-index: 2; width: 470px; height: 100%;
+  padding: 54px 44px 44px 56px; display: flex; flex-direction: column;
+  background: linear-gradient(to right, #fff 88%, rgba(255,255,255,0));
+}
+.card-text.wide { width: 720px; background: none; }
+.py-roundel.small { width: 64px; height: 64px; border-width: 11px; margin: 6px 0 26px 16px; }
+.py-roundel.small::after { left: -17px; right: -17px; height: 12px; margin-top: -6px; }
+.card h1 { font-size: 64px; font-weight: 820; letter-spacing: -0.035em; line-height: 1; }
+.card-scripts { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 12px; font-size: 30px; font-weight: 600; color: #55575c; line-height: 1.35; }
+.card-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px; }
+.card-chips i {
+  min-width: 38px; height: 38px; border-radius: 19px; padding: 0 9px;
+  display: inline-flex; align-items: center; justify-content: center;
+  color: #fff; font-style: normal; font-weight: 800; font-size: 20px;
+}
+.card p { margin-top: 22px; font-size: 25px; line-height: 1.35; color: #34363a; }
+.card p b { font-weight: 800; color: #17181a; }
+.card .card-what { margin-top: 12px; font-size: 20px; color: #6d6f75; }
+.card.many h1 { font-size: 56px; }
+.card.many .py-roundel.small { margin-bottom: 18px; }
+.card.many .card-chips i { min-width: 32px; height: 32px; font-size: 17px; }
+.card.many .card-what { display: none; }
+.card.many .card-scripts { font-size: 26px; gap: 4px 18px; }
+.card-url { margin-top: auto; font-size: 22px; font-weight: 600; color: #6d6f75; }
+.card-url b { color: #17181a; }
+.card-cities { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 26px; font-size: 24px; font-weight: 650; }
+.card-cities span { display: inline-flex; align-items: center; gap: 8px; }
+.card-cities i { width: 14px; height: 14px; border-radius: 50%; display: inline-block; }
+.card-sprites {
+  position: absolute; right: 40px; top: 40px; bottom: 40px; width: 400px;
+  display: flex; flex-wrap: wrap; align-content: center; justify-content: center; align-items: flex-end; gap: 22px 26px;
+}
+
+/* ── bilingual atlas (Lebedev 2030 black edition) ───────────── */
+
+.atlas {
+  position: relative; width: 3200px; height: 4525px; overflow: hidden;
+  background: #0e0f12; color: #ecebe6; font-family: var(--font-display);
+  --map-bg: #0e0f12; --halo: #0e0f12;
+}
+.atlas .mapwrap { background: transparent; }
+.atlas-glow {
+  position: absolute; inset: 0; pointer-events: none;
+  background:
+    radial-gradient(900px 700px at 78% 22%, rgba(26,109,209,0.22), transparent 70%),
+    radial-gradient(900px 800px at 30% 45%, rgba(44,154,71,0.16), transparent 70%),
+    radial-gradient(1000px 800px at 55% 75%, rgba(150,100,200,0.16), transparent 70%),
+    radial-gradient(800px 700px at 20% 70%, rgba(230,150,60,0.12), transparent 70%);
+}
+.atlas .poster-map { position: absolute; inset: 0; }
+.atlas .st-sub { fill: #a9adb6; }
+.atlas-head { position: absolute; left: 90px; top: 70px; z-index: 2; }
+.atlas-head h1 { font-size: 118px; font-weight: 820; letter-spacing: -0.035em; line-height: 1.04; }
+.atlas-head h1.ta { font-size: 96px; letter-spacing: 0; font-weight: 700; margin-top: 6px; }
+.atlas-head p { margin-top: 22px; font-size: 30px; color: #b7bac2; font-weight: 500; }
+.atlas-head p.ta { margin-top: 6px; font-size: 27px; }
+.atlas-legend {
+  position: absolute; left: 0; right: 0; bottom: 0; padding: 40px 90px 36px;
+  background: linear-gradient(to bottom, rgba(14,15,18,0), #0e0f12 50px);
+  display: grid; grid-template-columns: 1fr 1.25fr 1.25fr; gap: 28px 56px;
+}
+.al-lines { display: flex; flex-direction: column; gap: 14px; }
+.al-line { display: flex; gap: 14px; align-items: center; }
+.al-line i { flex: none; width: 46px; height: 46px; border-radius: 23px; display: inline-flex; align-items: center; justify-content: center; font-style: normal; font-weight: 800; font-size: 25px; color: #fff; }
+.al-line.future i { opacity: 0.45; }
+.al-line span, .al-key span, .al-bus .to { display: flex; flex-direction: column; line-height: 1.2; }
+.al-line b, .al-key b { font-size: 24px; font-weight: 700; }
+.al-line em, .al-key em, .al-bus em { font-style: normal; font-size: 21px; color: #a9adb6; }
+.al-line small { font-size: 18px; color: #8b8f98; }
+.al-key { display: flex; flex-direction: column; gap: 16px; }
+.al-key > div { display: flex; gap: 16px; align-items: center; }
+.al-key svg { flex: none; }
+.al-buses h3 { font-size: 26px; font-weight: 750; margin-bottom: 12px; }
+.al-buses h3 span { display: block; font-size: 21px; color: #a9adb6; font-weight: 600; }
+.al-bus { display: grid; grid-template-columns: 34px 1fr auto; gap: 4px 14px; align-items: center; padding: 10px 0; border-top: 1px solid rgba(255,255,255,0.1); }
+.al-bus b { font-size: 22px; }
+.al-bus .to small { font-size: 17px; color: #8b8f98; }
+.al-bus .rt { grid-column: 2; font-size: 20px; color: #7cc0f2; font-weight: 700; }
+.al-bus .tr { grid-column: 3; grid-row: 1 / span 2; font-size: 30px; font-weight: 800; text-align: right; }
+.al-bus .tr small { font-size: 16px; color: #8b8f98; font-weight: 600; }
+.al-foot { grid-column: 1 / -1; font-size: 18px; color: #8b8f98; line-height: 1.45; }
+
+/* ── India grid: 19 networks, schematic ⇄ geography ─────────── */
+
+.grid-poster {
+  width: 2400px; height: 2400px; background: #fff; color: #17181a; font-family: var(--font-display);
+  display: flex; flex-direction: column; padding: 64px 70px 44px; gap: 30px;
+  --map-bg: #ffffff; --halo: #ffffff;
+}
+.gp-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 40px; }
+.gp-head h1 { font-size: 84px; font-weight: 820; letter-spacing: -0.035em; line-height: 1; }
+.gp-head p { margin-top: 16px; font-size: 27px; color: #6d6f75; font-weight: 500; }
+.gp-switch { display: flex; align-items: center; gap: 18px; font-size: 30px; font-weight: 750; color: #a3a5aa; white-space: nowrap; }
+.gp-switch .on { color: #17181a; }
+.gp-switch i { position: relative; width: 120px; height: 40px; border-radius: 20px; background: #eceae4; display: block; }
+.gp-switch i b { position: absolute; top: 5px; left: calc(5px + var(--m) * 80px); width: 30px; height: 30px; border-radius: 50%; background: #17181a; }
+.gp-grid { flex: 1; display: grid; grid-template-columns: repeat(5, 1fr); grid-template-rows: repeat(4, 1fr); gap: 18px; min-height: 0; }
+.gp-cell { position: relative; border-radius: 18px; background: #fafaf8; border: 1px solid #ecebe6; overflow: hidden; }
+.gp-map { position: absolute; inset: 0 0 66px 0; }
+.gp-cell .mapwrap { background: transparent; }
+.gp-cell figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 10px 14px 12px 18px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 11px; background: #fff; border-radius: 0 0 17px 17px; }
+.gp-cell figcaption b { font-size: 28px; font-weight: 800; letter-spacing: -0.01em; }
+.gp-cell figcaption span { font-size: 21px; color: #8b8d92; font-weight: 600; }
+.gp-cell figcaption span[data-lang='ur'] { font-size: 19px; direction: rtl; }
+.gp-key { display: flex; }
+.gp-key-in { padding: 26px 26px; display: flex; flex-direction: column; gap: 12px; font-size: 21px; line-height: 1.35; color: #4a4c52; }
+.gp-key-in b { font-size: 26px; color: #17181a; }
+.gp-key .py-roundel.small { margin: 4px 0 10px 16px; }
+.gp-foot { display: flex; flex-direction: column; gap: 8px; font-size: 21px; color: #6d6f75; line-height: 1.4; }
+.gp-foot b { color: #17181a; }
+.gp-foot a { color: inherit; text-decoration: none; border-bottom: 1px solid #c9c7c0; }
+.gp-src { font-size: 18px; }
+/* lines read at one weight in every cell, whatever the network's scale */
+.gp-cell .ln { vector-effect: non-scaling-stroke; stroke-width: 4px; }
+.gp-cell .ln-construction { stroke-width: 3px; }
+.gp-cell .ln-planned { stroke-width: 2.4px; }
+
+/* light edition */
+.atlas.light { background: #ffffff; color: #17181a; --map-bg: #ffffff; --halo: #ffffff; }
+.atlas.light .st-sub { fill: #6d6f75; }
+.atlas.light .atlas-head p { color: #55575c; }
+.atlas.light .atlas-legend { background: linear-gradient(to bottom, rgba(255,255,255,0), #fff 50px); }
+.atlas.light .al-line em, .atlas.light .al-key em, .atlas.light .al-bus em, .atlas.light .al-buses h3 span { color: #6d6f75; }
+.atlas.light .al-line small, .atlas.light .al-bus .to small, .atlas.light .al-bus .tr small, .atlas.light .al-foot { color: #8b8d92; }
+.atlas.light .al-bus { border-top-color: #ecebe6; }
+.atlas.light .al-bus .rt { color: #1f6fb4; }
+
+/* India card: every network in miniature */
+.card.india .card-text.wide { width: 520px; }
+.card-mosaic {
+  position: absolute; right: 30px; top: 30px; bottom: 30px; width: 640px;
+  display: grid; grid-template-columns: repeat(5, 1fr); grid-template-rows: repeat(4, 1fr); gap: 8px;
+}
+.card-mosaic figure { position: relative; border-radius: 10px; background: #f6f5f1; overflow: hidden; }
+.card-mosaic .cm-map { position: absolute; inset: 0 0 20px 0; }
+.card-mosaic .mapwrap { background: transparent; }
+.card-mosaic .ln { vector-effect: non-scaling-stroke; stroke-width: 2.2px; }
+.card-mosaic .ln-construction, .card-mosaic .ln-planned { stroke-width: 1.4px; }
+.card-mosaic figcaption { position: absolute; left: 8px; bottom: 4px; font-size: 13px; font-weight: 750; color: #3a3c40; }
+
+/* street basemap under the grid: fades in as the maps reach real geography */
+.grid-poster { position: relative; }
+.gp-tiles { position: absolute; left: 0; top: 0; width: 2400px; height: 2400px; opacity: var(--tiles); pointer-events: none; }
+.grid-poster.has-tiles .gp-cell { background: transparent; }
+.grid-poster.has-tiles .gp-cell .art { opacity: calc(1 - var(--tiles)) !important; }
+.gp-head, .gp-grid, .gp-foot { position: relative; }
+/* tiles-mode: only the one city's street map shows */
+.tiles-mode .gp-head, .tiles-mode .gp-foot, .tiles-mode figcaption, .tiles-mode .gp-key-in, .tiles-mode svg { visibility: hidden; }
+.tiles-mode .gp-cell { background: transparent; border-color: transparent; }
+
+/* India card: the name in every major language */
+.card-scripts.all { font-size: 21px; gap: 2px 16px; margin-top: 14px; line-height: 1.45; }
+.card-scripts.all [data-lang='ur'] { font-size: 19px; }
+.card.india p { margin-top: 16px; font-size: 22px; }
+.atlas .pk { color: currentColor; }
+/* a poster is drawn once: no GPU layer for the map (at poster size it would be raster-tiled and lose tiles) */
+.poster-y .mapwrap > svg, .atlas .mapwrap > svg { will-change: auto; }

@@ -1,0 +1,96 @@
+{
+ "source": "Wikipedia Module:Adjacent stations/<system> raw pages, read 4 Dec 2026 (audit D2 section 4d). Editors' choices, not operator specifications.",
+ "lines": {
+  "agra": {
+   "yellow": "FFD700"
+  },
+  "ahmedabad": {
+   "blue": "0983CE",
+   "red": "F52532",
+   "yellow": "F2CB00",
+   "violet": "9C27B0"
+  },
+  "bengaluru": {
+   "purple": "8C2877",
+   "green": "009933",
+   "yellow": "FFDF00"
+  },
+  "bhopal": {
+   "orange": "FB4F14"
+  },
+  "chennai": {
+   "blue": "3281C4",
+   "green": "53B848",
+   "yellow": "FFDF00",
+   "mrts": "FF9900"
+  },
+  "delhi": {
+   "red": "FF4040",
+   "yellow": "FFDF00",
+   "blue": "4169E1",
+   "blue_branch": "4169E1",
+   "green": "20B2AA",
+   "green_branch": "20B2AA",
+   "violet": "553592",
+   "pink": "FC8EAC",
+   "pink_branch": "FC8EAC",
+   "magenta": "CC338B",
+   "grey": "838996",
+   "airport": "FF8C00",
+   "aqua": "00FFFF",
+   "rapid": "33ABE1",
+   "rapid_loop": "33ABE1",
+   "rapid_back": "33ABE1",
+   "rrts": "D8514D"
+  },
+  "hyderabad": {
+   "red": "D84A4E",
+   "blue": "0081BF",
+   "green": "008D42"
+  },
+  "indore": {
+   "yellow": "FFFF00"
+  },
+  "jaipur": {
+   "pink": "FFCBDB"
+  },
+  "kanpur": {
+   "orange": "FF6600"
+  },
+  "kochi": {
+   "blue": "02B0AF"
+  },
+  "kolkata": {
+   "blue": "025EEE",
+   "green": "008100",
+   "purple": "800080",
+   "orange": "FF8F00",
+   "yellow": "FFE802"
+  },
+  "lucknow": {
+   "red": "FF3333"
+  },
+  "meerut": {
+   "line1": "00A4E2"
+  },
+  "mumbai": {
+   "l1": "00AEEF",
+   "2a": "FFC600",
+   "2b": "FFC600",
+   "l3": "059DB2",
+   "red": "D83431"
+  },
+  "nagpur": {
+   "orange": "FF8C00",
+   "aqua": "00FFFF"
+  },
+  "patna": {
+   "blue": "4169E1"
+  },
+  "pune": {
+   "purple": "903373",
+   "aqua": "007CB0",
+   "pink": "F91C91"
+  }
+ }
+}

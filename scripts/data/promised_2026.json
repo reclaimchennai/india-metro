@@ -1,0 +1,1173 @@
+{
+ "title": "Promised riders against real riders, Indian metro systems (updated 18 Oct 2026)",
+ "basedOn": "Tiwari & Jain 2023 (TRIP Centre IIT Delhi, Table 2A.5) and public/db/ridership.json; updated with 2025-26 actuals",
+ "units": "lakh daily riders (1 lakh = 100,000); pct = actual / dpr x 100",
+ "sources_note": "1) Units differ between systems: DMRC reports passenger journeys (each line boarding; ~1.5x station entries); BMRCL totals also count interchange passengers again; L&T Hyderabad reports passengers (its trips count is ~30% higher); CMRL, Kolkata, Kochi, Jaipur count tickets/entries (trips). DPRs usually forecast 'daily ridership' or boardings, rarely defined. 2) Forecast years rarely match the actual year; dprLakh is the horizon closest to the actual period, and all known horizons are in dprHorizons. Several forecasts are old (Kolkata 1997, Ahmedabad 2010 study) or for a longer line than is open (Kolkata Orange, Kanpur, Agra, Bhopal, Indore, Patna, Chennai C4), so pct understates performance for the open part. 3) Many forecasts come second-hand (The Metro Rail Guy, Citizen Matters, press); they are marked low/medium. Primary-source forecasts: Chennai (MoHUA Rajya Sabha reply, Jul 2026), Kochi (KMRL DPR), Bengaluru (CAG), Jaipur (ADB), Ahmedabad Ph 2 (AFD). 4) Actual periods differ: FY2025-26, calendar 2025 (MoHUA Lok Sabha USQ 4417 for Maharashtra), single months or short windows in 2026, or one-off quotes. Monthly averages include weekends; weekday figures are higher. 5) Population/area: kept from the 2023 table where available (base unchanged); for cities not in that table, Census 2011 populations are given without area/density. No 2026 population estimates applied. 6) Phase-level actuals are often not published (Delhi Phase IV, Bengaluru phases, Ahmedabad phases), so those rows have null or approximate actuals. 7) Not included as not yet open: Pune Line 3 (Hinjewadi), Surat Metro, Bengaluru Pink Line; Mumbai Monorail is included but suspended since Sep 2025.",
+ "rows": [
+  {
+   "id": "delhi_dmrc",
+   "name": "Delhi Metro (DMRC network, Phases I-III + open Phase IV sections)",
+   "scope": "All DMRC-operated lines (excl. Rapid Metro, Noida Aqua, Airport Line counted in DMRC totals)",
+   "operator": "DMRC",
+   "urbanAreaKm2": 1397,
+   "popLakh": 302.9,
+   "popBasis": "Tiwari & Jain 2023 (Table 2A.5), unchanged; no newer figure",
+   "density": 21682,
+   "operationalKm": 387.21,
+   "plannedUcKm": 125.27,
+   "dprLakh": 62.19,
+   "dprYear": "2023",
+   "dprHorizons": [
+    {
+     "lakh": 40.0,
+     "year": "2019",
+     "basis": "DMRC estimate for Phase I-III network, 'ridership' (station entries)",
+     "url": "https://businesstoday.in/current/economy-politics/delhi-metro-daily-ridership-sees-a-drop-amid-hike-in-ticket-prices/story/330857.html"
+    },
+    {
+     "lakh": 53.47,
+     "year": "2019-20",
+     "basis": "CAG / Tiwari & Jain, 'ridership' basis",
+     "url": "https://cag.gov.in/uploads/download_audit_report/2021/5_Chapter 1-061a88485deeec5.72765633.pdf"
+    },
+    {
+     "lakh": 62.19,
+     "year": "2023",
+     "basis": "DPR projection quoted by DMRC, passenger-journeys basis",
+     "url": "https://housing.com/news/delhi-metro-offers-67-lakh-passenger-journeys-on-weekdays-dmrc/"
+    }
+   ],
+   "dprSource": {
+    "title": "DMRC statement (Oct 2023) that weekday journeys exceed DPR projection of 62,18,861 (Housing.com)",
+    "url": "https://housing.com/news/delhi-metro-offers-67-lakh-passenger-journeys-on-weekdays-dmrc/"
+   },
+   "actualLakh": 64.6,
+   "actualPeriod": "calendar 2025 (2,358.03 million passenger journeys / 365)",
+   "actualSource": {
+    "title": "UNI: Delhi Metro crosses record 235 crore passenger journeys in 2025",
+    "url": "https://www.uniindia.com/delhi-metro-crosses-record-235-crore-passenger-journeys-in-2025/india/news/3774805.html"
+   },
+   "pct": 103.9,
+   "confidence": "medium",
+   "note": "Both numbers are passenger journeys (each line boarding counted; ~1.5x station-entry 'ridership'). On the older ridership basis the CAG compared 27.79 lakh actual (2019-20) with 53.47 lakh projected (52%). Tribune 2026 quotes average 64.06 lakh journeys. Record 81.88 lakh (8 Aug 2025)."
+  },
+  {
+   "id": "delhi_p4",
+   "name": "Delhi Metro Phase IV",
+   "scope": "Phase IV corridors (six original corridors, ~103 km); open so far: Janakpuri West-Krishna Park Extn (Jan 2025) and any later priority-corridor sections",
+   "operator": "DMRC",
+   "urbanAreaKm2": 1397,
+   "popLakh": 302.9,
+   "popBasis": "Tiwari & Jain 2023 (Table 2A.5), unchanged; no newer figure",
+   "density": 21682,
+   "operationalKm": null,
+   "plannedUcKm": 125.27,
+   "dprLakh": 10.0,
+   "dprYear": "2025",
+   "dprHorizons": [
+    {
+     "lakh": 10.0,
+     "year": "2025"
+    },
+    {
+     "lakh": 15.5,
+     "year": "2031"
+    },
+    {
+     "lakh": 22.32,
+     "year": "2041"
+    }
+   ],
+   "dprSource": {
+    "title": "Swarajya: Delhi Metro to get Phase IV by 2025, DMRC projects 10 lakh daily ridership (DPR financial-viability section, all six corridors)",
+    "url": "https://swarajyamag.com/amp/story/insta%2Fdelhi-metro-to-get-phase-iv-by-2025-dmrc-projects-10-lakh-daily-ridership-but-fares-to-be-higher"
+   },
+   "actualLakh": null,
+   "actualPeriod": null,
+   "actualSource": null,
+   "pct": null,
+   "confidence": "low",
+   "note": "DMRC does not publish Phase IV ridership separately; open sections are short extensions whose riders are counted in the network total. Other Phase IV figures in circulation: 8.5 lakh added riders, 18.6 lakh (EPCA). Remaining priority corridors (Magenta to RK Ashram, Golden Line Aerocity-Tughlakabad, Majlis Park-Maujpur) targeted for end-2026. Open km not confirmed."
+  },
+  {
+   "id": "noida_aqua",
+   "name": "Noida Metro Aqua Line",
+   "scope": "Noida Sector 51 - Depot (Greater Noida), 21 stations",
+   "operator": "NMRC",
+   "urbanAreaKm2": null,
+   "popLakh": 7.49,
+   "popBasis": "Census 2011 (Noida CT 6.42 + Greater Noida 1.07 lakh); no 2026 estimate used",
+   "density": null,
+   "operationalKm": 29.7,
+   "plannedUcKm": null,
+   "dprLakh": null,
+   "dprYear": null,
+   "dprHorizons": null,
+   "dprSource": null,
+   "actualLakh": 0.733,
+   "actualPeriod": "August 2026 monthly average (FY2024-25 official: 0.549 lakh)",
+   "actualSource": {
+    "title": "Construction World: Noida Metro ridership rises 20% after Sector 51-52 skywalk",
+    "url": "https://www.constructionworld.in/transport-infrastructure/metro-rail-and-railways-infrastructure/noida-metro-ridership-rises-20-per-cent-after-sector-51-52-skywalk/97711"
+   },
+   "pct": null,
+   "confidence": "medium",
+   "note": "Original DMRC-prepared DPR forecast for the Aqua Line not found; left null. FY2024-25 = 2,00,29,116 riders / 365 (NMRC Annual Report 2024-25, https://www.nmrcnoida.com/Upload/MediaGallery/NMRC_AR_2024-25_ENGLISH.pdf)."
+  },
+  {
+   "id": "gurugram_rapid",
+   "name": "Rapid Metro Gurugram",
+   "scope": "Sikandarpur - Sector 55-56 + Cyber City loop",
+   "operator": "HMRTC (operated by DMRC; moving to GMRL)",
+   "urbanAreaKm2": null,
+   "popLakh": 9.02,
+   "popBasis": "Census 2011 (Gurgaon UA); no 2026 estimate used",
+   "density": null,
+   "operationalKm": 11.7,
+   "plannedUcKm": null,
+   "dprLakh": 3.6,
+   "dprYear": "2015",
+   "dprHorizons": null,
+   "dprSource": {
+    "title": "Business Traveller: Gurgaon to get metro rail system by 2013 (company-funded traffic study: 3,60,314/day by 2015)",
+    "url": "https://www.businesstraveller.com/news/gurgaon-to-get-metro-rail-system-by-2013/"
+   },
+   "actualLakh": 0.58,
+   "actualPeriod": "Apr-Aug 2026 (88.81 lakh journeys / 153 days)",
+   "actualSource": {
+    "title": "Swarajya: Gurugram Rapid Metro ridership climbs over 11% to 88.81 lakh",
+    "url": "https://swarajyamag.com/news-brief/gurugram-rapid-metro-ridership-climbs-over-11-per-cent-to-8881-lakh-non-fare-revenue-surges-64-per-cent"
+   },
+   "pct": 16.1,
+   "confidence": "low",
+   "note": "Forecast is a promoter (IL&FS) study reported second-hand, for Phase 1 era; not a government DPR. No other forecast found."
+  },
+  {
+   "id": "mumbai_l1",
+   "name": "Mumbai Metro Line 1",
+   "scope": "Versova - Andheri - Ghatkopar",
+   "operator": "MMOPL",
+   "urbanAreaKm2": 437,
+   "popLakh": 204.11,
+   "popBasis": "Tiwari & Jain 2023 (Table 2A.5), unchanged; no newer figure",
+   "density": 46707,
+   "operationalKm": 11.4,
+   "plannedUcKm": 263.87,
+   "dprLakh": 8.0,
+   "dprYear": "2031",
+   "dprHorizons": [
+    {
+     "lakh": 8.0,
+     "year": "2031",
+     "basis": "MMRDA/MMMOCL table"
+    },
+    {
+     "lakh": 10.06,
+     "year": "2016",
+     "basis": "Tiwari & Jain 2023 'Mumbai Metro (Line-1)' row (scope unclear: 66 km operational)"
+    }
+   ],
+   "dprSource": {
+    "title": "MMMOCL 'About' page, MMRDA projected ridership table",
+    "url": "https://www.mmmocl.co.in/about_mmmocl"
+   },
+   "actualLakh": 4.27,
+   "actualPeriod": "calendar 2025",
+   "actualSource": {
+    "title": "Lok Sabha USQ 4417 (19 Mar 2026), MoHUA, Annexure A: average daily ridership 2023-2025 (Maharashtra)",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4417_ijLDFB.pdf?source=lsapps"
+   },
+   "pct": 53.4,
+   "confidence": "medium",
+   "note": "Original 2006-era DPR / concession forecast not located. Line 1 is the only Maharashtra corridor the state reports as overcrowded (peak hour 0.41 lakh). Weekday ~5 lakh; record 5.47 lakh."
+  },
+  {
+   "id": "mumbai_2a7",
+   "name": "Mumbai Metro Lines 2A + 7",
+   "scope": "Dahisar - D.N. Nagar (2A) + Dahisar E - Gundavali/Andheri E (7)",
+   "operator": "MMMOCL",
+   "urbanAreaKm2": 437,
+   "popLakh": 204.11,
+   "popBasis": "Tiwari & Jain 2023 (Table 2A.5), unchanged; no newer figure",
+   "density": 46707,
+   "operationalKm": 35.1,
+   "plannedUcKm": 263.87,
+   "dprLakh": 15.7,
+   "dprYear": "2031",
+   "dprHorizons": [
+    {
+     "lakh": 9.0,
+     "year": "2031",
+     "line": "2A"
+    },
+    {
+     "lakh": 6.7,
+     "year": "2031",
+     "line": "7"
+    },
+    {
+     "lakh": 6.09,
+     "year": "2031",
+     "line": "2A (MMMOCL fact sheet via Citizen Matters)"
+    },
+    {
+     "lakh": 11.4,
+     "year": "2031",
+     "line": "2A+7 (MMRDA site, 11.37-12 lakh)"
+    }
+   ],
+   "dprSource": {
+    "title": "MMMOCL 'About' page, MMRDA projected ridership table",
+    "url": "https://www.mmmocl.co.in/about_mmmocl"
+   },
+   "actualLakh": 2.22,
+   "actualPeriod": "calendar 2025 (2A 1.37 + 7 0.85)",
+   "actualSource": {
+    "title": "Lok Sabha USQ 4417 (19 Mar 2026), MoHUA, Annexure A: average daily ridership 2023-2025 (Maharashtra)",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4417_ijLDFB.pdf?source=lsapps"
+   },
+   "pct": 14.1,
+   "confidence": "medium",
+   "note": "Forecasts conflict (11.4-15.7 lakh for 2031); the 9 + 6.7 lakh table is used. Against 11.4 lakh the share is 19.5%. Record 2.95 lakh (18 Jun 2025, 2A+7 only)."
+  },
+  {
+   "id": "mumbai_l3",
+   "name": "Mumbai Metro Line 3 (Aqua)",
+   "scope": "Cuffe Parade - Aarey JVLR (full line since 9 Oct 2025)",
+   "operator": "MMRC",
+   "urbanAreaKm2": 437,
+   "popLakh": 204.11,
+   "popBasis": "Tiwari & Jain 2023 (Table 2A.5), unchanged; no newer figure",
+   "density": 46707,
+   "operationalKm": 33.5,
+   "plannedUcKm": 263.87,
+   "dprLakh": 13.0,
+   "dprYear": "2023",
+   "dprHorizons": [
+    {
+     "lakh": 13.0,
+     "year": "2023",
+     "basis": "MMRCL forecast in 2020 naming-rights notice"
+    },
+    {
+     "lakh": 17.0,
+     "year": "2031",
+     "basis": "MMRDA/MMMOCL table; MMRCL 2018 media note 'about 17 lakh once commissioned'"
+    }
+   ],
+   "dprSource": {
+    "title": "Media4Growth: MMRCL invites bid for semi-naming rights on Line 3 (13 lakh/day forecast)",
+    "url": "https://media4growth.com/ooh-news/mmrcl-invites-bid-for-semi-naming-rights-on-line-3-5333"
+   },
+   "actualLakh": 1.61,
+   "actualPeriod": "1-9 July 2026 (14,48,968 journeys / 9 days)",
+   "actualSource": {
+    "title": "Free Press Journal: Aqua Line carries over 14.48 lakh passengers in 9 days",
+    "url": "https://www.freepressjournal.in/mumbai/mumbai-metro-aqua-line-maintains-100-per-cent-punctuality-during-torrential-rains-carries-over-1448-lakh-passengers-in-9-days"
+   },
+   "pct": 12.4,
+   "confidence": "medium",
+   "note": "Calendar 2025 (MoHUA, mostly part-line) 1.53 lakh; Dec 2025 1.50 lakh. Against the 17 lakh (2031) figure the share is 9.5%. Short 9-day window; monsoon period."
+  },
+  {
+   "id": "navi_mumbai_l1",
+   "name": "Navi Mumbai Metro Line 1",
+   "scope": "CBD Belapur - Pendhar",
+   "operator": "CIDCO (O&M Maha Metro)",
+   "urbanAreaKm2": null,
+   "popLakh": 11.2,
+   "popBasis": "Census 2011 (Navi Mumbai Municipal Corporation; line mostly serves Kharghar/Taloja in Panvel, outside NMMC)",
+   "density": null,
+   "operationalKm": 11.1,
+   "plannedUcKm": null,
+   "dprLakh": 1.0,
+   "dprYear": "2027",
+   "dprHorizons": null,
+   "dprSource": {
+    "title": "The Metro Rail Guy, Navi Mumbai Metro page (estimated ridership; underlying DPR not cited)",
+    "url": "https://themetrorailguy.com/navi-mumbai-metro-information-map-updates/"
+   },
+   "actualLakh": 0.2,
+   "actualPeriod": "calendar 2025",
+   "actualSource": {
+    "title": "Lok Sabha USQ 4417 (19 Mar 2026), MoHUA, Annexure A: average daily ridership 2023-2025 (Maharashtra)",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4417_ijLDFB.pdf?source=lsapps"
+   },
+   "pct": 20.0,
+   "confidence": "low",
+   "note": "DPR figure unverified. CIDCO claimed weekday >60,000 in Nov 2025, which does not fit the 0.20 lakh official average."
+  },
+  {
+   "id": "mumbai_mono",
+   "name": "Mumbai Monorail",
+   "scope": "Chembur - Sant Gadge Maharaj Chowk (19.54 km)",
+   "operator": "MMMOCL / MMRDA",
+   "urbanAreaKm2": 437,
+   "popLakh": 204.11,
+   "popBasis": "Tiwari & Jain 2023 (Table 2A.5), unchanged; no newer figure",
+   "density": 46707,
+   "operationalKm": 0,
+   "plannedUcKm": 263.87,
+   "dprLakh": 2.0,
+   "dprYear": null,
+   "dprHorizons": null,
+   "dprSource": {
+    "title": "Moneylife: Mumbai Monorail after a decade of dysfunction (original projection)",
+    "url": "https://moneylife.in/article/mumbai-monorail-after-a-decade-of-dysfunction-will-the-new-revival-plan-deliver/77875.html"
+   },
+   "actualLakh": 0.18,
+   "actualPeriod": "before suspension on 20 Sep 2025 (approx.)",
+   "actualSource": {
+    "title": "Moneylife (as above)",
+    "url": "https://moneylife.in/article/mumbai-monorail-after-a-decade-of-dysfunction-will-the-new-revival-plan-deliver/77875.html"
+   },
+   "pct": 9.0,
+   "confidence": "low",
+   "note": "Services suspended since 20 Sep 2025; still not resumed in the latest reports found (Sep 2026, FPJ). FY2022-23 official-ish 9,962/day. DPR year unknown. operationalKm 0 = suspended."
+  },
+  {
+   "id": "pune_p1",
+   "name": "Pune Metro Phase 1",
+   "scope": "PCMC - Swargate (Purple) + Vanaz - Ramwadi (Aqua)",
+   "operator": "Maha Metro",
+   "urbanAreaKm2": 516,
+   "popLakh": 66.29,
+   "popBasis": "Tiwari & Jain 2023 (Table 2A.5), unchanged; no newer figure",
+   "density": 12847,
+   "operationalKm": 33.1,
+   "plannedUcKm": 85.45,
+   "dprLakh": 6.0,
+   "dprYear": "2027",
+   "dprHorizons": [
+    {
+     "lakh": 6.0,
+     "year": "2018",
+     "basis": "Tiwari & Jain 2023"
+    },
+    {
+     "lakh": 6.0,
+     "year": "2027",
+     "basis": "The Metro Rail Guy estimate"
+    }
+   ],
+   "dprSource": {
+    "title": "Tiwari & Jain 2023, TRIP Centre IIT Delhi, Table 2A.5 (6 lakh); The Metro Rail Guy gives the same 6 lakh for 2027",
+    "url": "https://tripc.iitd.ac.in/assets/publication/Urban-Transport-Project-White-Paper.pdf"
+   },
+   "actualLakh": 2.39,
+   "actualPeriod": "August 2026 (74,24,433 journeys / 31)",
+   "actualSource": {
+    "title": "Free Press Journal: Pune Metro sees 23% rise in September ridership",
+    "url": "https://www.freepressjournal.in/pune/pune-metro-sees-23-rise-in-september-ridership-revenue-up-22-year-on-year"
+   },
+   "pct": 39.8,
+   "confidence": "medium",
+   "note": "Official calendar-2025 average 1.95 lakh (Lok Sabha USQ 4417) = 32.5%. Original DPR year-wise figures not located; the 6 lakh figure's horizon is unclear. Pune Line 3 (Hinjewadi-Shivajinagar, PMRDA PPP) had not opened as of the latest reports found (opening slipped through 2026), so no row."
+  },
+  {
+   "id": "nagpur_p1",
+   "name": "Nagpur Metro Phase 1",
+   "scope": "Automotive Sq - Khapri (Orange) + Lokmanya Nagar - Prajapati Nagar (Aqua)",
+   "operator": "Maha Metro",
+   "urbanAreaKm2": 3577,
+   "popLakh": 28.93,
+   "popBasis": "Tiwari & Jain 2023 (Table 2A.5), unchanged; no newer figure",
+   "density": 809,
+   "operationalKm": 38.2,
+   "plannedUcKm": 43.8,
+   "dprLakh": 4.0,
+   "dprYear": "2026",
+   "dprHorizons": null,
+   "dprSource": {
+    "title": "The Hitavada (21 Jan 2026): Nagpur Metro ridership misses DPR target by 3 lakh (DPR Nov 2013)",
+    "url": "https://www.thehitavada.com/Encyc/2026/1/21/nagpur-metro-ridership-misses-dpr-target-by.html"
+   },
+   "actualLakh": 1.04,
+   "actualPeriod": "FY2025-26, Apr-Dec 2025",
+   "actualSource": {
+    "title": "Lok Sabha USQ 1054 (2026), MoHUA annexure",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1054_J10HGm.pdf?source=lsapps"
+   },
+   "pct": 26.0,
+   "confidence": "medium",
+   "note": "Calendar 2025 0.96 lakh (Lok Sabha USQ 4417). Base-table forecast was 1.9 lakh (year unknown); ORF cites a 2026 DPR figure that appears garbled. March 2026 report: >1.20 lakh daily."
+  },
+  {
+   "id": "bengaluru_p1",
+   "name": "Bengaluru Namma Metro Phase 1",
+   "scope": "Phase 1 (42.3 km: Purple Baiyappanahalli-Mysore Rd, Green Nagasandra-Yelachenahalli)",
+   "operator": "BMRCL",
+   "urbanAreaKm2": 850,
+   "popLakh": 123.26,
+   "popBasis": "Tiwari & Jain 2023 (Table 2A.5), unchanged; no newer figure",
+   "density": 14501,
+   "operationalKm": 42.3,
+   "plannedUcKm": 205.386,
+   "dprLakh": 16.1,
+   "dprYear": "2021",
+   "dprHorizons": [
+    {
+     "lakh": 10.2,
+     "year": "2011",
+     "basis": "DPR 2003 (CAG)"
+    },
+    {
+     "lakh": 16.1,
+     "year": "2021",
+     "basis": "DPR 2003 (CAG)"
+    },
+    {
+     "lakh": 19.49,
+     "year": "2021",
+     "basis": "DPR 2008 incl. extensions (CAG)"
+    },
+    {
+     "lakh": 8.2,
+     "year": "2011",
+     "basis": "Naveen Chandra table (Citizen Matters)"
+    }
+   ],
+   "dprSource": {
+    "title": "CAG report on Bengaluru Metro Phase 1 and 2 (via OpenCity)",
+    "url": "https://data.opencity.in/dataset/cag-report-on-the-bengaluru-metro-phase-1-and-2-implementation"
+   },
+   "actualLakh": 8.2,
+   "actualPeriod": "April 2026, approx. (network 9.16 lakh minus Yellow Line ~1 lakh)",
+   "actualSource": {
+    "title": "Wikipedia Namma Metro infobox (Apr 2026 avg 9,16,461); Yellow Line '>1 lakh' per Deccan Herald",
+    "url": "https://en.wikipedia.org/wiki/Namma_Metro"
+   },
+   "pct": 50.9,
+   "confidence": "low",
+   "note": "BMRCL does not publish ridership by phase. The 8.2 lakh is the Purple + Green lines, which also include the Phase 2 extensions (Whitefield, Challaghatta, Silk Institute, Madavara), so it overstates Phase 1. BMRCL totals also count interchange passengers again (record day 11.19 lakh incl. 2.75 lakh interchanges)."
+  },
+  {
+   "id": "bengaluru_p2",
+   "name": "Bengaluru Namma Metro Phase 2",
+   "scope": "Phase 2 (72 km: Purple/Green extensions + Yellow Line RV Road-Bommasandra; Pink Line under construction)",
+   "operator": "BMRCL",
+   "urbanAreaKm2": 850,
+   "popLakh": 123.26,
+   "popBasis": "Tiwari & Jain 2023 (Table 2A.5), unchanged; no newer figure",
+   "density": 14501,
+   "operationalKm": null,
+   "plannedUcKm": 205.386,
+   "dprLakh": 14.18,
+   "dprYear": null,
+   "dprHorizons": null,
+   "dprSource": {
+    "title": "CAG report on Bengaluru Metro Phase 1 and 2 (via OpenCity); horizon year not stated",
+    "url": "https://data.opencity.in/dataset/cag-report-on-the-bengaluru-metro-phase-1-and-2-implementation"
+   },
+   "actualLakh": null,
+   "actualPeriod": null,
+   "actualSource": {
+    "title": "Deccan Herald: Yellow Line gets 15th train, 'more than one lakh passengers daily'",
+    "url": "https://deccanherald.com/india/karnataka/bengaluru/bengaluru-namma-metros-yellow-line-gets-15th-train-13-commissioned-4089583"
+   },
+   "pct": null,
+   "confidence": "low",
+   "note": "Only the Yellow Line (19.15 km, opened 10 Aug 2025) is reported on its own: about 1 lakh/day in 2026 (record-day 92,838 on 10 Aug 2026). Riders on the Phase 2 extensions of Purple/Green are not separable, so no actual for the phase. Phase 2A/2B (ORR-Airport) DPR 7.7 lakh (2026) is a separate, unopened project."
+  },
+  {
+   "id": "kolkata_network",
+   "name": "Kolkata Metro (all lines)",
+   "scope": "Blue, Green, Purple, Orange, Yellow",
+   "operator": "Metro Railway Kolkata / KMRC (Green)",
+   "urbanAreaKm2": 1887,
+   "popLakh": 148.5,
+   "popBasis": "Tiwari & Jain 2023 (Table 2A.5), unchanged; no newer figure",
+   "density": 7870,
+   "operationalKm": 71.16,
+   "plannedUcKm": 92.19,
+   "dprLakh": 15.0,
+   "dprYear": null,
+   "dprHorizons": null,
+   "dprSource": {
+    "title": "Tiwari & Jain 2023, TRIP Centre IIT Delhi, Table 2A.5",
+    "url": "https://tripc.iitd.ac.in/assets/publication/Urban-Transport-Project-White-Paper.pdf"
+   },
+   "actualLakh": 6.47,
+   "actualPeriod": "FY2025-26 (23.6 crore passengers / 365)",
+   "actualSource": {
+    "title": "Millennium Post (12 May 2026): line-wise FY2025-26 ridership",
+    "url": "https://www.millenniumpost.in/bengal/full-east-west-metro-services-push-green-line-passenger-count-to-rs-53-cr-659542"
+   },
+   "pct": 43.1,
+   "confidence": "medium",
+   "note": "Forecast is the base table's 15 lakh (year/source unknown). Metro Railway counts tickets/entries per journey. Record 9.82 lakh (27 Sep 2025, Durga Puja)."
+  },
+  {
+   "id": "kolkata_blue",
+   "name": "Kolkata Metro Blue Line (Line 1)",
+   "scope": "Dakshineswar - Kavi Subhash (32 km); forecast was for the original 16.5 km Dum Dum-Tollygunge",
+   "operator": "Metro Railway Kolkata",
+   "urbanAreaKm2": 1887,
+   "popLakh": 148.5,
+   "popBasis": "Tiwari & Jain 2023 (Table 2A.5), unchanged; no newer figure",
+   "density": 7870,
+   "operationalKm": 32.1,
+   "plannedUcKm": 92.19,
+   "dprLakh": 19.1,
+   "dprYear": "1996-97",
+   "dprHorizons": null,
+   "dprSource": {
+    "title": "Citizen Matters: DPR forecast vs actual table (Capt. Naveen Chandra)",
+    "url": "https://citizenmatters.in/india-metro-rail-systems-bengaluru-chennai-delhi/"
+   },
+   "actualLakh": 4.93,
+   "actualPeriod": "FY2025-26 (18 crore passengers 'so far' / 365)",
+   "actualSource": {
+    "title": "Millennium Post (12 May 2026)",
+    "url": "https://www.millenniumpost.in/bengal/full-east-west-metro-services-push-green-line-passenger-count-to-rs-53-cr-659542"
+   },
+   "pct": 25.8,
+   "confidence": "low",
+   "note": "Forecast is decades old and for a shorter line; FY2024-25 was 18.93 crore (5.19 lakh/day). Weekday ~5.07 lakh."
+  },
+  {
+   "id": "kolkata_green",
+   "name": "Kolkata Metro Green Line (East-West)",
+   "scope": "Howrah Maidan - Salt Lake Sector V (16.6 km, fully open Aug 2025)",
+   "operator": "KMRC / Metro Railway Kolkata",
+   "urbanAreaKm2": 1887,
+   "popLakh": 148.5,
+   "popBasis": "Tiwari & Jain 2023 (Table 2A.5), unchanged; no newer figure",
+   "density": 7870,
+   "operationalKm": 16.6,
+   "plannedUcKm": 92.19,
+   "dprLakh": 9.0,
+   "dprYear": null,
+   "dprHorizons": null,
+   "dprSource": {
+    "title": "Gulf News/Bloomberg: Kolkata's metro expansion (line expected to carry ~900,000 a day); KMRC GM quoted 7-8 lakh, Swarajya 6.7 lakh",
+    "url": "https://gulfnews.com/business/analysis/kolkatas-metro-expansion-sets-2022-finish-1.69308214"
+   },
+   "actualLakh": 1.45,
+   "actualPeriod": "FY2025-26 (5.3 crore passengers / 365)",
+   "actualSource": {
+    "title": "Millennium Post (12 May 2026)",
+    "url": "https://www.millenniumpost.in/bengal/full-east-west-metro-services-push-green-line-passenger-count-to-rs-53-cr-659542"
+   },
+   "pct": 16.1,
+   "confidence": "low",
+   "note": "DPR/JICA appraisal figure not located; press projections range 6.7-9 lakh (against 6.7 lakh the share is 21.6%). Full line only from Aug 2025, so FY2025-26 is mostly full-line. Weekday ~1.5 lakh."
+  },
+  {
+   "id": "kolkata_purple",
+   "name": "Kolkata Metro Purple Line",
+   "scope": "Joka - Majerhat (open part of Joka-Esplanade)",
+   "operator": "Metro Railway Kolkata",
+   "urbanAreaKm2": 1887,
+   "popLakh": 148.5,
+   "popBasis": "Tiwari & Jain 2023 (Table 2A.5), unchanged; no newer figure",
+   "density": 7870,
+   "operationalKm": 7.75,
+   "plannedUcKm": 92.19,
+   "dprLakh": null,
+   "dprYear": null,
+   "dprHorizons": null,
+   "dprSource": null,
+   "actualLakh": 0.042,
+   "actualPeriod": "FY2025-26 (15.33 lakh / 365; Millennium Post rounds to 0.2 crore)",
+   "actualSource": {
+    "title": "Wikipedia Purple Line (Kolkata Metro) infobox; Millennium Post",
+    "url": "https://en.wikipedia.org/wiki/Purple_Line_(Kolkata_Metro)"
+   },
+   "pct": null,
+   "confidence": "low",
+   "note": "No DPR forecast found. Weekday ~5,000-6,000."
+  },
+  {
+   "id": "kolkata_orange",
+   "name": "Kolkata Metro Orange Line",
+   "scope": "Kavi Subhash - Beleghata (open part of New Garia-Airport, ~32 km)",
+   "operator": "Metro Railway Kolkata",
+   "urbanAreaKm2": 1887,
+   "popLakh": 148.5,
+   "popBasis": "Tiwari & Jain 2023 (Table 2A.5), unchanged; no newer figure",
+   "density": 7870,
+   "operationalKm": null,
+   "plannedUcKm": 92.19,
+   "dprLakh": 5.0,
+   "dprYear": null,
+   "dprHorizons": null,
+   "dprSource": {
+    "title": "Housing.com: Kolkata Metro Orange Line (projected 5 lakh/day, full line)",
+    "url": "https://housing.com/news/kolkata-metro-orange-line-route-map-and-latest-updates/"
+   },
+   "actualLakh": 0.027,
+   "actualPeriod": "FY2025-26 (~0.1 crore / 365)",
+   "actualSource": {
+    "title": "Millennium Post (12 May 2026)",
+    "url": "https://www.millenniumpost.in/bengal/full-east-west-metro-services-push-green-line-passenger-count-to-rs-53-cr-659542"
+   },
+   "pct": 0.5,
+   "confidence": "low",
+   "note": "Forecast is for the whole line while under a third is open, so the % is not like-for-like. Weekday ~5,000. Open km not confirmed (~9-10 km)."
+  },
+  {
+   "id": "kolkata_yellow",
+   "name": "Kolkata Metro Yellow Line",
+   "scope": "Noapara - Jai Hind Bimanbandar (Airport)",
+   "operator": "Metro Railway Kolkata",
+   "urbanAreaKm2": 1887,
+   "popLakh": 148.5,
+   "popBasis": "Tiwari & Jain 2023 (Table 2A.5), unchanged; no newer figure",
+   "density": 7870,
+   "operationalKm": null,
+   "plannedUcKm": 92.19,
+   "dprLakh": null,
+   "dprYear": null,
+   "dprHorizons": null,
+   "dprSource": null,
+   "actualLakh": 0.027,
+   "actualPeriod": "FY2025-26 (~0.1 crore / 365)",
+   "actualSource": {
+    "title": "Millennium Post (12 May 2026)",
+    "url": "https://www.millenniumpost.in/bengal/full-east-west-metro-services-push-green-line-passenger-count-to-rs-53-cr-659542"
+   },
+   "pct": null,
+   "confidence": "low",
+   "note": "No forecast found. Weekday ~7,000. Totals given only to 0.1 crore, so very rough."
+  },
+  {
+   "id": "hyderabad_p1",
+   "name": "Hyderabad Metro Phase 1",
+   "scope": "Red, Blue, Green lines (69.2 km)",
+   "operator": "L&T Metro Rail Hyderabad (state takeover 2026)",
+   "urbanAreaKm2": 650,
+   "popLakh": 100.04,
+   "popBasis": "Tiwari & Jain 2023 (Table 2A.5), unchanged; no newer figure",
+   "density": 15391,
+   "operationalKm": 69.2,
+   "plannedUcKm": 64,
+   "dprLakh": 22.0,
+   "dprYear": "2024",
+   "dprHorizons": [
+    {
+     "lakh": 17.0,
+     "year": "2017"
+    },
+    {
+     "lakh": 22.0,
+     "year": "2024"
+    },
+    {
+     "lakh": 15.0,
+     "year": null,
+     "basis": "'designed for 15 lakh' (citizen groups, Deccan Chronicle)"
+    },
+    {
+     "lakh": 19.0,
+     "year": "2017",
+     "basis": "Tiwari & Jain 2023, TRIP Centre IIT Delhi, Table 2A.5"
+    }
+   ],
+   "dprSource": {
+    "title": "Citizen Matters: Hyderabad Metro Phase I ridership and connectivity (HMRL projections)",
+    "url": "https://citizenmatters.in/hyderabad-metro-phase-i-ridership-connectivity/"
+   },
+   "actualLakh": 4.5,
+   "actualPeriod": "mid-2026 (approx., 'nearly 4.5 lakh daily commuters')",
+   "actualSource": {
+    "title": "Telangana Today (3 Jul 2026)",
+    "url": "https://telanganatoday.com/hyderabad-metro-commuters-seek-additional-coaches-as-state-takeover-delays-expansion-plans"
+   },
+   "pct": 20.5,
+   "confidence": "low",
+   "note": "No official FY average found; reports in 2026 range 3.96-4.5 lakh. L&T counts 'passengers' (excl. interchanges); its record day was 5.63 lakh passengers = 7.43 lakh trips. DPR/concession forecast not seen in primary form."
+  },
+  {
+   "id": "chennai_p1",
+   "name": "Chennai Metro Phase 1 + extension",
+   "scope": "Blue (Wimco Nagar Depot - Airport) + Green (Central - St Thomas Mount), 54.1 km",
+   "operator": "CMRL",
+   "urbanAreaKm2": 426,
+   "popLakh": 109.71,
+   "popBasis": "Tiwari & Jain 2023 (Table 2A.5), unchanged; no newer figure",
+   "density": 25754,
+   "operationalKm": 54.1,
+   "plannedUcKm": 134.2,
+   "dprLakh": 15.69,
+   "dprYear": "2026",
+   "dprHorizons": [
+    {
+     "lakh": 7.57,
+     "year": "2016",
+     "basis": "Tiwari & Jain 2023, TRIP Centre IIT Delhi, Table 2A.5"
+    },
+    {
+     "lakh": 7.8,
+     "year": "2016",
+     "basis": "Phase 1 DPR (UITP annex)"
+    },
+    {
+     "lakh": 12.9,
+     "year": "2026",
+     "basis": "Phase 1 DPR without extension (UITP annex)"
+    },
+    {
+     "lakh": 15.69,
+     "year": "2026",
+     "basis": "Phase 1 + extension DPR (MoHUA, Rajya Sabha Jul 2026)"
+    }
+   ],
+   "dprSource": {
+    "title": "DT Next (28 Jul 2026): Metro ridership at just 20% of projected level, Centre tells Rajya Sabha",
+    "url": "https://www.dtnext.in/news/tamilnadu/metro-ridership-at-just-20-of-projected-level-centre-tells-rajya-sabha"
+   },
+   "actualLakh": 3.17,
+   "actualPeriod": "Oct 2025 - Sep 2026 (1,15,846,184 trips / 365)",
+   "actualSource": {
+    "title": "CMRL media-wise ridership PDF (Apr 2023-Aug 2026) + CMRL Sep 2026 figure via DT Next",
+    "url": "https://chennaimetrorail.org/wp-content/uploads/2026/09/Media-wise-Ridership-details_Apr_2023-to-August_2026.pdf"
+   },
+   "pct": 20.2,
+   "confidence": "high",
+   "note": "MoHUA's own reply gives 3.14 lakh actual (FY2025-26) = 20%. CMRL counts trips (entries). Sep 2026 3.34 lakh/day; record 4.06 lakh (15 Aug 2025)."
+  },
+  {
+   "id": "chennai_p2_c4",
+   "name": "Chennai Metro Phase 2 Corridor 4",
+   "scope": "Lighthouse - Poonamallee Bypass (26.1 km); open: Poonamallee Bypass - Vadapalani since 11 Oct 2026 (some stations still closed)",
+   "operator": "CMRL",
+   "urbanAreaKm2": 426,
+   "popLakh": 109.71,
+   "popBasis": "Tiwari & Jain 2023 (Table 2A.5), unchanged; no newer figure",
+   "density": 25754,
+   "operationalKm": 14.64,
+   "plannedUcKm": 134.2,
+   "dprLakh": 5.5,
+   "dprYear": "2025",
+   "dprHorizons": [
+    {
+     "lakh": 5.5,
+     "year": "2025"
+    },
+    {
+     "lakh": 9.3,
+     "year": "2035"
+    }
+   ],
+   "dprSource": {
+    "title": "CMRL Phase 2 updated DPR, salient features (C-3 6.6, C-4 5.5, C-5 7.2 lakh daily boardings in 2025; 10.1/9.3/13.2 in 2035; total 19.2 / 32.6 lakh)",
+    "url": null
+   },
+   "actualLakh": 0.255,
+   "actualPeriod": "first 5 hours of service, 11 Oct 2026 (25,474 riders)",
+   "actualSource": {
+    "title": "DT Next: Over 25,000 passengers take ride on first day of new Yellow Line",
+    "url": "https://www.dtnext.in/news/chennai/over-25000-passengers-take-ride-on-first-day-of-new-yellow-line-of-chennai-metro"
+   },
+   "pct": null,
+   "confidence": "low",
+   "note": "Only a first-day, part-day count exists (would be 4.6% of the full-corridor 2025 forecast, but it is not an average, the corridor is only partly open, and opening days are atypical). Forecast is for the full corridor; DPR counts boardings. MoHUA (Rajya Sabha Jul 2026) quotes 15.50 lakh for all of Phase 2 vs the updated DPR's 19.2 lakh (2025). DPR URL not available; values as supplied."
+  },
+  {
+   "id": "kochi_p1",
+   "name": "Kochi Metro Phase 1 (+1A)",
+   "scope": "Aluva - Thrippunithura",
+   "operator": "KMRL",
+   "urbanAreaKm2": 440,
+   "popLakh": 30.82,
+   "popBasis": "Tiwari & Jain 2023 (Table 2A.5), unchanged; no newer figure",
+   "density": 7005,
+   "operationalKm": 28.4,
+   "plannedUcKm": 12.36,
+   "dprLakh": 5.39,
+   "dprYear": "2025",
+   "dprHorizons": [
+    {
+     "lakh": 3.82,
+     "year": "2015"
+    },
+    {
+     "lakh": 4.68,
+     "year": "2020"
+    },
+    {
+     "lakh": 5.39,
+     "year": "2025"
+    },
+    {
+     "lakh": 6.01,
+     "year": "2030"
+    }
+   ],
+   "dprSource": {
+    "title": "KMRL Phase 1 updated DPR (Aug 2011)",
+    "url": "https://kochimetro.org/wp-content/uploads/dpr.pdf"
+   },
+   "actualLakh": 1.0,
+   "actualPeriod": "FY2025-26 (3,65,92,000 / 365)",
+   "actualSource": {
+    "title": "Wikipedia Kochi Metro annual table; Asianet: FY2025-26 average first time above 1 lakh",
+    "url": "https://www.asianetnews.com/kerala-news/kochi-metro-surge-in-passenger-numbers-reduction-in-losses-and-an-increase-in-both-revenue-and-operating-profit-articleshow-3s90cgx"
+   },
+   "pct": 18.6,
+   "confidence": "high",
+   "note": "DPR horizon is for Aluva-Petta (25.6 km); the open line is ~3 km longer (Phase 1A to Thrippunithura). Metro rail only (excludes Water Metro and feeder buses). Record 1.40 lakh (1 Jan 2026)."
+  },
+  {
+   "id": "ahmedabad_p1",
+   "name": "Ahmedabad Metro Phase 1",
+   "scope": "Vastral - Thaltej (Blue) + APMC - Motera (Red), 40 km",
+   "operator": "GMRC",
+   "urbanAreaKm2": 505,
+   "popLakh": 80.59,
+   "popBasis": "Tiwari & Jain 2023 (Table 2A.5), unchanged; no newer figure",
+   "density": 15958,
+   "operationalKm": 40.0,
+   "plannedUcKm": 33.62,
+   "dprLakh": 6.75,
+   "dprYear": "2010",
+   "dprHorizons": [
+    {
+     "lakh": 6.75,
+     "year": "2010",
+     "basis": "Tiwari & Jain 2023, TRIP Centre IIT Delhi, Table 2A.5"
+    },
+    {
+     "lakh": 6.73,
+     "year": "2010",
+     "basis": "MEGA early study, Phase I 41.7 km older alignment"
+    },
+    {
+     "lakh": 17.0,
+     "year": null,
+     "basis": "2010 press: 17 lakh commuters (full network?)"
+    }
+   ],
+   "dprSource": {
+    "title": "Tiwari & Jain 2023, TRIP Centre IIT Delhi, Table 2A.5",
+    "url": "https://tripc.iitd.ac.in/assets/publication/Urban-Transport-Project-White-Paper.pdf"
+   },
+   "actualLakh": 1.4,
+   "actualPeriod": "FY2025-26, whole system incl. Phase 2 (5,10,29,000 / 365)",
+   "actualSource": {
+    "title": "GMRC Ahmedabad page",
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/"
+   },
+   "pct": 20.7,
+   "confidence": "low",
+   "note": "GMRC does not split Phase 1 from Phase 2, so the actual includes Phase 2 riders and overstates Phase 1. The 2014 DMRC Phase 1 DPR year-wise forecast was not found. Latest month Sep 2026: 1.77 lakh/day (system)."
+  },
+  {
+   "id": "ahmedabad_p2",
+   "name": "Ahmedabad-Gandhinagar Metro Phase 2",
+   "scope": "Motera - Mahatma Mandir + GNLU - GIFT City (~28 km)",
+   "operator": "GMRC",
+   "urbanAreaKm2": 505,
+   "popLakh": 80.59,
+   "popBasis": "Tiwari & Jain 2023 (Table 2A.5), unchanged; no newer figure",
+   "density": 15958,
+   "operationalKm": 26.2,
+   "plannedUcKm": 33.62,
+   "dprLakh": 1.16,
+   "dprYear": "2024",
+   "dprHorizons": [
+    {
+     "lakh": 1.16,
+     "year": "at commissioning (~2024)"
+    },
+    {
+     "lakh": 3.35,
+     "year": "after 30 years (~2054)"
+    }
+   ],
+   "dprSource": {
+    "title": "AFD project page: Phase II Ahmedabad Metro",
+    "url": "https://www.afd.fr/en/projects/phase-ii-ahmedabad-metro"
+   },
+   "actualLakh": null,
+   "actualPeriod": null,
+   "actualSource": null,
+   "pct": null,
+   "confidence": "low",
+   "note": "Phase 2 ridership is not published separately. Surat Metro (GMRC) is not yet open (Dream City-Althan expected around Nov 2026), so no row."
+  },
+  {
+   "id": "jaipur_p1",
+   "name": "Jaipur Metro Phase 1 (1A+1B)",
+   "scope": "Mansarovar - Badi Chaupar",
+   "operator": "JMRC",
+   "urbanAreaKm2": 467,
+   "popLakh": 39.09,
+   "popBasis": "Tiwari & Jain 2023 (Table 2A.5), unchanged; no newer figure",
+   "density": 8370,
+   "operationalKm": 11.97,
+   "plannedUcKm": 27.3,
+   "dprLakh": 2.81,
+   "dprYear": "2021",
+   "dprHorizons": [
+    {
+     "lakh": 2.06,
+     "year": "2014"
+    },
+    {
+     "lakh": 2.81,
+     "year": "2021"
+    },
+    {
+     "lakh": 4.09,
+     "year": "2031"
+    },
+    {
+     "lakh": 2.1,
+     "year": "2014",
+     "basis": "Tiwari & Jain 2023, TRIP Centre IIT Delhi, Table 2A.5"
+    }
+   ],
+   "dprSource": {
+    "title": "ADB project document 46417-001 (citing 2009 traffic study / JMRC, Line 1)",
+    "url": "https://ewsdata.rightsindevelopment.org/files/documents/01/ADB-46417-001_GCKSAiH.pdf"
+   },
+   "actualLakh": 0.526,
+   "actualPeriod": "FY2025-26 (1,92,12,765 / 365)",
+   "actualSource": {
+    "title": "Rajasthan Transport Dept: Jaipur Metro passenger travelled count",
+    "url": "https://transport.rajasthan.gov.in/content/transportportal/en/metro/PassengerInformation/passenger-travelled-count.html"
+   },
+   "pct": 18.7,
+   "confidence": "medium",
+   "note": "2021 and 2031 horizons are equally far from 2026; against 4.09 lakh (2031) the share is 12.9%. The ADB note says daily = 10 x peak-hour ridership. Jan-Jun 2026 0.527 lakh."
+  },
+  {
+   "id": "lucknow_ns",
+   "name": "Lucknow Metro North-South (Red Line)",
+   "scope": "CCS Airport - Munshipulia",
+   "operator": "UPMRC",
+   "urbanAreaKm2": 631,
+   "popLakh": 36.76,
+   "popBasis": "Tiwari & Jain 2023 (Table 2A.5), unchanged; no newer figure",
+   "density": 5826,
+   "operationalKm": 22.87,
+   "plannedUcKm": 11.098,
+   "dprLakh": 6.45,
+   "dprYear": "2020",
+   "dprHorizons": [
+    {
+     "lakh": 4.29,
+     "year": "2015"
+    },
+    {
+     "lakh": 6.45,
+     "year": "2020"
+    },
+    {
+     "lakh": 0.943,
+     "year": null,
+     "basis": "Tiwari & Jain 2023, TRIP Centre IIT Delhi, Table 2A.5 (source unclear)"
+    },
+    {
+     "lakh": 1.34,
+     "year": "2041",
+     "basis": "revised DPR (unverified Scribd copy)"
+    }
+   ],
+   "dprSource": {
+    "title": "EPW Engage: Lucknow Metro (DMRC DPR 2013)",
+    "url": "https://www.epw.in/engage/article/lucknow-metro-2-urban-transportation-systems-must"
+   },
+   "actualLakh": 0.97,
+   "actualPeriod": "c. Aug 2026 ('around 97,000', UPMRC ad tender)",
+   "actualSource": {
+    "title": "Media4Growth: Lucknow Metro opens advertising tender for 8 stations",
+    "url": "https://www.media4growth.com/ooh-industry/tenders/lucknow-metro-opens-advertising-tender-for-8-stations-85970"
+   },
+   "pct": 15.0,
+   "confidence": "low",
+   "note": "No official FY average found. East-West corridor (DPR 3.22 lakh in 2030, Lok Sabha AU1754) is under construction."
+  },
+  {
+   "id": "kanpur_p1",
+   "name": "Kanpur Metro Phase 1",
+   "scope": "Forecast: both corridors (32.4 km); open: Corridor 1 IIT - Kanpur Central and beyond",
+   "operator": "UPMRC",
+   "urbanAreaKm2": 260,
+   "popLakh": 31.23,
+   "popBasis": "Tiwari & Jain 2023 (Table 2A.5), unchanged; no newer figure",
+   "density": 12012,
+   "operationalKm": 15.66,
+   "plannedUcKm": 23.76,
+   "dprLakh": 6.61,
+   "dprYear": "2024",
+   "dprHorizons": [
+    {
+     "lakh": 6.61,
+     "year": "2024",
+     "basis": "Tiwari & Jain 2023, TRIP Centre IIT Delhi, Table 2A.5 / The Metro Rail Guy"
+    },
+    {
+     "lakh": 9.4,
+     "year": "2024",
+     "basis": "Housing.com"
+    }
+   ],
+   "dprSource": {
+    "title": "Tiwari & Jain 2023, TRIP Centre IIT Delhi, Table 2A.5",
+    "url": "https://tripc.iitd.ac.in/assets/publication/Urban-Transport-Project-White-Paper.pdf"
+   },
+   "actualLakh": 0.39,
+   "actualPeriod": "mid-2026 ('nearly 39,000', UPMRC data, 3 Jul 2026)",
+   "actualSource": {
+    "title": "Construction World: Kanpur Metro corridor one nears full launch",
+    "url": "https://www.constructionworld.in/transport-infrastructure/metro-rail-and-railways-infrastructure/kanpur-metro-corridor-one-nears-full-launch-after-final-cmrs-inspection/93854"
+   },
+   "pct": 5.9,
+   "confidence": "low",
+   "note": "Forecast covers both corridors while only part of Corridor 1 is open. Open km may be out of date."
+  },
+  {
+   "id": "agra_p1",
+   "name": "Agra Metro Phase 1",
+   "scope": "Forecast: two corridors (29.4 km); open: priority corridor from Taj East Gate (~5.4 km)",
+   "operator": "UPMRC",
+   "urbanAreaKm2": null,
+   "popLakh": 17.6,
+   "popBasis": "Census 2011 (Agra UA); no 2026 estimate used",
+   "density": null,
+   "operationalKm": 5.42,
+   "plannedUcKm": null,
+   "dprLakh": 5.7,
+   "dprYear": "2024",
+   "dprHorizons": [
+    {
+     "lakh": 5.7,
+     "year": "2024"
+    },
+    {
+     "lakh": 7.4,
+     "year": "2031"
+    },
+    {
+     "lakh": 8.7,
+     "year": "2041"
+    }
+   ],
+   "dprSource": {
+    "title": "Railway Technology: Agra Metro Rail Project",
+    "url": "https://www.railway-technology.com/projects/agra-metro-rail-project-uttar-pradesh-india/"
+   },
+   "actualLakh": 0.08,
+   "actualPeriod": "Apr 2025 (~2.5 lakh/month; weak secondary source)",
+   "actualSource": {
+    "title": "Bharat Metro Locator: Agra Metro",
+    "url": "https://www.bharatmetrolocator.com/agra-metro"
+   },
+   "pct": 1.4,
+   "confidence": "low",
+   "note": "First year (Mar 2024-Mar 2025) 17 lakh total = ~4,660/day (The News Agency). No 2026 figure found. Forecast is for the full Phase 1."
+  },
+  {
+   "id": "meerut_metro",
+   "name": "Meerut Metro",
+   "scope": "Meerut South - Modipuram (on the Namo Bharat RRTS tracks)",
+   "operator": "NCRTC",
+   "urbanAreaKm2": null,
+   "popLakh": 14.21,
+   "popBasis": "Census 2011 (Meerut UA); no 2026 estimate used",
+   "density": null,
+   "operationalKm": 23.47,
+   "plannedUcKm": null,
+   "dprLakh": null,
+   "dprYear": null,
+   "dprHorizons": null,
+   "dprSource": null,
+   "actualLakh": 0.92,
+   "actualPeriod": "Mar 2026 (officials' claim)",
+   "actualSource": {
+    "title": "India.com: Meerut Metro 92,000 daily passengers",
+    "url": "https://www.india.com/news/india/meerut-metro-namo-bharat-ridership-surge-92000-daily-passengers-island-platform-design-delhi-meerut-rrts-ncrtc-high-speed-rail-india-transport-news-8346889/"
+   },
+   "pct": null,
+   "confidence": "low",
+   "note": "No metro-only forecast found (ADB/NCRTC 7.5-8 lakh is for the whole RRTS corridor). The 92,000 claim is probably corridor-wide (whole Namo Bharat ~1.0-1.25 lakh/day), so doubtful."
+  },
+  {
+   "id": "bhopal_p1",
+   "name": "Bhopal Metro",
+   "scope": "Forecast: Phase 1 (2 corridors, 27.87 km); open: priority corridor AIIMS - Subhash Nagar (8 stations)",
+   "operator": "MPMRCL",
+   "urbanAreaKm2": null,
+   "popLakh": 18.86,
+   "popBasis": "Census 2011 (Bhopal UA); no 2026 estimate used",
+   "density": null,
+   "operationalKm": 6.27,
+   "plannedUcKm": null,
+   "dprLakh": 2.2,
+   "dprYear": "2027",
+   "dprHorizons": null,
+   "dprSource": {
+    "title": "The Metro Rail Guy: Bhopal Metro (estimated ridership)",
+    "url": "https://themetrorailguy.com/bhopal-metro-information-route-maps-fares-tenders-updates/"
+   },
+   "actualLakh": 0.0129,
+   "actualPeriod": "January 2026",
+   "actualSource": {
+    "title": "Metro Rail Today: Bhopal Metro faces low ridership",
+    "url": "https://metrorailtoday.com/news/bhopal-metro-in-trouble-faces-low-ridership-rising-costs-issues"
+   },
+   "pct": 0.6,
+   "confidence": "low",
+   "note": "DPR source not primary; forecast is for the full Phase 1, of which ~6 km is open. Opened 21 Dec 2025."
+  },
+  {
+   "id": "indore_p1",
+   "name": "Indore Metro",
+   "scope": "Forecast: Phase 1 ring (31.55 km); open: ~17 km from Gandhi Nagar (since 6 Sep 2026)",
+   "operator": "MPMRCL",
+   "urbanAreaKm2": null,
+   "popLakh": 21.7,
+   "popBasis": "Census 2011 (Indore UA); no 2026 estimate used",
+   "density": null,
+   "operationalKm": 17.43,
+   "plannedUcKm": null,
+   "dprLakh": 2.5,
+   "dprYear": "2027",
+   "dprHorizons": null,
+   "dprSource": {
+    "title": "The Metro Rail Guy: Indore Metro (estimated ridership)",
+    "url": "https://themetrorailguy.com/indore-metro-information-route-maps-fares-tenders-updates/"
+   },
+   "actualLakh": 0.025,
+   "actualPeriod": "6 Sep - early Oct 2026, first month on the 17 km section (75,000 riders)",
+   "actualSource": {
+    "title": "Metro Rail News: Indore Metro ridership on extended corridor",
+    "url": "https://metrorailnews.in/indore-metro-ridership-on-extended-corridor/"
+   },
+   "pct": 1.0,
+   "confidence": "low",
+   "note": "Forecast for the full line; DPR not primary. Sep 2025 (5.9 km section) was only 170/day."
+  },
+  {
+   "id": "patna_p1",
+   "name": "Patna Metro",
+   "scope": "Forecast: Phase 1 (2 corridors, 31.4 km); open: priority stretch ISBT - Bhoothnath/Khemnichak (5 stations)",
+   "operator": "PMRC",
+   "urbanAreaKm2": null,
+   "popLakh": 20.49,
+   "popBasis": "Census 2011 (Patna UA); no 2026 estimate used",
+   "density": null,
+   "operationalKm": 5.13,
+   "plannedUcKm": null,
+   "dprLakh": 2.1,
+   "dprYear": "2026",
+   "dprHorizons": null,
+   "dprSource": {
+    "title": "The Metro Rail Guy: Patna Metro (estimated ridership)",
+    "url": "https://themetrorailguy.com/patna-metro-information-map-updates/"
+   },
+   "actualLakh": 0.0093,
+   "actualPeriod": "6 Oct 2025 - 6 Oct 2026 (first year, 3,37,885 riders / 365)",
+   "actualSource": {
+    "title": "Prabhat Khabar: Patna Metro completes one year",
+    "url": "https://www.prabhatkhabar.com/state/bihar/patna/patna-metro-completes-one-year-3lakh-passengers-khemnichak-station"
+   },
+   "pct": 0.4,
+   "confidence": "low",
+   "note": "DPR figure not primary; PIB approval (Feb 2019) gives no ridership figure. Forecast is for the full Phase 1."
+  }
+ ]
+}

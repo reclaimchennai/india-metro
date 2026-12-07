@@ -1,0 +1,23 @@
+{
+ "bhootnath_market": [
+  {
+   "alias": "Ramsagar Mishra Nagar",
+   "kind": "former",
+   "source": "https://en.wikipedia.org/wiki/Bhootnath_Market_metro_station"
+  }
+ ],
+ "hazratganj": [
+  {
+   "alias": "Ganj",
+   "kind": "nickname",
+   "source": "local usage"
+  }
+ ],
+ "it_college": [
+  {
+   "alias": "IT Chauraha",
+   "kind": "landmark",
+   "source": "https://en.wikipedia.org/wiki/List_of_Lucknow_Metro_stations"
+  }
+ ]
+}

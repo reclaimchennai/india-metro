@@ -1,0 +1,10323 @@
+[
+ {
+  "slug": "ag-dms",
+  "url": "https://chennaimetrorail.org/station-information/ag-dms/",
+  "name": "AG - DMS",
+  "code": "SGM",
+  "geo": [
+   13.045251063261999,
+   80.24566532373316
+  ],
+  "entrances": [
+   {
+    "id": "A1",
+    "to": [
+     "DMS Office",
+     "DMS Bus Stop Towards Teynampet",
+     "Tamilnadu Welfare Board Office"
+    ],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   },
+   {
+    "id": "A2",
+    "to": [
+     "Reserve Bank Staff College",
+     "Stella Maris College"
+    ],
+    "access": [
+     "lift",
+     "parking",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "A3",
+    "to": [
+     "Towards Mount Road Bus stop",
+     "Canara Bank",
+     "Courtyard Marriot",
+     "Semmozhi Poonga",
+     "Kamarajar Arangam"
+    ],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   },
+   {
+    "id": "B1",
+    "to": [
+     "AG Office",
+     "Decathlon",
+     "Ramee Mall",
+     "Hyatt Residency",
+     "Anna Arivalayam / Kalaignar Arangam"
+    ],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   },
+   {
+    "id": "B2",
+    "to": [
+     "Century Plaza"
+    ],
+    "access": [
+     "staircase"
+    ]
+   },
+   {
+    "id": "B3",
+    "to": [
+     "Century Plaza"
+    ],
+    "access": [
+     "lift",
+     "wheelchair"
+    ]
+   }
+  ],
+  "platforms": [
+   {
+    "no": "1",
+    "towards": "Chennai Airport"
+   },
+   {
+    "no": "2",
+    "towards": "Wimco Nagar Depot Metro"
+   }
+  ],
+  "lifts": [
+   {
+    "kind": "escalator",
+    "no": "1",
+    "floors": "Street To Concourse",
+    "at": "A1 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "2",
+    "floors": "Concourse To Street",
+    "at": "A1 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "3",
+    "floors": "Concourse To Street",
+    "at": "B1 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "5",
+    "floors": "Intermediate To Street",
+    "at": "A3 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "7",
+    "floors": "Platform To Concourse",
+    "at": "EFO 01"
+   },
+   {
+    "kind": "escalator",
+    "no": "9",
+    "floors": "Platform To Concourse",
+    "at": "EFO 02"
+   },
+   {
+    "kind": "lift",
+    "no": "1",
+    "floors": "Concourse To Street",
+    "at": "A1 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "2",
+    "floors": "Concourse to Street",
+    "at": "B3 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "3",
+    "floors": "Concourse to Platform",
+    "at": ""
+   }
+  ],
+  "facilities": [
+   {
+    "name": "First Aid Box",
+    "available": true,
+    "where": "At Station Control Room"
+   },
+   {
+    "name": "CCTV Survilance",
+    "available": true
+   },
+   {
+    "name": "Rest Room",
+    "available": true,
+    "where": "Opp To A1 Entrance"
+   },
+   {
+    "name": "Drinking Water",
+    "available": true,
+    "where": "Near SCR"
+   },
+   {
+    "name": "Fire Alarm",
+    "available": true
+   },
+   {
+    "name": "Lift / Escalator",
+    "available": true
+   },
+   {
+    "name": "Emergency Exit",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Parking",
+    "available": true,
+    "where": "At A2 Entrance"
+   },
+   {
+    "name": "Emergency Stop Plunger",
+    "available": true
+   },
+   {
+    "name": "Passenger Information Display System",
+    "available": true
+   },
+   {
+    "name": "Platform Screen Door",
+    "available": true
+   },
+   {
+    "name": "Customer Care Office",
+    "available": true
+   },
+   {
+    "name": "Wheel Chair",
+    "available": true
+   },
+   {
+    "name": "Firemen Entry",
+    "available": true
+   },
+   {
+    "name": "Security Check",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Ticket Counter",
+    "available": true
+   },
+   {
+    "name": "EV Charging Points",
+    "available": false
+   },
+   {
+    "name": "Luggage Ramp",
+    "available": false
+   },
+   {
+    "name": "Feeding Room",
+    "available": false
+   },
+   {
+    "name": "PD Shops",
+    "available": false
+   }
+  ],
+  "lastMile": {
+   "Bicycle Facility": true,
+   "MTC Small Buses": false
+  },
+  "parking": ">  CMRL Parking : A2 Entrance  (0) (100) (20)",
+  "emergency": {
+   "hospitals": [
+    {
+     "name": "BRS Hospital",
+     "distance": "At 1.6 Km"
+    },
+    {
+     "name": "Vinitha Hospital",
+     "distance": "At 2 Km"
+    },
+    {
+     "name": "GG Hospital",
+     "distance": "At 2.1 Km"
+    },
+    {
+     "name": "Rajiv Gandhi Hospital General Hospital",
+     "distance": "At 6 Km"
+    },
+    {
+     "name": "Billroth Hospital",
+     "distance": "At 6 Km"
+    }
+   ],
+   "police station": [
+    {
+     "name": "Police Station",
+     "distance": "A2 & A3 Entrances At 2.5 Km"
+    }
+   ],
+   "fire station": [
+    {
+     "name": "Fire Station",
+     "distance": "A1 Entrance Towards Mount Road 200 Mtr"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "anna-nagar-east",
+  "url": "https://chennaimetrorail.org/station-information/anna-nagar-east/",
+  "name": "Anna Nagar East",
+  "code": "SAE",
+  "geo": [
+   13.0847975,
+   80.218657
+  ],
+  "entrances": [
+   {
+    "id": "A1",
+    "to": [
+     "Apollo Clinic",
+     "Chinthamani",
+     "Valliammal College",
+     "Towards Broadway Bus Stop",
+     "Chai Kings"
+    ],
+    "access": [
+     "lift",
+     "parking",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "A2",
+    "to": [
+     "Valliammal College",
+     "Towards Broadway Bus Stop"
+    ],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   },
+   {
+    "id": "A3",
+    "to": [
+     "Angels Shop",
+     "Maruthi Suzuki Show Room",
+     "Amma Arangam"
+    ],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   },
+   {
+    "id": "B1",
+    "to": [
+     "Krishna Sweet Shop",
+     "McRennett Bakery",
+     "Anna Nagar Roundana",
+     "Post Office And Towards Anna Arch"
+    ],
+    "access": [
+     "lift",
+     "parking",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "B2",
+    "to": [
+     "Krishna Sweet Shop",
+     "McRennett Bakery",
+     "Anna Nagar Roundana",
+     "Post Office And Towards Anna Arch"
+    ],
+    "access": [
+     "staircase"
+    ]
+   },
+   {
+    "id": "B3",
+    "to": [
+     "Kandhaswamy College",
+     "Seashell Hotel"
+    ],
+    "access": [
+     "escalator",
+     "parking",
+     "staircase"
+    ]
+   },
+   {
+    "id": "B4",
+    "to": [
+     "TNSC Bank",
+     "Anna Nagar Tower Park",
+     "Mcdonalds"
+    ],
+    "access": [
+     "staircase"
+    ]
+   },
+   {
+    "id": "B5",
+    "to": [
+     "Penguin Xerox",
+     "Tanishq",
+     "Croma",
+     "KHM Hospital"
+    ],
+    "access": [
+     "lift",
+     "staircase",
+     "wheelchair"
+    ]
+   }
+  ],
+  "platforms": [
+   {
+    "no": "1",
+    "towards": "Chennai Airport & St.Thomas Mount"
+   },
+   {
+    "no": "2",
+    "towards": "Puratchi Thalaivar Dr.M.G.Ramachandran Central Metro"
+   }
+  ],
+  "lifts": [
+   {
+    "kind": "escalator",
+    "no": "05",
+    "floors": "Street to Unpaid Concourse",
+    "at": "A2 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "04",
+    "floors": "Street to Unpaid Concourse",
+    "at": "A3 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "07",
+    "floors": "Street to Unpaid Concourse",
+    "at": "B3 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "12",
+    "floors": "Platform To Concourse",
+    "at": "EFO 01"
+   },
+   {
+    "kind": "escalator",
+    "no": "09",
+    "floors": "Platform To Concourse",
+    "at": "EFO 02"
+   },
+   {
+    "kind": "lift",
+    "no": "01",
+    "floors": "Concourse To Street",
+    "at": "A1 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "02",
+    "floors": "Concourse To Street",
+    "at": "B1 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "03",
+    "floors": "Concourse To Platform",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "04",
+    "floors": "Concourse To Street",
+    "at": "B5 Entrance"
+   }
+  ],
+  "facilities": [
+   {
+    "name": "First Aid Box",
+    "available": true,
+    "where": "Station Control Room"
+   },
+   {
+    "name": "CCTV Survilance",
+    "available": true,
+    "where": "-"
+   },
+   {
+    "name": "Rest Room",
+    "available": true,
+    "where": "Opp To EFO2 Counter"
+   },
+   {
+    "name": "Drinking Water",
+    "available": true,
+    "where": "Near SCR"
+   },
+   {
+    "name": "Fire Alarm",
+    "available": true
+   },
+   {
+    "name": "Lift / Escalator",
+    "available": true
+   },
+   {
+    "name": "Emergency Exit",
+    "available": true
+   },
+   {
+    "name": "Differently Abled parking",
+    "available": true,
+    "where": "A1 & B1 Entrances"
+   },
+   {
+    "name": "Emergency Stop Plunger",
+    "available": true
+   },
+   {
+    "name": "Passenger Information Display System",
+    "available": true
+   },
+   {
+    "name": "Platform Screen Door",
+    "available": true
+   },
+   {
+    "name": "Customer Care Office",
+    "available": true
+   },
+   {
+    "name": "Wheel Chair",
+    "available": true
+   },
+   {
+    "name": "Firemen Entry",
+    "available": true
+   },
+   {
+    "name": "Security Check",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Ticket Counter",
+    "available": true
+   },
+   {
+    "name": "EV Charging Points",
+    "available": true
+   },
+   {
+    "name": "Luggage Ramp",
+    "available": false
+   },
+   {
+    "name": "Feeding Room",
+    "available": false
+   },
+   {
+    "name": "Shops",
+    "available": false
+   }
+  ],
+  "lastMile": {
+   "Bicycle Facility": true,
+   "MTC Small Buses": false
+  },
+  "parking": ">  CMRL Parking : A1, B1& B3 Entrance  (8) (460) (49)",
+  "emergency": {
+   "hospitals": [
+    {
+     "name": "City Tower Hospital",
+     "distance": "750 Mtr"
+    },
+    {
+     "name": "Apollo Clinic",
+     "distance": "240 Mtr"
+    },
+    {
+     "name": "VEECARE Hospital",
+     "distance": "140 Mtr"
+    }
+   ],
+   "police station": [
+    {
+     "name": "K4 Anna Nagar Police Station",
+     "distance": "900 Mtr"
+    }
+   ],
+   "fire station": [
+    {
+     "name": "Anna Nagar Fire And Rescue Station",
+     "distance": "250 Mtr"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "anna-nagar-tower",
+  "url": "https://chennaimetrorail.org/station-information/anna-nagar-tower/",
+  "name": "Anna Nagar Tower",
+  "code": "SAT",
+  "geo": [
+   13.0849752,
+   80.2087247
+  ],
+  "entrances": [
+   {
+    "id": "A1",
+    "to": [
+     "Anna Nagar Tower Park",
+     "Luke Church",
+     "Iyyappan Kovil"
+    ],
+    "access": [
+     "lift",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "A2",
+    "to": [
+     "Anna Nagar Tower Park",
+     "Luke Church",
+     "Iyyappan Kovil"
+    ],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   },
+   {
+    "id": "A3",
+    "to": [
+     "Shanthi Colony",
+     "5th Avenue",
+     "Shri Krishnaswamy College for Women",
+     "Anna Adarsh College"
+    ],
+    "access": [
+     "escalator",
+     "parking",
+     "staircase"
+    ]
+   },
+   {
+    "id": "B1",
+    "to": [
+     "2nd Avenue Road",
+     "10th Main Road",
+     "Anna Nagar Post Office",
+     "Chaya & Kadi",
+     "Purple Tea"
+    ],
+    "access": [
+     "lift",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "B2",
+    "to": [
+     "2nd Avenue Road",
+     "10th Main Road",
+     "Anna Nagar Post Office",
+     "Chaya & Kadi",
+     "Purple Tea"
+    ],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   },
+   {
+    "id": "B3",
+    "to": [
+     "G - Block 1st Street",
+     "2nd Avenue",
+     "Saravana Bhavan Hotel",
+     "Upavihar",
+     "Kora Food Street"
+    ],
+    "access": [
+     "parking",
+     "staircase"
+    ]
+   }
+  ],
+  "platforms": [
+   {
+    "no": "1",
+    "towards": "St.Thomas Mount Metro"
+   },
+   {
+    "no": "2",
+    "towards": "Puratchi Thalaivar Dr.M.G.Ramachandran Central Metro"
+   }
+  ],
+  "lifts": [
+   {
+    "kind": "escalator",
+    "no": "1",
+    "floors": "Unpaid Concourse To Street",
+    "at": "B2 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "3",
+    "floors": "Unpaid Concourse To Street",
+    "at": "A3 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "4",
+    "floors": "Unpaid Concourse To Street",
+    "at": "A2 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "9",
+    "floors": "Platform To Concourse",
+    "at": "EFO 02"
+   },
+   {
+    "kind": "escalator no.12",
+    "no": ".12",
+    "floors": "Platform To Concourse",
+    "at": "EFO 01"
+   }
+  ],
+  "facilities": [
+   {
+    "name": "First Aid Box",
+    "available": true,
+    "where": "Station Control Room"
+   },
+   {
+    "name": "CCTV Survilance",
+    "available": true
+   },
+   {
+    "name": "Rest Room",
+    "available": true,
+    "where": "A3 Entrance"
+   },
+   {
+    "name": "Drinking Water",
+    "available": true,
+    "where": "Near SCR"
+   },
+   {
+    "name": "Fire Alarm",
+    "available": true
+   },
+   {
+    "name": "Lift / Escalator",
+    "available": true
+   },
+   {
+    "name": "Emergency Exit",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Parking",
+    "available": true,
+    "where": "A1 Entrance"
+   },
+   {
+    "name": "Emergency Stop Plunger",
+    "available": true
+   },
+   {
+    "name": "Passenger Information Display System",
+    "available": true
+   },
+   {
+    "name": "Platform Screen Door",
+    "available": true
+   },
+   {
+    "name": "Customer Care Office",
+    "available": true
+   },
+   {
+    "name": "Wheel Chair",
+    "available": true
+   },
+   {
+    "name": "Firemen Entry",
+    "available": true
+   },
+   {
+    "name": "Security Check",
+    "available": true
+   },
+   {
+    "name": "Differently abled Ticket Counter",
+    "available": true
+   },
+   {
+    "name": "EV Charging Points",
+    "available": false
+   },
+   {
+    "name": "Luggage Ramp",
+    "available": false
+   },
+   {
+    "name": "Feeding Room",
+    "available": false
+   },
+   {
+    "name": "Shops",
+    "available": true
+   }
+  ],
+  "lastMile": {
+   "Bicycle Facility": false,
+   "MTC Small Buses": false
+  },
+  "parking": ">  CMRL Parking : A3 & B3 Entrance  (0) (285) (10)",
+  "emergency": {
+   "hospitals": [
+    {
+     "name": "City Tower Hospital",
+     "distance": "1.9 Km"
+    },
+    {
+     "name": "Apollo Clinic",
+     "distance": "1 Km"
+    }
+   ],
+   "police station": [
+    {
+     "name": "K4 Police Station",
+     "distance": "2.6 Km"
+    }
+   ],
+   "fire station": [
+    {
+     "name": "Fire Station",
+     "distance": "Mogappair At 2.8 Km"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "arignar-anna-alandur-metro-2",
+  "url": "https://chennaimetrorail.org/station-information/arignar-anna-alandur-metro-2/",
+  "name": "Arignar Anna Alandur Metro",
+  "code": "SAL",
+  "geo": [
+   13.003989704098222,
+   80.20064840110591
+  ],
+  "entrances": [
+   {
+    "id": "A",
+    "to": [
+     "Urban Square",
+     "DLF Cyber City"
+    ],
+    "access": [
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "B",
+    "to": [
+     "Bus Stop"
+    ],
+    "access": [
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "C",
+    "to": [
+     "REMO College",
+     "DLF Cyber City"
+    ],
+    "access": [
+     "parking",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "D",
+    "to": [
+     "RTO Office"
+    ],
+    "access": []
+   }
+  ],
+  "platforms": [
+   {
+    "no": "1",
+    "towards": "Chennai Airport"
+   },
+   {
+    "no": "2",
+    "towards": "Wimco Nagar Depot Metro"
+   },
+   {
+    "no": "3",
+    "towards": "St.Thomas Mount Metro & Chennai Airport"
+   },
+   {
+    "no": "4",
+    "towards": "Puratchi Thalaivar Dr.M.G.Ramachandran Central Metro"
+   }
+  ],
+  "lifts": [
+   {
+    "kind": "escalator",
+    "no": "8",
+    "floors": "Street To Platform 1",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "18",
+    "floors": "Platform 1 To Platform 3",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "24",
+    "floors": "Platform 3 To Platform 1",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "10",
+    "floors": "Platform 1 To Street",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "6",
+    "floors": "Street To Platform 2",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "20",
+    "floors": "Platform 2 To Platform 4",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "22",
+    "floors": "Platform 4 To Platform 2",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "12",
+    "floors": "Platform 2 To Street",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "1",
+    "floors": "Street To Platform 1 & Platform 3",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "2",
+    "floors": "Street To Platform 1 & Platform 3",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "3",
+    "floors": "Street To Platform 2 & Platform 4",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "4",
+    "floors": "Street To Platform 2 & Platform 4",
+    "at": ""
+   }
+  ],
+  "facilities": [
+   {
+    "name": "First Aid Box",
+    "available": true,
+    "where": "At Station Control Room"
+   },
+   {
+    "name": "CCTV Survilance",
+    "available": true
+   },
+   {
+    "name": "Rest Room",
+    "available": true,
+    "where": "Paid Area SAP & SSI"
+   },
+   {
+    "name": "Drinking Water",
+    "available": true,
+    "where": "Near SCR"
+   },
+   {
+    "name": "Fire Alarm",
+    "available": true
+   },
+   {
+    "name": "Lift / Escalator",
+    "available": true
+   },
+   {
+    "name": "Emergency Exit",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Parking",
+    "available": true
+   },
+   {
+    "name": "Emergency Stop Plunger",
+    "available": true
+   },
+   {
+    "name": "Passenger Information Display System",
+    "available": true
+   },
+   {
+    "name": "Platform Screen Door",
+    "available": false
+   },
+   {
+    "name": "Customer Care Office",
+    "available": true
+   },
+   {
+    "name": "Wheel Chair",
+    "available": true
+   },
+   {
+    "name": "Firemen Entry",
+    "available": false
+   },
+   {
+    "name": "Security Check",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Ticket Counter",
+    "available": true
+   },
+   {
+    "name": "EV Charging Points",
+    "available": false
+   },
+   {
+    "name": "Luggage Ramp",
+    "available": false
+   },
+   {
+    "name": "Feeding Room",
+    "available": false
+   },
+   {
+    "name": "Shops",
+    "available": true
+   },
+   {
+    "name": "ATM",
+    "available": true
+   }
+  ],
+  "lastMile": {
+   "Bicycle Facility": true,
+   "MTC Small Buses": false
+  },
+  "parking": ">  CMRL Parking : -  (180) (1300) (30)",
+  "emergency": {
+   "hospitals": [
+    {
+     "name": "Sri Balaji Hospital",
+     "distance": "0.75 Km"
+    },
+    {
+     "name": "SP Medical Center",
+     "distance": "1.3 Km"
+    }
+   ],
+   "police station": [
+    {
+     "name": "S-1 Police station",
+     "distance": "St.Thomas Mount"
+    }
+   ],
+   "fire station": [
+    {
+     "name": "Guindy Fire Station",
+     "distance": "3.6 Km"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "arumbakkam",
+  "url": "https://chennaimetrorail.org/station-information/arumbakkam/",
+  "name": "Arumbakkam",
+  "code": "SAR",
+  "geo": [
+   13.061999074679951,
+   80.21131235746036
+  ],
+  "entrances": [
+   {
+    "id": "A",
+    "to": [
+     "HDFC Bank",
+     "Dwaraka Doss Goverdhan Doss Vaishnav college",
+     "Annamal Institute Of Hotel Management",
+     "MMDA Colony",
+     "MMDA Bus Stop",
+     "Amirthavalli Hall",
+     "Hotel Green Grande Inn"
+    ],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   },
+   {
+    "id": "B",
+    "to": [
+     "Aishwarya Mahal",
+     "Hotel Radha Regent",
+     "AR Rahman's KM college of Music And Technology",
+     "Hotel Le Club And Banquet",
+     "Chennai Park Inn",
+     "Arumbakkam MMDA Bus Stop Arumbakkam MMDA Bus Stop",
+     "Sowbhakiya Mahal"
+    ],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   },
+   {
+    "id": "C",
+    "to": [
+     "HDFC Bank",
+     "Dwaraka Doss Goverdhan Doss Vaishnav college",
+     "Annamal Institute Of Hotel Management",
+     "MMDA Colony",
+     "MMDA Bus Stop",
+     "Amirthavalli Hall",
+     "Hotel Green Grande Inn"
+    ],
+    "access": [
+     "lift",
+     "parking",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "D",
+    "to": [
+     "SV High School Arumbakkam",
+     "Chennai Park Inn",
+     "Arumbakkam MMDA Bus Stop",
+     "Sowbhakiya Mahal"
+    ],
+    "access": [
+     "lift",
+     "parking",
+     "wheelchair"
+    ]
+   }
+  ],
+  "platforms": [
+   {
+    "no": "1",
+    "towards": "Chennai Airport"
+   },
+   {
+    "no": "2",
+    "towards": "Puratchi Thalaivar Dr.M.G.Ramachandran Central Metro"
+   }
+  ],
+  "lifts": [
+   {
+    "kind": "escalator",
+    "no": "1",
+    "floors": "Street To Unpaid Concourse",
+    "at": "A Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "2",
+    "floors": "Street To Unpaid Concourse",
+    "at": "A Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "3",
+    "floors": "Street To Unpaid Concours",
+    "at": "B Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "4",
+    "floors": "Concourse To Platform 1",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "5",
+    "floors": "Concourse To Platform 1",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "6",
+    "floors": "Concourse To Platform 2",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "1",
+    "floors": "Street To Unpaid Concourse",
+    "at": "C Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "2",
+    "floors": "Street To Unpaid Concourse",
+    "at": "D Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "3",
+    "floors": "Concourse To Platform 1",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "4",
+    "floors": "Concourse To Platform 2",
+    "at": ""
+   }
+  ],
+  "facilities": [
+   {
+    "name": "First Aid Box",
+    "available": true,
+    "where": "Station Control Room"
+   },
+   {
+    "name": "CCTV Survilance",
+    "available": true
+   },
+   {
+    "name": "Rest Room",
+    "available": true,
+    "where": "Platform 1"
+   },
+   {
+    "name": "Drinking Water",
+    "available": true,
+    "where": "Near Lift No 4"
+   },
+   {
+    "name": "Fire Alarm",
+    "available": true
+   },
+   {
+    "name": "Lift / Escalator",
+    "available": true
+   },
+   {
+    "name": "Emergency Exit",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Parking",
+    "available": true,
+    "where": "C Entrance"
+   },
+   {
+    "name": "Emergency Stop Plunger",
+    "available": true
+   },
+   {
+    "name": "Passenger Information Display System",
+    "available": true
+   },
+   {
+    "name": "Firemen Entry",
+    "available": false
+   },
+   {
+    "name": "Security Check",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Ticket Counter",
+    "available": true
+   },
+   {
+    "name": "EV Charging Points",
+    "available": false
+   },
+   {
+    "name": "Luggage Ramp",
+    "available": true
+   },
+   {
+    "name": "Feeding Room",
+    "available": false
+   },
+   {
+    "name": "Shops",
+    "available": false
+   }
+  ],
+  "lastMile": {
+   "Bicycle Facility": true,
+   "MTC Small Buses": false
+  },
+  "parking": ">  CMRL Parking : C Entrance  (110) (280) (50)",
+  "emergency": {
+   "hospitals": [
+    {
+     "name": "SIIMS Hospital",
+     "distance": "1.6 Km"
+    }
+   ],
+   "police station": [
+    {
+     "name": "F5 Police Station",
+     "distance": "3 Km"
+    }
+   ],
+   "fire station": [
+    {
+     "name": "Fire Station",
+     "distance": "Ashok Nagar At 3.5 Km"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "ashok-nagar",
+  "url": "https://chennaimetrorail.org/station-information/ashok-nagar/",
+  "name": "Ashok Nagar",
+  "code": "SAN",
+  "geo": [
+   13.035661671433154,
+   80.21095131964783
+  ],
+  "entrances": [
+   {
+    "id": "A",
+    "to": [],
+    "access": []
+   },
+   {
+    "id": "B1",
+    "to": [],
+    "access": []
+   },
+   {
+    "id": "B2",
+    "to": [],
+    "access": [
+     "parking"
+    ]
+   },
+   {
+    "id": "C",
+    "to": [
+     "ESI Hospital",
+     "Ashok Nagar Bus Stop",
+     "KK Nagar Bus Depot",
+     "BHEL Staff Quarters",
+     "Post Office Ashok Nagar",
+     "KV School",
+     "The Gokulam Park Hotel"
+    ],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   },
+   {
+    "id": "D",
+    "to": [
+     "ESI Hospital",
+     "Ashok Nagar Bus Stop",
+     "KK Nagar Bus Depot",
+     "BHEL Staff Quarters",
+     "Post Office Ashok Nagar",
+     "KV School",
+     "The Gokulam Park Hotel"
+    ],
+    "access": [
+     "lift",
+     "parking",
+     "staircase",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "E",
+    "to": [
+     "ESI Hospital",
+     "Ashok Nagar Bus Stop",
+     "KK Nagar Bus Depot",
+     "BHEL Staff Quarters",
+     "Post Office Ashok Nagar"
+    ],
+    "access": [
+     "lift",
+     "parking",
+     "staircase",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "F",
+    "to": [
+     "Udhayam Theatre"
+    ],
+    "access": [
+     "staircase"
+    ]
+   }
+  ],
+  "platforms": [
+   {
+    "no": "1",
+    "towards": "St.Thomas Mount Metro & Chennai Airport"
+   },
+   {
+    "no": "2",
+    "towards": "Puratchi Thalaivar Dr.M.G.Ramachandran Central Metro"
+   }
+  ],
+  "lifts": [
+   {
+    "kind": "escalator",
+    "no": "3",
+    "floors": "Street To Unpaid Concourse",
+    "at": "C Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "8",
+    "floors": "Paid Concourse To PF 1",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "9",
+    "floors": "Paid Concourse To PF 2",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "01",
+    "floors": "Paid Concourse To PF 1",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "02",
+    "floors": "Paid Concourse To PF 2",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "03",
+    "floors": "Street To Unpaid Concourse",
+    "at": "D Entrance"
+   }
+  ],
+  "facilities": [
+   {
+    "name": "First Aid Box",
+    "available": true,
+    "where": "Station Control Room"
+   },
+   {
+    "name": "CCTV Survilance",
+    "available": true,
+    "where": "-"
+   },
+   {
+    "name": "Rest Room",
+    "available": true,
+    "where": "Unpaid Area Near Tom Counter"
+   },
+   {
+    "name": "Drinking Water",
+    "available": true,
+    "where": "Paid Concourse Near Lift No 1 Towards PF 1"
+   },
+   {
+    "name": "Fire Alarm",
+    "available": true
+   },
+   {
+    "name": "Lift / Escalator",
+    "available": true
+   },
+   {
+    "name": "Emergency Exit",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Parking",
+    "available": true
+   },
+   {
+    "name": "Emergency Stop Plunger",
+    "available": true
+   },
+   {
+    "name": "Passenger Information Display System",
+    "available": true
+   },
+   {
+    "name": "Platform Screen Door",
+    "available": false
+   },
+   {
+    "name": "Customer Care Office",
+    "available": true
+   },
+   {
+    "name": "Wheel Chair",
+    "available": true
+   },
+   {
+    "name": "Firemen Entry",
+    "available": true,
+    "where": "C Entrance"
+   },
+   {
+    "name": "Security Check",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Ticket Counter",
+    "available": true
+   },
+   {
+    "name": "EV Charging Points",
+    "available": false
+   },
+   {
+    "name": "Luggage Ramp",
+    "available": true
+   },
+   {
+    "name": "Shops",
+    "available": true
+   }
+  ],
+  "lastMile": {
+   "Bicycle Facility": true,
+   "MTC Small buses": false
+  },
+  "parking": ">  CMRL Parking : D Entrance  (50) (600) (30)",
+  "emergency": {
+   "hospitals": [
+    {
+     "name": "Pallava Hospital",
+     "distance": "1.5 Km"
+    }
+   ],
+   "police station": [
+    {
+     "name": "R3 Police station",
+     "distance": "1.3 Km"
+    }
+   ],
+   "fire station": [
+    {
+     "name": "C Entrance Towards Bus Stop",
+     "distance": "100 Mtr"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "chennai-international-airport",
+  "url": "https://chennaimetrorail.org/station-information/chennai-international-airport/",
+  "name": "Chennai International Airport",
+  "code": "SAP",
+  "geo": [
+   12.9808255,
+   80.1642095
+  ],
+  "entrances": [
+   {
+    "id": "A",
+    "to": [
+     "Aero Hub Mall (PVR Cinemas)",
+     "Bus Stop - Towards Tambaram/Koyambedu/Chennai Central",
+     "Aero Hub (Food Court & Car Parking)",
+     "GST Road",
+     "Tirusulam Railway Station"
+    ],
+    "access": [
+     "escalator",
+     "lift",
+     "parking",
+     "staircase",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "B",
+    "to": [
+     "Chennai International/Domestic Airport Terminals",
+     "Apollo Pharmacy",
+     "Aero Hub Mall (PVR Cinemas)",
+     "AAI Staff Canteen",
+     "Aero Hub (Food Court & Car Parking)"
+    ],
+    "access": [
+     "escalator",
+     "lift",
+     "staircase",
+     "wheelchair"
+    ]
+   }
+  ],
+  "platforms": [
+   {
+    "no": "1",
+    "towards": "Wimco Nagar Depot Metro"
+   },
+   {
+    "no": "2",
+    "towards": "Puratchi Thalaivar Dr.M.G.Ramachandran Central Metro"
+   }
+  ],
+  "lifts": [
+   {
+    "kind": "escalator",
+    "no": "1",
+    "floors": "Street To Concourse Unpaid",
+    "at": "A Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "2",
+    "floors": "Concourse To Street",
+    "at": "A Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "3",
+    "floors": "Concourse To Platform - 01",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "4",
+    "floors": "Platform - 01 To Concourse",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "5",
+    "floors": "Concourse To Platform - 02",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "6",
+    "floors": "Platform - 02 To Concourse",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "9",
+    "floors": "Intermediate To Concourse",
+    "at": "B Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "10",
+    "floors": "Concourse To Intermediate",
+    "at": "B Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "03",
+    "floors": "Concourse To Platform - 01",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "04",
+    "floors": "Concourse To Platform - 02",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "05",
+    "floors": "Parking, Street To Unpaid Concourse",
+    "at": "A Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "06",
+    "floors": "Parking To Unpaid Concourse",
+    "at": "Near EFO 2"
+   },
+   {
+    "kind": "lift",
+    "no": "07",
+    "floors": "Street, Intermediate To Unpaid Concourse",
+    "at": "B Entrance"
+   }
+  ],
+  "facilities": [
+   {
+    "name": "First Aid Box",
+    "available": true,
+    "where": "At Station Control Room"
+   },
+   {
+    "name": "CCTV Survilance",
+    "available": true
+   },
+   {
+    "name": "Rest Room",
+    "available": true,
+    "where": "Concourse Paid Area"
+   },
+   {
+    "name": "Drinking Water",
+    "available": true,
+    "where": "Near SCR"
+   },
+   {
+    "name": "Fire Alarm",
+    "available": true
+   },
+   {
+    "name": "Lift / Escalator",
+    "available": true
+   },
+   {
+    "name": "Emergency Exit",
+    "available": true
+   },
+   {
+    "name": "Differently Abled parking",
+    "available": true
+   },
+   {
+    "name": "Emergency Stop Plunger",
+    "available": true
+   },
+   {
+    "name": "Passenger Information Display System",
+    "available": true
+   },
+   {
+    "name": "Platform Screen Door",
+    "available": false
+   },
+   {
+    "name": "Customer Care Office",
+    "available": true
+   },
+   {
+    "name": "Wheel Chair",
+    "available": true
+   },
+   {
+    "name": "Firemen Entry",
+    "available": true
+   },
+   {
+    "name": "Security Check",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Ticket Counter",
+    "available": true
+   },
+   {
+    "name": "EV Charging Points",
+    "available": false
+   },
+   {
+    "name": "Luggage Ramp",
+    "available": false
+   },
+   {
+    "name": "Feeding Room",
+    "available": true,
+    "where": "Concourse Paid Area"
+   },
+   {
+    "name": "PD Shops",
+    "available": true,
+    "where": "Food/ Restaurant"
+   }
+  ],
+  "lastMile": {
+   "Bicycle Facility": true,
+   "MTC Small Buses": false
+  },
+  "parking": ">  CMRL Parking : A Entrance  (0) (475) (24)",
+  "emergency": {
+   "hospitals": [
+    {
+     "name": "Sugam Hospitals",
+     "distance": "At 4.5 Km"
+    }
+   ],
+   "police station": [
+    {
+     "name": "S2 - Police Station Chennai Airport",
+     "distance": "At 400 Mtr"
+    }
+   ],
+   "fire station": [
+    {
+     "name": "Sanatorium",
+     "distance": "At 7.3 Km"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "egmore-metro",
+  "url": "https://chennaimetrorail.org/station-information/egmore-metro/",
+  "name": "Egmore Metro",
+  "code": "SEG",
+  "geo": [
+   13.0790573,
+   80.2611065
+  ],
+  "entrances": [
+   {
+    "id": "A1",
+    "to": [
+     "Egmore Railway station"
+    ],
+    "access": [
+     "escalator",
+     "parking",
+     "staircase"
+    ]
+   },
+   {
+    "id": "A2",
+    "to": [],
+    "access": []
+   },
+   {
+    "id": "A3",
+    "to": [
+     "Egmore Railway station",
+     "Office Of The Commissioner Of Archives And Historical Research",
+     "Egmore Childrens Hospital",
+     "Egmore F2 Police Station"
+    ],
+    "access": [
+     "escalator",
+     "lift",
+     "staircase",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "B1",
+    "to": [],
+    "access": [
+     "lift",
+     "parking",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "B2",
+    "to": [
+     "Dina Thanthi",
+     "Periyar Book House",
+     "YWCA International Guest House",
+     "HDFC Bank",
+     "Office Of Commissioner of Police",
+     "Lakshmi Sundaravadanan Hospital"
+    ],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   },
+   {
+    "id": "B3",
+    "to": [],
+    "access": []
+   }
+  ],
+  "platforms": [
+   {
+    "no": "1",
+    "towards": "St.thomas Mount Metro Station"
+   },
+   {
+    "no": "2",
+    "towards": "Puratchi Thalaivar Dr. M.G.Ramachandran Central Metro"
+   }
+  ],
+  "lifts": [
+   {
+    "kind": "escalator",
+    "no": "1",
+    "floors": "Street To Unpaid Concourse",
+    "at": "A3 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "3",
+    "floors": "Street To Unpaid Concourse",
+    "at": "A1 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "4",
+    "floors": "Street To Unpaid Concourse",
+    "at": "B2 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "5",
+    "floors": "Street To Unpaid Concourse",
+    "at": "B2 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "8",
+    "floors": "Concourse To Platform",
+    "at": "EFO 01"
+   },
+   {
+    "kind": "escalator",
+    "no": "9",
+    "floors": "Concourse To Platform",
+    "at": "EFO 02"
+   },
+   {
+    "kind": "escalator",
+    "no": "10",
+    "floors": "Street To Unpaid Concourse",
+    "at": "A1 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "01",
+    "floors": "Concourse To Street",
+    "at": "A2 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "03",
+    "floors": "Concourse To Street",
+    "at": "B1 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "05",
+    "floors": "Concourse To Platform",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "06",
+    "floors": "Concourse To Platform",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "08",
+    "floors": "Street To FOB",
+    "at": "A3 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "09",
+    "floors": "Street To FOB",
+    "at": "A3 Entrance"
+   }
+  ],
+  "facilities": [
+   {
+    "name": "First Aid Box",
+    "available": true,
+    "where": "Station Control Room"
+   },
+   {
+    "name": "CCTV Survilance",
+    "available": true
+   },
+   {
+    "name": "Rest Room",
+    "available": true,
+    "where": "Concourse Paid Area"
+   },
+   {
+    "name": "Drinking Water",
+    "available": true,
+    "where": "Near Frisking, Paid Area"
+   },
+   {
+    "name": "Fire Alarm",
+    "available": true
+   },
+   {
+    "name": "Lift / Escalator",
+    "available": true
+   },
+   {
+    "name": "Emergency Exit",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Parking",
+    "available": true,
+    "where": "A1 Entrance"
+   },
+   {
+    "name": "Emergency Stop Plunger",
+    "available": true
+   },
+   {
+    "name": "Passenger Information Display System",
+    "available": true
+   },
+   {
+    "name": "Platform Screen Door",
+    "available": true
+   },
+   {
+    "name": "Customer Care Office",
+    "available": true
+   },
+   {
+    "name": "Wheel Chair",
+    "available": true
+   },
+   {
+    "name": "Firemen Entry",
+    "available": true
+   },
+   {
+    "name": "Security Check",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Ticket Counter",
+    "available": true
+   },
+   {
+    "name": "EV Charging Points",
+    "available": true
+   },
+   {
+    "name": "Luggage Ramp",
+    "available": false
+   },
+   {
+    "name": "Feeding Room",
+    "available": true
+   },
+   {
+    "name": "Shops",
+    "available": true
+   }
+  ],
+  "lastMile": {
+   "Bicycle Facility": false,
+   "MTC Small Buses": false
+  },
+  "parking": ">  CMRL Parking : A1 Entrance  (100) (500) (10)",
+  "emergency": {
+   "hospitals": [
+    {
+     "name": "Government Hospital For Women & Children",
+     "distance": "1.8 Km"
+    },
+    {
+     "name": "Lakshmi Sundaravadanan Hospital",
+     "distance": "1 Km"
+    },
+    {
+     "name": "K.J.Hospital",
+     "distance": "1.4 Km"
+    }
+   ],
+   "police station": [
+    {
+     "name": "F2 Police Station",
+     "distance": "1.5 KM"
+    }
+   ],
+   "fire station": [
+    {
+     "name": "Kilpauk Fire Station",
+     "distance": "2.5 KM"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "ekkattuthangal",
+  "url": "https://chennaimetrorail.org/station-information/ekkattuthangal/",
+  "name": "Ekkattuthangal",
+  "code": "SSI",
+  "geo": [
+   13.016606965423183,
+   80.20494300304732
+  ],
+  "entrances": [
+   {
+    "id": "A1",
+    "to": [
+     "BNR",
+     "SIDCO Industrial Estate"
+    ],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   },
+   {
+    "id": "A2",
+    "to": [],
+    "access": [
+     "lift",
+     "parking",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "B1",
+    "to": [
+     "Bus Stop Towards Koyambedu",
+     "Hilton Hotel",
+     "Olympia Tech Park"
+    ],
+    "access": [
+     "lift",
+     "staircase",
+     "wheelchair"
+    ]
+   }
+  ],
+  "platforms": [
+   {
+    "no": "1",
+    "towards": "Chennai Airport"
+   },
+   {
+    "no": "2",
+    "towards": "Puratchi Thalaivar Dr.M.G.Ramachandran Central Metro"
+   }
+  ],
+  "lifts": [
+   {
+    "kind": "escalator",
+    "no": "1",
+    "floors": "Street To Unpaid Concourse",
+    "at": "A1 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "2",
+    "floors": "Concourse To Platform 2",
+    "at": "EFO 02"
+   },
+   {
+    "kind": "escalator",
+    "no": "3",
+    "floors": "Concourse To Platform 1",
+    "at": "EFO 01"
+   },
+   {
+    "kind": "lift",
+    "no": "01",
+    "floors": "Concourse To Street",
+    "at": "A2 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "02",
+    "floors": "Concourse To Platform",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "03",
+    "floors": "Concourse To Platform",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "04",
+    "floors": "Concourse To Street",
+    "at": "B1 Entrance"
+   }
+  ],
+  "facilities": [
+   {
+    "name": "First Aid Box",
+    "available": true,
+    "where": "Station Control Room"
+   },
+   {
+    "name": "CCTV Survilance",
+    "available": true,
+    "where": "-"
+   },
+   {
+    "name": "Rest Room",
+    "available": true,
+    "where": "Platform 2"
+   },
+   {
+    "name": "Fire Alarm",
+    "available": true
+   },
+   {
+    "name": "Lift / Escalator",
+    "available": true
+   },
+   {
+    "name": "Emergency Exit",
+    "available": true
+   },
+   {
+    "name": "Differently Abled parking",
+    "available": true,
+    "where": "A2 Entrance"
+   },
+   {
+    "name": "Emergency Stop Plunger",
+    "available": true
+   },
+   {
+    "name": "Passenger Information Display System",
+    "available": true
+   },
+   {
+    "name": "Platform Screen Door",
+    "available": false
+   },
+   {
+    "name": "Customer Care Office",
+    "available": true
+   },
+   {
+    "name": "Wheel Chair",
+    "available": true
+   },
+   {
+    "name": "Firemen Entry",
+    "available": true
+   },
+   {
+    "name": "Security Check",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Ticket Counter",
+    "available": true
+   },
+   {
+    "name": "EV Charging Points",
+    "available": false
+   },
+   {
+    "name": "Luggage Ramp",
+    "available": false
+   },
+   {
+    "name": "Feeding Room",
+    "available": false
+   },
+   {
+    "name": "PD Shops",
+    "available": false
+   }
+  ],
+  "lastMile": {
+   "Bicycle Facility": false,
+   "MTC Small Buses": false
+  },
+  "parking": ">  CMRL Parking : A1 Entrance  (0) (40) (5)",
+  "emergency": {
+   "hospitals": [
+    {
+     "name": "Sri Balaji Hospital",
+     "distance": "1 Km"
+    }
+   ],
+   "police station": [
+    {
+     "name": "J3 Police Station",
+     "distance": "1.5 Km"
+    }
+   ],
+   "fire station": [
+    {
+     "name": "B1 Entrance Towards Ashok Nagar",
+     "distance": "3 Km"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "government-estate",
+  "url": "https://chennaimetrorail.org/station-information/government-estate/",
+  "name": "Government Estate",
+  "code": "SGE",
+  "geo": [
+   13.069563012725673,
+   80.27028177373363
+  ],
+  "entrances": [
+   {
+    "id": "A1",
+    "to": [
+     "Omandurar Multi Speciality Hospital And Busstop",
+     "Rajaji Hall And MLA Hostel",
+     "Nappier Bridge And Doordarshan",
+     "Island Ground & Army Headquarters Dakshin Bharath"
+    ],
+    "access": [
+     "lift"
+    ]
+   },
+   {
+    "id": "A2",
+    "to": [
+     "Omandurar Multi Speciality Hospital And Busstop",
+     "Rajaji Hall And MLA Hostel",
+     "Napier Bridge And Doordarshan",
+     "Island Ground & Army Headquarters Dakshin Bharath"
+    ],
+    "access": [
+     "staircase"
+    ]
+   },
+   {
+    "id": "A3",
+    "to": [
+     "Chindadaripet Railway Station And Simpson Busstop",
+     "Ritchi Street And Hindu Office",
+     "Por & Sons - MTC & SETC Head Quarters",
+     "May Day Park ,mount Road"
+    ],
+    "access": [
+     "escalator",
+     "lift",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "A4",
+    "to": [],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   },
+   {
+    "id": "B1",
+    "to": [
+     "Walajah Road & Subway, Marina Beach,",
+     "MA Chidambaram Cricket Stadium,tamilnadu Tourism",
+     "Omandurar Medical College Hospital, Kasthuribai Govt Medical College Hospital",
+     "Kalaivanar Arangam, Madaras University, Ezhilagam"
+    ],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   },
+   {
+    "id": "B2",
+    "to": [
+     "Richie Street",
+     "Khadi Craft",
+     "Omandurar Medical College Hospital, Kasthuribai Govt Medical College Hospital",
+     "Kalaivanar Arangam, Madaras University, Ezhilagam"
+    ],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   }
+  ],
+  "platforms": [
+   {
+    "no": "1",
+    "towards": "Chennai Airport"
+   },
+   {
+    "no": "2",
+    "towards": "Wimco Nagar Depot Metro"
+   }
+  ],
+  "lifts": [
+   {
+    "kind": "escalator",
+    "no": "2",
+    "floors": "Concourse to Street",
+    "at": "B1 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "4",
+    "floors": "Concourse to Street",
+    "at": "B2 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "6",
+    "floors": "Concourse to Street",
+    "at": "A4 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "7",
+    "floors": "Platform To Concourse",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "10",
+    "floors": "Platform To Concourse",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "1",
+    "floors": "Concourse to Street",
+    "at": "A1 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "2",
+    "floors": "Concourse to Street",
+    "at": "A3 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "3",
+    "floors": "Concourse to Platform",
+    "at": ""
+   }
+  ],
+  "facilities": [
+   {
+    "name": "First Aid Box",
+    "available": true,
+    "where": "At Station Control Room"
+   },
+   {
+    "name": "CCTV Survilance",
+    "available": true
+   },
+   {
+    "name": "Rest Room",
+    "available": true,
+    "where": "Opp to B1 Entrance Frisking"
+   },
+   {
+    "name": "Drinking Water",
+    "available": true,
+    "where": "Near SCR"
+   },
+   {
+    "name": "Fire Alarm",
+    "available": true
+   },
+   {
+    "name": "Lift / Escalator",
+    "available": true
+   },
+   {
+    "name": "Emergency Exit",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Parking",
+    "available": true,
+    "where": "P1 and P2 Parking"
+   },
+   {
+    "name": "Emergency Stop Plunger",
+    "available": true
+   },
+   {
+    "name": "Passenger Information Display System",
+    "available": true
+   },
+   {
+    "name": "Platform Screen Door",
+    "available": true
+   },
+   {
+    "name": "Customer Care Office",
+    "available": true
+   },
+   {
+    "name": "Wheel Chair",
+    "available": true
+   },
+   {
+    "name": "Firemen Entry",
+    "available": true
+   },
+   {
+    "name": "Security Check",
+    "available": true
+   },
+   {
+    "name": "Differently abled Ticket Counter",
+    "available": true
+   },
+   {
+    "name": "EV Charging Points",
+    "available": false
+   },
+   {
+    "name": "Luggage Ramp",
+    "available": false
+   },
+   {
+    "name": "Feeding Room",
+    "available": false
+   },
+   {
+    "name": "PD Shops",
+    "available": true,
+    "where": "Food/ Restaurant"
+   }
+  ],
+  "lastMile": {
+   "Bicycle Facility": false,
+   "MTC Small Buses": false
+  },
+  "parking": ">  CMRL Parking : A3 & B1 Entrance  (60) (260) (10)",
+  "emergency": {
+   "hospitals": [
+    {
+     "name": "Omandurar Multispecaility Hospital",
+     "distance": "500 Mtr"
+    }
+   ],
+   "police station": [
+    {
+     "name": "D1 Police Station,Triplicane",
+     "distance": "1 Km"
+    },
+    {
+     "name": "F1 Police station,Chindadripet",
+     "distance": "1.5 Km"
+    }
+   ],
+   "fire station": [
+    {
+     "name": "Triplicane Fire Station",
+     "distance": "1 Km"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "guindy",
+  "url": "https://chennaimetrorail.org/station-information/guindy/",
+  "name": "Guindy",
+  "code": "SGU",
+  "geo": [
+   13.009371255723211,
+   80.19463584060242
+  ],
+  "entrances": [
+   {
+    "id": "A1",
+    "to": [
+     "Guindy Railway Station",
+     "Guindy Industrial Estate Bus Stand",
+     "Guindy Race Course Bus Stop",
+     "Hotel Hablis",
+     "Guindy Industrial Estate",
+     "Race Course Ground",
+     "Phoenix Mall",
+     "Guindy National Park",
+     "Anna University",
+     "Gandhi Mandapam",
+     "Snake Park"
+    ],
+    "access": [
+     "escalator",
+     "lift",
+     "parking",
+     "staircase",
+     "wheelchair"
+    ]
+   }
+  ],
+  "platforms": [
+   {
+    "no": "1",
+    "towards": "Chennai Airport"
+   },
+   {
+    "no": "2",
+    "towards": "Wimco Nagar Depot Metro"
+   }
+  ],
+  "lifts": [
+   {
+    "kind": "escalator",
+    "no": "1",
+    "floors": "Street To Unpaid Concourse",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "5",
+    "floors": "Paid Concourse To Mechanical",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "7",
+    "floors": "Mechanical To Platform 1",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "8",
+    "floors": "Mechanical To Platform 2",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "2",
+    "floors": "Street To Unpaid Concourse",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "3",
+    "floors": "Concourse To Platform 1",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "4",
+    "floors": "Concourse To Platform 2",
+    "at": ""
+   }
+  ],
+  "facilities": [
+   {
+    "name": "First Aid Box",
+    "available": true,
+    "where": "At Station Control Room"
+   },
+   {
+    "name": "CCTV Survilance",
+    "available": true
+   },
+   {
+    "name": "Rest Room",
+    "available": true,
+    "where": "Paid Concourse"
+   },
+   {
+    "name": "Drinking Water",
+    "available": true,
+    "where": "Near SCR"
+   },
+   {
+    "name": "Fire Alarm",
+    "available": true
+   },
+   {
+    "name": "Lift / Escalator",
+    "available": true
+   },
+   {
+    "name": "Emergency Exit",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Parking",
+    "available": true
+   },
+   {
+    "name": "Emergency Stop Plunger",
+    "available": true
+   },
+   {
+    "name": "Passenger Information Display System",
+    "available": true
+   },
+   {
+    "name": "Platform Screen Door",
+    "available": false
+   },
+   {
+    "name": "Customer Care Office",
+    "available": true
+   },
+   {
+    "name": "Wheel Chair",
+    "available": true
+   },
+   {
+    "name": "Firemen Entry",
+    "available": true
+   },
+   {
+    "name": "Security Check",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Ticket Counter",
+    "available": true
+   },
+   {
+    "name": "EV Charging Points",
+    "available": true
+   },
+   {
+    "name": "Luggage Ramp",
+    "available": false
+   },
+   {
+    "name": "Feeding Room",
+    "available": true
+   },
+   {
+    "name": "PD Shops",
+    "available": true,
+    "where": "Food / Restaurant"
+   }
+  ],
+  "lastMile": {
+   "Bicycle Facility": true,
+   "MTC Small Buses": false
+  },
+  "parking": ">  CMRL Parking : Main Entrance  (45) (600) (10)",
+  "emergency": {
+   "hospitals": [
+    {
+     "name": "Sri Balaji Hospital",
+     "distance": "At 750 Mtr"
+    },
+    {
+     "name": "Kalaignar Centenary Super Speciality Hospital (KCSSH)",
+     "distance": "At 2 Km"
+    }
+   ],
+   "police station": [
+    {
+     "name": "J3 Police Station",
+     "distance": "At 250 Mtr"
+    }
+   ],
+   "fire station": [
+    {
+     "name": "Fire Station",
+     "distance": "SIDCO Industrial Estate At 1 Km"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "highcourt",
+  "url": "https://chennaimetrorail.org/station-information/highcourt/",
+  "name": "Highcourt",
+  "code": "SHC",
+  "geo": [
+   13.087896312320611,
+   80.28290802373395
+  ],
+  "entrances": [
+   {
+    "id": "A1",
+    "to": [
+     "Bar Council",
+     "High Court",
+     "Parrys Corner",
+     "Beach Station"
+    ],
+    "access": [
+     "escalator",
+     "lift",
+     "parking",
+     "staircase",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "A2",
+    "to": [
+     "Broadway Bus Stand",
+     "Sowcarpet"
+    ],
+    "access": [
+     "escalator",
+     "lift",
+     "staircase",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "A3",
+    "to": [
+     "Parrys Corner",
+     "Sowcarpet"
+    ],
+    "access": [
+     "staircase"
+    ]
+   },
+   {
+    "id": "A4",
+    "to": [
+     "Beach Station"
+    ],
+    "access": [
+     "lift",
+     "staircase",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "B1",
+    "to": [
+     "Fort Railway Station"
+    ],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   },
+   {
+    "id": "B2",
+    "to": [
+     "IOB bank",
+     "LIC"
+    ],
+    "access": [
+     "lift",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "B3",
+    "to": [
+     "Raja Annamalai Mandram"
+    ],
+    "access": [
+     "staircase"
+    ]
+   }
+  ],
+  "platforms": [
+   {
+    "no": "1",
+    "towards": "Chennai Airport"
+   },
+   {
+    "no": "2",
+    "towards": "Wimco Nagar Depot Metro"
+   }
+  ],
+  "lifts": [
+   {
+    "kind": "escalator",
+    "no": "1",
+    "floors": "Street to Unpaid Concourse",
+    "at": "B1 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "3",
+    "floors": "Street to Unpaid Concourse",
+    "at": "A1 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "5",
+    "floors": "Street to Unpaid Concourse",
+    "at": "A2 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "6",
+    "floors": "Concourse to Platform",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "9",
+    "floors": "Concourse to Platform",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "1",
+    "floors": "Concourse to Street",
+    "at": "A1 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "2",
+    "floors": "Concourse to Street",
+    "at": "A4 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "3",
+    "floors": "Concourse to Street",
+    "at": "A2 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "4",
+    "floors": "Concourse to Street",
+    "at": "B2 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "5",
+    "floors": "Concourse to Platform",
+    "at": ""
+   }
+  ],
+  "facilities": [
+   {
+    "name": "First Aid Box",
+    "available": true,
+    "where": "Station Control Room"
+   },
+   {
+    "name": "CCTV Survilance",
+    "available": true
+   },
+   {
+    "name": "Rest Room",
+    "available": true,
+    "where": "Near A1"
+   },
+   {
+    "name": "Drinking Water",
+    "available": true
+   },
+   {
+    "name": "Fire Alarm",
+    "available": true
+   },
+   {
+    "name": "Lift / Escalator",
+    "available": true
+   },
+   {
+    "name": "Emergency Exit",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Parking",
+    "available": true
+   },
+   {
+    "name": "Emergency Stop Plunger",
+    "available": true
+   },
+   {
+    "name": "Passenger Information Display System",
+    "available": true
+   },
+   {
+    "name": "Platform Screen Door",
+    "available": true
+   },
+   {
+    "name": "Customer Care Office",
+    "available": true
+   },
+   {
+    "name": "Wheel Chair",
+    "available": true
+   },
+   {
+    "name": "Firemen Entry",
+    "available": true
+   },
+   {
+    "name": "Security Check",
+    "available": true
+   },
+   {
+    "name": "Differently abled Ticket Counter",
+    "available": true
+   },
+   {
+    "name": "EV Charging Points",
+    "available": true
+   },
+   {
+    "name": "Luggage Ramp",
+    "available": false
+   },
+   {
+    "name": "Feeding Room",
+    "available": false
+   },
+   {
+    "name": "PD Shops",
+    "available": true,
+    "where": "Concourse (unpaid area)"
+   }
+  ],
+  "lastMile": {
+   "Bicycle Facility": false,
+   "MTC Small buses": false
+  },
+  "parking": ">  CMRL Parking : A1 Entrance  (0) (50) (10)",
+  "emergency": {
+   "hospitals": [
+    {
+     "name": "Chennai National Hospital",
+     "distance": "2 Km"
+    }
+   ],
+   "police station": [
+    {
+     "name": "Esplanade police Station",
+     "distance": "50 Mtr"
+    }
+   ],
+   "fire station": [
+    {
+     "name": "Esplanade Fire and Rescue Station",
+     "distance": "100 Mtr"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "kaladipet-metro",
+  "url": "https://chennaimetrorail.org/station-information/kaladipet-metro/",
+  "name": "Kaladipet Metro",
+  "code": "SKP",
+  "geo": [
+   13.151050510919191,
+   80.2968370747963
+  ],
+  "entrances": [
+   {
+    "id": "E1",
+    "to": [
+     "Kaladipet market",
+     "Revoor Padmanabha Chetty School",
+     "Bus Stop Towards Theradi",
+     "Suman Hospital",
+     "Varadharaja Perumal Temple"
+    ],
+    "access": [
+     "escalator",
+     "lift",
+     "staircase",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "E2",
+    "to": [
+     "Rohit Hospital",
+     "Bus Stop Towards Tollgate",
+     "Ellai Amman Kovil",
+     "H8 Assistant Commissioner Police"
+    ],
+    "access": [
+     "escalator",
+     "lift",
+     "parking",
+     "staircase"
+    ]
+   },
+   {
+    "id": "E3",
+    "to": [
+     "Metro TURF"
+    ],
+    "access": [
+     "lift",
+     "wheelchair"
+    ]
+   }
+  ],
+  "platforms": [
+   {
+    "no": "1",
+    "towards": "Chennai Airport"
+   },
+   {
+    "no": "2",
+    "towards": "Wimco Nagar Depot Metro"
+   }
+  ],
+  "lifts": [
+   {
+    "kind": "escalator",
+    "no": "10",
+    "floors": "Street To Concourse",
+    "at": "E1 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "9",
+    "floors": "Street To Concourse",
+    "at": "E2 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "3",
+    "floors": "Concourse To Platform 2",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "4",
+    "floors": "Concourse To Platform 2",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "5",
+    "floors": "Concourse To Platform 1",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "6",
+    "floors": "Concourse To Platform 1",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "1",
+    "floors": "Concourse To Platform 1",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "2",
+    "floors": "Concourse To Platform 2",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "3",
+    "floors": "Concourse To Street",
+    "at": "E1 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "4",
+    "floors": "Concourse To Street",
+    "at": "E3 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "5",
+    "floors": "Concourse To Street",
+    "at": "E3 Entrance"
+   }
+  ],
+  "facilities": [
+   {
+    "name": "First Aid Box",
+    "available": true
+   },
+   {
+    "name": "CCTV survilance",
+    "available": true
+   },
+   {
+    "name": "Rest Room",
+    "available": true,
+    "where": "Platform 1 & 2"
+   },
+   {
+    "name": "Drinking Water",
+    "available": true
+   },
+   {
+    "name": "Fire Alarm",
+    "available": true
+   },
+   {
+    "name": "Lift / Escalator",
+    "available": true
+   },
+   {
+    "name": "Emergency Exit",
+    "available": true
+   },
+   {
+    "name": "Differently abled parking",
+    "available": true
+   },
+   {
+    "name": "Emergency Stop Plunger",
+    "available": true
+   },
+   {
+    "name": "Passenger Information Display System",
+    "available": true
+   },
+   {
+    "name": "Platform Screen Door",
+    "available": false
+   },
+   {
+    "name": "Customer Care Office",
+    "available": true
+   },
+   {
+    "name": "Wheel Chair",
+    "available": true
+   },
+   {
+    "name": "Firemen Entry",
+    "available": false
+   },
+   {
+    "name": "Security Check",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Ticket Counter",
+    "available": false
+   },
+   {
+    "name": "EV Charging Points",
+    "available": false
+   },
+   {
+    "name": "Luggage Ramp",
+    "available": true
+   },
+   {
+    "name": "Feeding Room",
+    "available": false
+   },
+   {
+    "name": "Shops",
+    "available": false
+   }
+  ],
+  "lastMile": {
+   "Bicycle Facility": false,
+   "MTC Small Buses": false
+  },
+  "parking": ">  CMRL Parking : E2 & E3 Entrance  (00) (240) (25)",
+  "emergency": {
+   "hospitals": [
+    {
+     "name": "Rohit Hospital",
+     "distance": "350 Mtr"
+    },
+    {
+     "name": "Tanishq Nakashatra Hospital",
+     "distance": "600 Mtr"
+    }
+   ],
+   "police station": [
+    {
+     "name": "H8 - Thiruvottriyur Police Station",
+     "distance": "800 Mtr"
+    }
+   ],
+   "fire station": [
+    {
+     "name": "Fire Station",
+     "distance": "1.4 Km"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "kilpauk",
+  "url": "https://chennaimetrorail.org/station-information/kilpauk/",
+  "name": "Kilpauk",
+  "code": "SKM",
+  "geo": [
+   13.077730246760455,
+   80.22469384074951
+  ],
+  "entrances": [
+   {
+    "id": "A1",
+    "to": [
+     "Kilpauk Medical College",
+     "Fire Station",
+     "KKR Hospital",
+     "Bus Stop Towards Chennai Central"
+    ],
+    "access": [
+     "staircase"
+    ]
+   },
+   {
+    "id": "A2",
+    "to": [
+     "Apollo Hospital",
+     "Bus Stop Towards Koyambedu"
+    ],
+    "access": [
+     "escalator",
+     "lift",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "A3",
+    "to": [
+     "Apollo Hospital",
+     "Bus Stop Towards Koyambedu"
+    ],
+    "access": [
+     "staircase"
+    ]
+   },
+   {
+    "id": "B1",
+    "to": [
+     "Kilpauk Hospital",
+     "ECO Park"
+    ],
+    "access": [
+     "staircase"
+    ]
+   },
+   {
+    "id": "B2",
+    "to": [
+     "VS Hospital",
+     "New Hope Hospital",
+     "EGA Theatre",
+     "Indian Overseas Bank"
+    ],
+    "access": [
+     "lift",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "B3",
+    "to": [
+     "VS Hospital",
+     "New Hope Hospital",
+     "EGA Theatre",
+     "Indian Overseas Bank"
+    ],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   }
+  ],
+  "platforms": [
+   {
+    "no": "1",
+    "towards": "Chennai Airport"
+   },
+   {
+    "no": "2",
+    "towards": "Puratchi Thalaivar Dr.M.G.Ramachandran Central Metro"
+   }
+  ],
+  "lifts": [
+   {
+    "kind": "escalator",
+    "no": "1",
+    "floors": "Unpaid Concourse To Street",
+    "at": "A2 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "2",
+    "floors": "Street To Unpaid Concourse",
+    "at": "A2 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "5",
+    "floors": "Unpaid Concourse To Street",
+    "at": "B3 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "7",
+    "floors": "Platform To Concourse",
+    "at": "EFO 02"
+   },
+   {
+    "kind": "escalator",
+    "no": "10",
+    "floors": "Platform To Concourse",
+    "at": "EFO 01"
+   },
+   {
+    "kind": "lift",
+    "no": "1",
+    "floors": "Street To Concourse",
+    "at": "A2 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "2",
+    "floors": "Street To Concourse",
+    "at": "B2 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "3",
+    "floors": "Concourse To Platform",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "4",
+    "floors": "Street To Subway",
+    "at": "B3 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "5",
+    "floors": "Street To Subway",
+    "at": "A3 Entrance"
+   }
+  ],
+  "facilities": [
+   {
+    "name": "First Aid Box",
+    "available": true,
+    "where": "Station Control Room"
+   },
+   {
+    "name": "CCTV Survilance",
+    "available": true
+   },
+   {
+    "name": "Rest Room",
+    "available": true,
+    "where": "A3 Entrance"
+   },
+   {
+    "name": "Drinking Water",
+    "available": true,
+    "where": "Unpaid Area Concourse"
+   },
+   {
+    "name": "Fire Alarm",
+    "available": true
+   },
+   {
+    "name": "Lift / Escalator",
+    "available": true
+   },
+   {
+    "name": "Emergency Exit",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Parking",
+    "available": true,
+    "where": "B3 Entrance"
+   },
+   {
+    "name": "Emergency Stop Plunger",
+    "available": true
+   },
+   {
+    "name": "Passenger Information Display System",
+    "available": true
+   },
+   {
+    "name": "Platform Screen Door",
+    "available": true
+   },
+   {
+    "name": "Customer Care Office",
+    "available": true
+   },
+   {
+    "name": "Wheel Chair",
+    "available": true
+   },
+   {
+    "name": "Firemen Entry",
+    "available": true
+   },
+   {
+    "name": "Security Check",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Ticket Counter",
+    "available": true
+   },
+   {
+    "name": "EV Charging Points",
+    "available": false
+   },
+   {
+    "name": "Luggage Ramp",
+    "available": false
+   },
+   {
+    "name": "Feeding Room",
+    "available": false
+   },
+   {
+    "name": "Shops",
+    "available": true
+   }
+  ],
+  "lastMile": {},
+  "parking": ">  CMRL Parking : B3 Entrance  (0) (65) (5)",
+  "emergency": {
+   "hospitals": [
+    {
+     "name": "Kilpauk Medial College And Hospital",
+     "distance": "10 Mtr"
+    },
+    {
+     "name": "Apollo Speciality Hospital",
+     "distance": "500 Mtr"
+    }
+   ],
+   "police station": [
+    {
+     "name": "G3 Police Station",
+     "distance": "B1 Entrance At 1.9 Km"
+    }
+   ],
+   "fire station": [
+    {
+     "name": "Fire Station",
+     "distance": "A1 Entrance At 30 Mtr"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "koyambedu",
+  "url": "https://chennaimetrorail.org/station-information/koyambedu/",
+  "name": "Koyambedu",
+  "code": "SKO",
+  "geo": [
+   13.073257865971941,
+   80.1929990571153
+  ],
+  "entrances": [
+   {
+    "id": "A",
+    "to": [
+     "Towards Maduravoyal / Poonamalle",
+     "Towards Omni Bus Stand",
+     "Lanson Toyota Showroom"
+    ],
+    "access": [
+     "escalator",
+     "parking",
+     "staircase"
+    ]
+   },
+   {
+    "id": "B",
+    "to": [
+     "Koyambedu Omni Bus Stand",
+     "Koyambedu CMDA Building"
+    ],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   },
+   {
+    "id": "C",
+    "to": [
+     "CMRL Depot / Admin Building",
+     "Koyambedu Market",
+     "TNEB 230kv SS"
+    ],
+    "access": [
+     "staircase"
+    ]
+   },
+   {
+    "id": "D",
+    "to": [
+     "Towards Kurungaleeswarar Temple",
+     "Towards Post Office"
+    ],
+    "access": [
+     "lift",
+     "parking",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "E",
+    "to": [
+     "Rohini Theatre",
+     "VR Mall"
+    ],
+    "access": [
+     "lift",
+     "staircase",
+     "wheelchair"
+    ]
+   }
+  ],
+  "platforms": [
+   {
+    "no": "1",
+    "towards": "Chennai Airport"
+   },
+   {
+    "no": "2",
+    "towards": "Puratchi Thalaivar Dr.M.G.Ramachandran Central Metro"
+   }
+  ],
+  "lifts": [
+   {
+    "kind": "escalator",
+    "no": "1",
+    "floors": "Street To Unpaid Concourse",
+    "at": "A Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "2",
+    "floors": "Street To Unpaid Concourse",
+    "at": "A Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "3",
+    "floors": "Street To Unpaid Concourse",
+    "at": "B Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "4",
+    "floors": "Concourse To Platform 01",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "5",
+    "floors": "Concourse To Platform 01",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "6",
+    "floors": "Concourse To Platform 01",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "01",
+    "floors": "Street To Unpaid Concourse",
+    "at": "A Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "02",
+    "floors": "Paid concourse To Platform 01",
+    "at": "FOB"
+   },
+   {
+    "kind": "lift",
+    "no": "03",
+    "floors": "FOB To Platform 02",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "04",
+    "floors": "Street To Unpaid Concourse",
+    "at": "D Entrance"
+   }
+  ],
+  "facilities": [
+   {
+    "name": "First Aid Box",
+    "available": true,
+    "where": "Station Control Room"
+   },
+   {
+    "name": "CCTV Survilance",
+    "available": true
+   },
+   {
+    "name": "Rest Room",
+    "available": true,
+    "where": "Platform 01"
+   },
+   {
+    "name": "Drinking Water",
+    "available": true,
+    "where": "Opposite To TOM Counter"
+   },
+   {
+    "name": "Fire Alarm",
+    "available": true
+   },
+   {
+    "name": "Lift / Escalator",
+    "available": true
+   },
+   {
+    "name": "Emergency Exit",
+    "available": false
+   },
+   {
+    "name": "Differently Abled Parking",
+    "available": true,
+    "where": "A Entrance"
+   },
+   {
+    "name": "Emergency Stop Plunger",
+    "available": true
+   },
+   {
+    "name": "Passenger Information Display System",
+    "available": true
+   },
+   {
+    "name": "Platform Screen Door",
+    "available": false
+   },
+   {
+    "name": "Customer Care Office",
+    "available": true
+   },
+   {
+    "name": "Wheel Chair",
+    "available": true
+   },
+   {
+    "name": "Firemen Entry",
+    "available": false
+   },
+   {
+    "name": "Security Check",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Ticket Counter",
+    "available": true
+   },
+   {
+    "name": "EV Charging Points",
+    "available": true
+   },
+   {
+    "name": "Luggage Ramp",
+    "available": false
+   },
+   {
+    "name": "Feeding Room",
+    "available": false
+   },
+   {
+    "name": "Shops",
+    "available": true
+   }
+  ],
+  "lastMile": {
+   "Bicycle Facility": true,
+   "MTC Small Buses": false
+  },
+  "parking": ">  CMRL Parking : A Entrance  (400) (1800) (30)",
+  "emergency": {
+   "hospitals": [
+    {
+     "name": "MMM Hospital",
+     "distance": "Mogappair At 3.6 Km"
+    },
+    {
+     "name": "Sundaram Medical Foundation",
+     "distance": "Ambattur At 5.6 Km"
+    }
+   ],
+   "police station": [
+    {
+     "name": "K11 Police station",
+     "distance": "CMBT At 2.4 Km"
+    }
+   ],
+   "fire station": [
+    {
+     "name": "Fire Station",
+     "distance": "Koyambedu At 1.2 Km"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "lic",
+  "url": "https://chennaimetrorail.org/station-information/lic/",
+  "name": "LIC",
+  "code": "SLI",
+  "geo": [
+   13.06454431283645,
+   80.26349997373349
+  ],
+  "entrances": [
+   {
+    "id": "A1",
+    "to": [
+     "Yes Bank",
+     "Royapettah Hospital",
+     "Devi Cineplex"
+    ],
+    "access": [
+     "lift",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "A2",
+    "to": [
+     "Yes Bank",
+     "Royapettah Hospital",
+     "Devi Cineplex"
+    ],
+    "access": [
+     "staircase"
+    ]
+   },
+   {
+    "id": "A3",
+    "to": [
+     "Pass Port Office",
+     "Higginbothams",
+     "Darga Temple",
+     "Poompuhar"
+    ],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   },
+   {
+    "id": "B1",
+    "to": [
+     "SBI Main Branch",
+     "Towards Airport Bus Stop",
+     "LIC Southern zonal office",
+     "Express Avenue Mall"
+    ],
+    "access": [
+     "lift",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "B2",
+    "to": [
+     "SBI Main Branch",
+     "Towards Airport Bus Stop",
+     "LIC Southern zonal office",
+     "Express Avenue Mall"
+    ],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   },
+   {
+    "id": "B3",
+    "to": [
+     "TNEB",
+     "DBS Bank",
+     "Indian Overseas Bank",
+     "Spencer Plaza"
+    ],
+    "access": [
+     "staircase"
+    ]
+   },
+   {
+    "id": "B4",
+    "to": [
+     "TNEB",
+     "DBS Bank",
+     "Indian Overseas Bank",
+     "Spencer Plaza"
+    ],
+    "access": [
+     "lift",
+     "wheelchair"
+    ]
+   }
+  ],
+  "platforms": [
+   {
+    "no": "1",
+    "towards": "Chennai Airport"
+   },
+   {
+    "no": "2",
+    "towards": "Wimco Nagar Depot Metro"
+   }
+  ],
+  "lifts": [
+   {
+    "kind": "escalator",
+    "no": "3",
+    "floors": "Intermediate to Street",
+    "at": "B2 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "4",
+    "floors": "Concourse to Intermediate",
+    "at": "B2 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "7",
+    "floors": "Concourse to Street",
+    "at": "A3 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "8",
+    "floors": "Street to Concourse",
+    "at": "A3 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "9",
+    "floors": "Platform to Concourse",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "12",
+    "floors": "Platform to Concourse",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "1",
+    "floors": "Concourse to Street",
+    "at": "B1 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "2",
+    "floors": "Concourse to Street",
+    "at": "B4 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "3",
+    "floors": "Concourse to Platform",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "4",
+    "floors": "Concourse to Street",
+    "at": "A1 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "5",
+    "floors": "Concourse to street",
+    "at": "A1 Entrance"
+   }
+  ],
+  "facilities": [
+   {
+    "name": "First Aid Box",
+    "available": true,
+    "where": "At Station Control Room"
+   },
+   {
+    "name": "CCTV Survilance",
+    "available": true
+   },
+   {
+    "name": "Rest Room",
+    "available": true
+   },
+   {
+    "name": "Drinking Water",
+    "available": true
+   },
+   {
+    "name": "Fire Alarm",
+    "available": true
+   },
+   {
+    "name": "Lift / Escalator",
+    "available": true
+   },
+   {
+    "name": "Emergency Exit",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Parking",
+    "available": true
+   },
+   {
+    "name": "Emergency Stop Plunger",
+    "available": true
+   },
+   {
+    "name": "Passenger Information Display System",
+    "available": true
+   },
+   {
+    "name": "Platform Screen Door",
+    "available": true
+   },
+   {
+    "name": "Customer Care Office",
+    "available": true
+   },
+   {
+    "name": "Wheel Chair",
+    "available": true
+   },
+   {
+    "name": "Firemen Entry",
+    "available": true
+   },
+   {
+    "name": "Security Check",
+    "available": true
+   },
+   {
+    "name": "Differently abled Ticket Counter",
+    "available": true
+   },
+   {
+    "name": "EV Charging Points",
+    "available": true
+   },
+   {
+    "name": "Luggage Ramp",
+    "available": false
+   },
+   {
+    "name": "Feeding Room",
+    "available": false
+   },
+   {
+    "name": "PD Shops",
+    "available": true,
+    "where": "Food/ Restaurant"
+   }
+  ],
+  "lastMile": {
+   "Bicycle Facility": false,
+   "MTC Small buses": false
+  },
+  "parking": ">  CMRL Parking : B1 , B2 Entrance & A3 Entrance  (18) (80) (15)",
+  "emergency": {
+   "hospitals": [
+    {
+     "name": "TN Government Multi Specality Hospital Towards SGE",
+     "distance": "1 Km"
+    },
+    {
+     "name": "Royapettah Government hospital",
+     "distance": "2 Km"
+    }
+   ],
+   "police station": [
+    {
+     "name": "D3 police station Royapettah",
+     "distance": "1 Km"
+    }
+   ],
+   "fire station": [
+    {
+     "name": "Triplicane fire station",
+     "distance": "1 Km"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "little-mount",
+  "url": "https://chennaimetrorail.org/station-information/little-mount/",
+  "name": "Little Mount",
+  "code": "SLM",
+  "geo": [
+   13.014562787304808,
+   80.22136727507717
+  ],
+  "entrances": [
+   {
+    "id": "A",
+    "to": [
+     "Ramada Plaza",
+     "Ashok Leyland",
+     "Anna University, Guindy"
+    ],
+    "access": [
+     "escalator",
+     "lift",
+     "staircase",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "B",
+    "to": [
+     "Bus Stop",
+     "AG - Church",
+     "Chennai Higher Secondary School",
+     "Rainbow Children's Hospital",
+     "Panagal Maligai",
+     "Tamil Nadu Open University",
+     "Templesteps"
+    ],
+    "access": [
+     "escalator",
+     "lift",
+     "parking",
+     "staircase",
+     "wheelchair"
+    ]
+   }
+  ],
+  "platforms": [
+   {
+    "no": "1",
+    "towards": "Chennai Airport"
+   },
+   {
+    "no": "2",
+    "towards": "Wimco Nagar Depot Metro"
+   }
+  ],
+  "lifts": [
+   {
+    "kind": "escalator",
+    "no": "6",
+    "floors": "Platform 1 To Link Bridge",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "7",
+    "floors": "Link Bridge To Platform 1",
+    "at": "A Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "4",
+    "floors": "Street To Linkbridge",
+    "at": "B Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "01",
+    "floors": "Concourse To Street",
+    "at": "A Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "02",
+    "floors": "Concourse To Street",
+    "at": "B Entrance"
+   }
+  ],
+  "facilities": [
+   {
+    "name": "First Aid Box",
+    "available": true,
+    "where": "At Station Control Room"
+   },
+   {
+    "name": "CCTV survilance",
+    "available": true
+   },
+   {
+    "name": "Rest Room",
+    "available": true,
+    "where": "Both Platform"
+   },
+   {
+    "name": "Drinking Water",
+    "available": true,
+    "where": "Both Platform"
+   },
+   {
+    "name": "Fire Alarm",
+    "available": true
+   },
+   {
+    "name": "Lift / Escalator",
+    "available": true
+   },
+   {
+    "name": "Emergency Exit",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Parking",
+    "available": true,
+    "where": "At B Entrance"
+   },
+   {
+    "name": "Emergency Stop Plunger",
+    "available": true
+   },
+   {
+    "name": "Passenger Information Display System",
+    "available": true
+   },
+   {
+    "name": "Platform Screen Door",
+    "available": true
+   },
+   {
+    "name": "Customer Care Office",
+    "available": true
+   },
+   {
+    "name": "Wheel Chair",
+    "available": true
+   },
+   {
+    "name": "Firemen Entry",
+    "available": true
+   },
+   {
+    "name": "Security Check",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Ticket Counter",
+    "available": true
+   },
+   {
+    "name": "EV Charging Points",
+    "available": true
+   },
+   {
+    "name": "Luggage Ramp",
+    "available": false
+   },
+   {
+    "name": "Feeding Room",
+    "available": false
+   },
+   {
+    "name": "PD Shops",
+    "available": true,
+    "where": "Food / Restaurant"
+   }
+  ],
+  "lastMile": {
+   "Bicycle Facility": true,
+   "MTC Small buses": false
+  },
+  "parking": ">  CMRL Parking : A Entrance  (40) (400) (10)",
+  "emergency": {
+   "hospitals": [
+    {
+     "name": "Government Hospita",
+     "distance": "Saidapet"
+    },
+    {
+     "name": "Wisdom Hospital",
+     "distance": "Behind Panagalmaligai"
+    }
+   ],
+   "police station": [
+    {
+     "name": "J3 Police Station",
+     "distance": "At 1.7 Km"
+    }
+   ],
+   "fire station": [
+    {
+     "name": "Fire Station",
+     "distance": "Guindy"
+    },
+    {
+     "name": "Raj Bhavan Fire Station",
+     "distance": "Airport"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "mannadi",
+  "url": "https://chennaimetrorail.org/station-information/mannadi/",
+  "name": "Mannadi",
+  "code": "SMA",
+  "geo": [
+   13.095684862148422,
+   80.28351647373415
+  ],
+  "entrances": [
+   {
+    "id": "A1",
+    "to": [
+     "Masjid E Muhalla",
+     "Angappa Nayar Food Court",
+     "PV Iyer Street",
+     "Mannadi Street",
+     "Mannadi Post Office",
+     "Sowkarpet",
+     "Commercial Places"
+    ],
+    "access": [
+     "escalator",
+     "parking",
+     "staircase"
+    ]
+   },
+   {
+    "id": "B1",
+    "to": [
+     "CSI English Wesley Church",
+     "Prakasam Road",
+     "Kalikambal Temple",
+     "Thambuchetty Street",
+     "Lingi Cheety Street",
+     "Sembudoss Street",
+     "Kachaleeswarar Temple"
+    ],
+    "access": [
+     "escalator",
+     "lift",
+     "staircase",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "B2",
+    "to": [
+     "Thatha Muthiappan Street",
+     "Kottaval chavadi Police Station",
+     "Sri Kanyaka Parameswari Arts and Science College",
+     "Transport Service"
+    ],
+    "access": [
+     "staircase"
+    ]
+   }
+  ],
+  "platforms": [
+   {
+    "no": "1",
+    "towards": "Chennai Airport"
+   },
+   {
+    "no": "2",
+    "towards": "Wimco Nagar Depot Metro"
+   }
+  ],
+  "lifts": [
+   {
+    "kind": "escalator",
+    "no": "2",
+    "floors": "Street to Unpaid Concourse",
+    "at": "B1 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "3",
+    "floors": "Street to Unpaid Concourse",
+    "at": "A1 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "4",
+    "floors": "Concourse To Platform",
+    "at": "EFO 02"
+   },
+   {
+    "kind": "escalator",
+    "no": "7",
+    "floors": "Concourse To Platform",
+    "at": "EFO 01"
+   },
+   {
+    "kind": "lift",
+    "no": "1",
+    "floors": "Concourse To Street",
+    "at": "B1 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "2",
+    "floors": "Street to Unpaid Concourse",
+    "at": "A1 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "3",
+    "floors": "Concourse To Platform",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "4",
+    "floors": "Concourse To Platform",
+    "at": ""
+   }
+  ],
+  "facilities": [
+   {
+    "name": "First Aid Box",
+    "available": true,
+    "where": "Station Control Room"
+   },
+   {
+    "name": "CCTV Survilance",
+    "available": true
+   },
+   {
+    "name": "Rest Room",
+    "available": true
+   },
+   {
+    "name": "Drinking Water",
+    "available": true
+   },
+   {
+    "name": "Fire Alarm",
+    "available": true
+   },
+   {
+    "name": "Lift / Escalator",
+    "available": true
+   },
+   {
+    "name": "Emergency Exit",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Parking",
+    "available": true
+   },
+   {
+    "name": "Emergency Stop Plunger",
+    "available": true
+   },
+   {
+    "name": "Passenger Information Display System",
+    "available": true
+   },
+   {
+    "name": "Platform Screen Door",
+    "available": true
+   },
+   {
+    "name": "Customer Care Office",
+    "available": true
+   },
+   {
+    "name": "Wheel Chair",
+    "available": true
+   },
+   {
+    "name": "Firemen Entry",
+    "available": true
+   },
+   {
+    "name": "Security Check",
+    "available": true
+   },
+   {
+    "name": "Differently abled Ticket Counter",
+    "available": true
+   },
+   {
+    "name": "EV Charging Points",
+    "available": true
+   },
+   {
+    "name": "Luggage Ramp",
+    "available": false
+   },
+   {
+    "name": "Feeding Room",
+    "available": false
+   },
+   {
+    "name": "PD Shops",
+    "available": true,
+    "where": "Food/ Restaurant"
+   }
+  ],
+  "lastMile": {
+   "Bicycle Facility": false,
+   "MTC Small buses": false
+  },
+  "parking": ">  CMRL Parking : B1 Entrance  (270) (135) (10)",
+  "emergency": {
+   "hospitals": [
+    {
+     "name": "Chennai National Hospital",
+     "distance": "1 km"
+    },
+    {
+     "name": "Stanley Hospital and Medical college",
+     "distance": "1.5 Km"
+    }
+   ],
+   "police station": [
+    {
+     "name": "B2 Esplanade police Station",
+     "distance": "1 Km"
+    }
+   ],
+   "fire station": [
+    {
+     "name": "Fire Station",
+     "distance": "1 Km"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "meenambakkam",
+  "url": "https://chennaimetrorail.org/station-information/meenambakkam/",
+  "name": "Meenambakkam",
+  "code": "SME",
+  "geo": [
+   12.98784601318242,
+   80.1754832739529
+  ],
+  "entrances": [
+   {
+    "id": "A1",
+    "to": [
+     "Suburban Railway Station"
+    ],
+    "access": [
+     "parking",
+     "staircase"
+    ]
+   },
+   {
+    "id": "A2",
+    "to": [
+     "Suburban Railway Station",
+     "A.M Jain College",
+     "Bus Stop Towards Airport"
+    ],
+    "access": [
+     "lift",
+     "parking",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "B1",
+    "to": [
+     "Post Office",
+     "International Air Cargo"
+    ],
+    "access": [
+     "staircase"
+    ]
+   },
+   {
+    "id": "B2",
+    "to": [
+     "Bus Stop Towards Nanganallur",
+     "Post Office"
+    ],
+    "access": [
+     "lift",
+     "parking",
+     "wheelchair"
+    ]
+   }
+  ],
+  "platforms": [
+   {
+    "no": "1",
+    "towards": "Chennai Airport"
+   },
+   {
+    "no": "2",
+    "towards": "Wimco Nagar Depot Metro &  Puratchi Thalaivar Dr.M.G.Ramachandran Central Metro"
+   }
+  ],
+  "lifts": [
+   {
+    "kind": "lift",
+    "no": "1",
+    "floors": "Street To Unpaid Concourse",
+    "at": "A2 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "2",
+    "floors": "Street To Unpaid Concourse",
+    "at": "B2 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "3",
+    "floors": "Concourse To Platform 1",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "4",
+    "floors": "Concourse To Platform 2",
+    "at": ""
+   }
+  ],
+  "facilities": [
+   {
+    "name": "First Aid Box",
+    "available": true,
+    "where": "At Station Control Room"
+   },
+   {
+    "name": "CCTV Survilance",
+    "available": true
+   },
+   {
+    "name": "Rest Room",
+    "available": true,
+    "where": "Platform 1 & Platform 2"
+   },
+   {
+    "name": "Drinking Water",
+    "available": true,
+    "where": "Near EFO 1"
+   },
+   {
+    "name": "Fire Alarm",
+    "available": true
+   },
+   {
+    "name": "Lift / Escalator",
+    "available": true,
+    "where": "Lift Only"
+   },
+   {
+    "name": "Emergency Exit",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Parking",
+    "available": true,
+    "where": "At A2 & B2 Entrances"
+   },
+   {
+    "name": "Emergency Stop Plunger",
+    "available": true
+   },
+   {
+    "name": "Passenger Information Display System",
+    "available": true
+   },
+   {
+    "name": "Platform Screen Door",
+    "available": false
+   },
+   {
+    "name": "Customer Care Office",
+    "available": true
+   },
+   {
+    "name": "Wheel Chair",
+    "available": true
+   },
+   {
+    "name": "Firemen Entry",
+    "available": false
+   },
+   {
+    "name": "Security Check",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Ticket Counter",
+    "available": true
+   },
+   {
+    "name": "EV Charging Points",
+    "available": false
+   },
+   {
+    "name": "Luggage Ramp",
+    "available": false
+   },
+   {
+    "name": "Feeding Room",
+    "available": false
+   },
+   {
+    "name": "PD Shops",
+    "available": false,
+    "where": "Food / Restaurant"
+   }
+  ],
+  "lastMile": {
+   "Bicycle Facility": false,
+   "MTC Small Buses": false
+  },
+  "parking": ">  CMRL Parking : A2 & B2 Entrances  (0) (780) (40)",
+  "emergency": {
+   "hospitals": [
+    {
+     "name": "BM Hospital",
+     "distance": "Nanganallur At 2.6 Km"
+    },
+    {
+     "name": "Pankajam Memorial Hospital",
+     "distance": "Nanganallur At 2.3 Km"
+    },
+    {
+     "name": "Sri Chakra Multi Speciality Hospital",
+     "distance": "Nanganallur At 2.5 Km"
+    }
+   ],
+   "police station": [
+    {
+     "name": "S-3 Police Station",
+     "distance": "Meenambakkam At 900 Mtr"
+    }
+   ],
+   "fire station": [
+    {
+     "name": "SIDCO Fire Station",
+     "distance": "Guindy At 5.3 Km"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "nandanam",
+  "url": "https://chennaimetrorail.org/station-information/nandanam/",
+  "name": "Nandanam",
+  "code": "SCR",
+  "geo": [
+   13.031958313555847,
+   80.23958227321089
+  ],
+  "entrances": [
+   {
+    "id": "A1",
+    "to": [
+     "Metros",
+     "Apollo Hospital",
+     "Prestige Polygon",
+     "Bus Stop"
+    ],
+    "access": [
+     "escalator",
+     "parking",
+     "staircase"
+    ]
+   },
+   {
+    "id": "A2",
+    "to": [
+     "Tamil Nadu Power Finance",
+     "Post office Nandanam",
+     "Towards Teynampet Bus stop",
+     "Towards Greams Road",
+     "TNEB",
+     "The Raintree Hotel",
+     "TUFIDCO"
+    ],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   },
+   {
+    "id": "A3",
+    "to": [
+     "Tamil Nadu Power Finance",
+     "Towards Teynampet Bus stop",
+     "Post office Nandanam",
+     "TUFIDCO",
+     "The Raintree Hotel",
+     "Towards Greams Road",
+     "TNEB"
+    ],
+    "access": [
+     "lift",
+     "parking",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "B1",
+    "to": [
+     "Towards Alwarpet",
+     "Chamiers Road",
+     "Pasumpon Muthuramalinga Thevar Statue",
+     "Y.M.C.A College of Physical Education",
+     "Defence Officers Quarters",
+     "Towards Mylapore"
+    ],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   },
+   {
+    "id": "B2",
+    "to": [
+     "Towards Alwarpet",
+     "Chamiers Road",
+     "Pasumpon Muthuramalinga Thevar Statue",
+     "Y.M.C.A College of Physical Education",
+     "Defence Officers Quarters",
+     "Towards Mylapore"
+    ],
+    "access": [
+     "lift",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "B3",
+    "to": [
+     "Towards Alwarpet",
+     "Chamiers Road",
+     "Pasumpon Muthuramalinga Thevar Statue",
+     "Y.M.C.A College of Physical Education",
+     "Defence Officers Quarters",
+     "Towards Mylapore"
+    ],
+    "access": [
+     "lift",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "B4",
+    "to": [
+     "Hindi Prachar Sabha",
+     "Towards CIT Nagar",
+     "Temple Tower",
+     "Towards T.Nagar",
+     "BSNL Office",
+     "Venkatanarayana Salai",
+     "GST Seva Kendra, Chennai South"
+    ],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   }
+  ],
+  "platforms": [
+   {
+    "no": "1",
+    "towards": "Chennai Airport"
+   },
+   {
+    "no": "2",
+    "towards": "Wimco Nagar Depot Metro"
+   }
+  ],
+  "lifts": [
+   {
+    "kind": "escalator",
+    "no": "1",
+    "floors": "Street to Unpaid Concourse",
+    "at": "A1 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "3",
+    "floors": "Street to Unpaid Concourse",
+    "at": "B1 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "5",
+    "floors": "Street to Intermediate",
+    "at": "B4 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "6",
+    "floors": "Street to Unpaid Concourse",
+    "at": "A2 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "5",
+    "floors": "Intermidiate to Street",
+    "at": "B4 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "8",
+    "floors": "Concourse to Platform",
+    "at": "EFO 01"
+   },
+   {
+    "kind": "escalator",
+    "no": "11",
+    "floors": "Concourse to Platform",
+    "at": "EFO 02"
+   },
+   {
+    "kind": "lift",
+    "no": "1",
+    "floors": "Concourse to Street",
+    "at": "B2 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "2",
+    "floors": "Street to Unpaid Concourse",
+    "at": "A3 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "3",
+    "floors": "Concourse to Platform",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "4",
+    "floors": "Concourse to Street",
+    "at": "B3 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "5",
+    "floors": "Concourse to Street",
+    "at": "B3 Entrance"
+   }
+  ],
+  "facilities": [
+   {
+    "name": "First Aid Box",
+    "available": true,
+    "where": "At Station Control Room"
+   },
+   {
+    "name": "CCTV Survilance",
+    "available": true
+   },
+   {
+    "name": "Rest Room",
+    "available": true,
+    "where": "Opp to B4 Entrance Frisking"
+   },
+   {
+    "name": "Drinking Water",
+    "available": true,
+    "where": "Near SCR"
+   },
+   {
+    "name": "Fire Alarm",
+    "available": true
+   },
+   {
+    "name": "Lift / Escalator",
+    "available": true
+   },
+   {
+    "name": "Emergency Exit",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Parking",
+    "available": true,
+    "where": "At A3 Entrance"
+   },
+   {
+    "name": "Emergency Stop Plunger",
+    "available": true
+   },
+   {
+    "name": "Passenger Information Display System",
+    "available": true
+   },
+   {
+    "name": "Platform Screen Door",
+    "available": true
+   },
+   {
+    "name": "Customer Care Office",
+    "available": true
+   },
+   {
+    "name": "Wheel Chair",
+    "available": true
+   },
+   {
+    "name": "Firemen Entry",
+    "available": true
+   },
+   {
+    "name": "Security Check",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Ticket Counter",
+    "available": true
+   },
+   {
+    "name": "EV Charging Points",
+    "available": true
+   },
+   {
+    "name": "Luggage Ramp",
+    "available": false
+   },
+   {
+    "name": "Feeding Room",
+    "available": false
+   },
+   {
+    "name": "PD Shops",
+    "available": true,
+    "where": "Food / Restaurant"
+   }
+  ],
+  "lastMile": {
+   "Bicycle Facility": false,
+   "MTC Small Buses": false
+  },
+  "parking": ">  CMRL Parking : A1 Entrance  (60) (100) (10)",
+  "emergency": {
+   "hospitals": [
+    {
+     "name": "Apollo Speciality Hospital",
+     "distance": "At 1 Km"
+    },
+    {
+     "name": "Venkateswara Hospitals",
+     "distance": "At 1 Km"
+    }
+   ],
+   "police station": [
+    {
+     "name": "Police Station",
+     "distance": "A2, A3 Entrances At 2.5 Km"
+    }
+   ],
+   "fire station": [
+    {
+     "name": "Fire Station",
+     "distance": "B1 Entrance Towards Saidapet At 0.4 Km"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "nehru-park",
+  "url": "https://chennaimetrorail.org/station-information/nehru-park/",
+  "name": "Nehru Park",
+  "code": "SNP",
+  "geo": [
+   13.0786275,
+   80.2508538
+  ],
+  "entrances": [
+   {
+    "id": "A1",
+    "to": [
+     "Towards Flowers Road",
+     "EVR Periyar Road"
+    ],
+    "access": [
+     "lift",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "A2",
+    "to": [
+     "Metro Parking",
+     "Metro Bus Stop",
+     "Hotel Abu Palace",
+     "Indusland Bank"
+    ],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   },
+   {
+    "id": "A3",
+    "to": [
+     "Sport Development Authority Of Tamil Nadu",
+     "Chennai District library",
+     "Gengu Reddy Subway",
+     "Flower Road Post Office",
+     "Corporation Of Chennai Diagnostic Centre",
+     "Civil Supplies & Consumer protection Department"
+    ],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   },
+   {
+    "id": "B1",
+    "to": [
+     "Bus Stop Towards Poonamalle",
+     "Nehru Park"
+    ],
+    "access": [
+     "lift",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "B2",
+    "to": [
+     "G3 Kilpauk Police Station",
+     "Office Of Deputy Commissioner Of Police",
+     "Tamil Nadu Police Quarters",
+     "NLC India Limited"
+    ],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   },
+   {
+    "id": "B3",
+    "to": [
+     "Sangam Cinemas",
+     "kumaran Hospital",
+     "Breeze Hotel",
+     "The Pride Hotel"
+    ],
+    "access": [
+     "staircase"
+    ]
+   }
+  ],
+  "platforms": [
+   {
+    "no": "1",
+    "towards": "St.Thomas Mount Metro"
+   },
+   {
+    "no": "2",
+    "towards": "Puratchi Thalaivar Dr.M.G.Ramachandran Central Metro"
+   }
+  ],
+  "lifts": [
+   {
+    "kind": "escalator",
+    "no": "1",
+    "floors": "Street To Concourse Unpaid Area",
+    "at": "A3 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "3",
+    "floors": "Street To Concourse Unpaid Area",
+    "at": "B2 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "5",
+    "floors": "Street To Concourse Unpaid Area",
+    "at": "A2 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "11",
+    "floors": "Concourse To Platform Paid Area",
+    "at": "Towards Chennai Central"
+   },
+   {
+    "kind": "escalator",
+    "no": "14",
+    "floors": "Concourse To Platform Paid Area",
+    "at": "Towards St.Thomas Mount"
+   },
+   {
+    "kind": "lift",
+    "no": "1",
+    "floors": "Street To Concourse Unpaid Area",
+    "at": "A1 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "2",
+    "floors": "Street To Concourse Unpaid Area",
+    "at": "B1 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "3",
+    "floors": "Platform To Concourse Paid Area",
+    "at": ""
+   }
+  ],
+  "facilities": [
+   {
+    "name": "First Aid Box",
+    "available": true,
+    "where": "Station Control Room"
+   },
+   {
+    "name": "CCTV Surveillance",
+    "available": true
+   },
+   {
+    "name": "Rest Room",
+    "available": true,
+    "where": "A3 Entrance"
+   },
+   {
+    "name": "Drinking Water",
+    "available": true,
+    "where": "Concourse Level"
+   },
+   {
+    "name": "Fire Alarm",
+    "available": true
+   },
+   {
+    "name": "Lift / Escalator",
+    "available": true
+   },
+   {
+    "name": "Emergency Exit",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Parking",
+    "available": true,
+    "where": "B1 Entrance"
+   },
+   {
+    "name": "Emergency Stop Plunger",
+    "available": true
+   },
+   {
+    "name": "Passenger Information Display System",
+    "available": true
+   },
+   {
+    "name": "Platform Screen Door",
+    "available": true
+   },
+   {
+    "name": "Customer Care Office",
+    "available": true
+   },
+   {
+    "name": "Wheel Chair",
+    "available": true
+   },
+   {
+    "name": "Firemen Entry",
+    "available": true,
+    "where": "A3 & B3 Entrances"
+   },
+   {
+    "name": "Security Check",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Ticket Counter",
+    "available": true
+   },
+   {
+    "name": "EV Charging Points",
+    "available": true
+   },
+   {
+    "name": "Luggage Ramp",
+    "available": false
+   },
+   {
+    "name": "Feeding Room",
+    "available": false
+   },
+   {
+    "name": "Shops",
+    "available": false
+   }
+  ],
+  "lastMile": {
+   "Bicycle Facility": true,
+   "MTC Small Buses": false
+  },
+  "parking": ">  CMRL Parking : A2 & B2 Entrance  (57) (80) (15)",
+  "emergency": {
+   "hospitals": [
+    {
+     "name": "Kumaran Hospital",
+     "distance": "100 Mtr from B3 Entrance"
+    }
+   ],
+   "police station": [
+    {
+     "name": "G3 - Kilpauk Police Station",
+     "distance": "50 Mtr from B2 Entrance"
+    }
+   ],
+   "fire station": [
+    {
+     "name": "Fire Station",
+     "distance": "1 Km from B3 Entrance"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "new-washermenpet-metro",
+  "url": "https://chennaimetrorail.org/station-information/new-washermenpet-metro/",
+  "name": "New Washermenpet Metro",
+  "code": "SNW",
+  "geo": [
+   13.134414411288386,
+   80.29027622479602
+  ],
+  "entrances": [
+   {
+    "id": "E1",
+    "to": [
+     "Soundarapandi Subbammal Hr Sec School"
+    ],
+    "access": [
+     "lift",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "E2",
+    "to": [
+     "Towards Ennore Bus stop",
+     "Lakshmi Kovil Temple"
+    ],
+    "access": [
+     "lift",
+     "parking",
+     "staircase",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "E3",
+    "to": [
+     "Towards Washermanpet Mint",
+     "Apollo Hospital",
+     "Hotel parijatham"
+    ],
+    "access": [
+     "escalator",
+     "parking",
+     "staircase"
+    ]
+   },
+   {
+    "id": "E4",
+    "to": [
+     "Temple Park Matriculation School"
+    ],
+    "access": [
+     "lift",
+     "staircase",
+     "wheelchair"
+    ]
+   }
+  ],
+  "platforms": [
+   {
+    "no": "1",
+    "towards": "Chennai Airport"
+   },
+   {
+    "no": "2",
+    "towards": "Wimco Nagar Depot Metro"
+   }
+  ],
+  "lifts": [
+   {
+    "kind": "escalator",
+    "no": "5",
+    "floors": "Street To Unpaid Concourse",
+    "at": "E3 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "2",
+    "floors": "Paid Concourse To Pl-01",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "3",
+    "floors": "Paid Concourse To Pl-02",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "3 & 4",
+    "floors": "Street To Unpaid Concourse",
+    "at": "E1 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "5",
+    "floors": "Street To Unpaid Concourse",
+    "at": "E2 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "7",
+    "floors": "Street To Unpaid Concourse",
+    "at": "E4 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "2",
+    "floors": "Paid Concourse To Pl-01",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "1",
+    "floors": "Paid Concourse To Pl-02",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "6",
+    "floors": "Pd Area",
+    "at": ""
+   }
+  ],
+  "facilities": [
+   {
+    "name": "First Aid Box",
+    "available": true,
+    "where": "Station Control Room"
+   },
+   {
+    "name": "CCTV survilance",
+    "available": true
+   },
+   {
+    "name": "Rest Room",
+    "available": true,
+    "where": "Both Platform 01 & 02"
+   },
+   {
+    "name": "Drinking Water",
+    "available": true,
+    "where": "Near SCR"
+   },
+   {
+    "name": "Fire Alarm",
+    "available": true
+   },
+   {
+    "name": "Lift / Escalator",
+    "available": true
+   },
+   {
+    "name": "Emergency Exit",
+    "available": false
+   },
+   {
+    "name": "Differently abled parking",
+    "available": false
+   },
+   {
+    "name": "Emergency Stop Plunger",
+    "available": true
+   },
+   {
+    "name": "Passenger Information Display System",
+    "available": true
+   },
+   {
+    "name": "Platform Screen Door",
+    "available": true
+   },
+   {
+    "name": "Customer Care Office",
+    "available": true
+   },
+   {
+    "name": "Wheel Chair",
+    "available": true
+   },
+   {
+    "name": "Firemen Entry",
+    "available": true
+   },
+   {
+    "name": "Security Check",
+    "available": true
+   },
+   {
+    "name": "Differently abled Ticket Counter",
+    "available": true
+   },
+   {
+    "name": "EV Charging Points",
+    "available": false
+   },
+   {
+    "name": "Luggage Ramp",
+    "available": false
+   },
+   {
+    "name": "Feeding Room",
+    "available": false
+   },
+   {
+    "name": "PD Shops",
+    "available": true,
+    "where": "Food/ Restaurant"
+   }
+  ],
+  "lastMile": {
+   "Bicycle Facility": false,
+   "MTC Small buses": false
+  },
+  "parking": ">  CMRL Parking : E2 & E3  (00) (195) (40)",
+  "emergency": {
+   "hospitals": [
+    {
+     "name": "Ezhil Hospital",
+     "distance": "550 Mtr"
+    },
+    {
+     "name": "Govt Pheripheral Hospital",
+     "distance": "1.8 Km"
+    }
+   ],
+   "police station": [
+    {
+     "name": "H5 Police Station E2 Entrance",
+     "distance": "1.1 Km"
+    }
+   ],
+   "fire station": [
+    {
+     "name": "Tondidarpet Fire Station",
+     "distance": "2.1 Km"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "ota-nanganallur-road",
+  "url": "https://chennaimetrorail.org/station-information/ota-nanganallur-road/",
+  "name": "OTA-Nanganallur Road",
+  "code": "SOT",
+  "geo": [
+   13.000059014253818,
+   80.19157157500499
+  ],
+  "entrances": [
+   {
+    "id": "A1",
+    "to": [
+     "Bus Stop",
+     "Saravana Bhavan",
+     "A2B",
+     "Radisson Blue Hotel"
+    ],
+    "access": [
+     "staircase"
+    ]
+   },
+   {
+    "id": "A2",
+    "to": [
+     "Post Office Alandur",
+     "Sankarnethralaya Eye Hospital",
+     "St Mount Church"
+    ],
+    "access": [
+     "lift",
+     "staircase",
+     "wheelchair"
+    ]
+   }
+  ],
+  "platforms": [
+   {
+    "no": "1",
+    "towards": "Chennai Airport"
+   },
+   {
+    "no": "2",
+    "towards": "Wimco Nagar Depot Metro"
+   }
+  ],
+  "lifts": [
+   {
+    "kind": "lift",
+    "no": "01",
+    "floors": "Street To Concourse",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "02",
+    "floors": "Concourse To Platform -1",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "03",
+    "floors": "Concourse To Platform -2",
+    "at": ""
+   }
+  ],
+  "facilities": [
+   {
+    "name": "First Aid Box",
+    "available": true,
+    "where": "At Station Control Room"
+   },
+   {
+    "name": "CCTV Survilance",
+    "available": true,
+    "where": "-"
+   },
+   {
+    "name": "Rest Room",
+    "available": true,
+    "where": "Near By Lift 01"
+   },
+   {
+    "name": "Drinking Water",
+    "available": true,
+    "where": "Near Link Bridge"
+   },
+   {
+    "name": "Fire Alarm",
+    "available": true
+   },
+   {
+    "name": "Lift / Escalator",
+    "available": true,
+    "where": "Lift Only Available, No Escalator"
+   },
+   {
+    "name": "Emergency Exit",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Parking",
+    "available": true,
+    "where": "A2 Entrance"
+   },
+   {
+    "name": "Emergency Stop Plunger",
+    "available": true
+   },
+   {
+    "name": "Passenger Information Display System",
+    "available": true
+   },
+   {
+    "name": "Platform Screen Door",
+    "available": false
+   },
+   {
+    "name": "Customer Care Office",
+    "available": false
+   },
+   {
+    "name": "Wheel Chair",
+    "available": true
+   },
+   {
+    "name": "Firemen Entry",
+    "available": false
+   },
+   {
+    "name": "Security Check",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Ticket Counter",
+    "available": true
+   },
+   {
+    "name": "EV Charging Points",
+    "available": false
+   },
+   {
+    "name": "Luggage Ramp",
+    "available": true
+   },
+   {
+    "name": "Feeding Room",
+    "available": false
+   },
+   {
+    "name": "PD Shops",
+    "available": true,
+    "where": "Food/ Restaurant, A2 Entrance"
+   }
+  ],
+  "lastMile": {
+   "Bicycle Facility": false,
+   "MTC Small Buses": false
+  },
+  "parking": ">  CMRL Parking : A1 Entrance  (90) (900) (10)",
+  "emergency": {
+   "hospitals": [
+    {
+     "name": "MIOT Hospital - Manapakkam",
+     "distance": ""
+    }
+   ],
+   "police station": [
+    {
+     "name": "S1-Police Station",
+     "distance": "At 1.5 Km"
+    }
+   ],
+   "fire station": [
+    {
+     "name": "SIDCO Industrial Estate",
+     "distance": "At 2.5 Km"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "pachaiyappas-college",
+  "url": "https://chennaimetrorail.org/station-information/pachaiyappas-college/",
+  "name": "Pachaiyappa's College",
+  "code": "SPC",
+  "geo": [
+   13.075574,
+   80.232315
+  ],
+  "entrances": [
+   {
+    "id": "A1",
+    "to": [],
+    "access": [
+     "lift",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "A2",
+    "to": [],
+    "access": [
+     "escalator",
+     "parking",
+     "staircase"
+    ]
+   },
+   {
+    "id": "B1",
+    "to": [],
+    "access": [
+     "lift",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "B2",
+    "to": [
+     "Pachaiyappa's College",
+     "Maharishi School"
+    ],
+    "access": [
+     "staircase"
+    ]
+   },
+   {
+    "id": "B3",
+    "to": [
+     "St.George School",
+     "St.George Arts & Science College",
+     "St.George Church"
+    ],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   }
+  ],
+  "platforms": [
+   {
+    "no": "1",
+    "towards": "Chennai Airport & St. Thomas mount"
+   },
+   {
+    "no": "2",
+    "towards": "Puratchi Thalaivar Dr.M.G.Ramachandran Central Metro"
+   }
+  ],
+  "lifts": [
+   {
+    "kind": "escalator",
+    "no": "3",
+    "floors": "Street To Unpaid Concourse",
+    "at": "B3 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "5",
+    "floors": "Street To Unpaid Concourse",
+    "at": "A1 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "7",
+    "floors": "Concourse To Platform",
+    "at": "EFO 01"
+   },
+   {
+    "kind": "escalator",
+    "no": "10",
+    "floors": "Concourse To Platform",
+    "at": "EFO 02"
+   },
+   {
+    "kind": "lift",
+    "no": "1",
+    "floors": "Concourse To Street",
+    "at": "A1 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "2",
+    "floors": "Concourse To Street",
+    "at": "B1 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "3",
+    "floors": "Concourse To Platform",
+    "at": ""
+   }
+  ],
+  "facilities": [
+   {
+    "name": "First Aid Box",
+    "available": true,
+    "where": "Station Control Room"
+   },
+   {
+    "name": "CCTV Survilance",
+    "available": true
+   },
+   {
+    "name": "Rest Room",
+    "available": true
+   },
+   {
+    "name": "Drinking Water",
+    "available": true
+   },
+   {
+    "name": "Fire Alarm",
+    "available": true
+   },
+   {
+    "name": "Lift / Escalator",
+    "available": true
+   },
+   {
+    "name": "Emergency Exit",
+    "available": true,
+    "where": "Paid Concourse"
+   },
+   {
+    "name": "Differently Abled Parking",
+    "available": true,
+    "where": "A1 Entrance"
+   },
+   {
+    "name": "Emergency Stop Plunger",
+    "available": true
+   },
+   {
+    "name": "Passenger Information Display System",
+    "available": true
+   },
+   {
+    "name": "Platform Screen Door",
+    "available": true
+   },
+   {
+    "name": "Customer Care Office",
+    "available": true
+   },
+   {
+    "name": "Wheel Chair",
+    "available": true
+   },
+   {
+    "name": "Firemen Entry",
+    "available": true
+   },
+   {
+    "name": "Security Check",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Ticket Counter",
+    "available": true
+   },
+   {
+    "name": "EV Charging Points",
+    "available": true
+   },
+   {
+    "name": "Luggage Ramp",
+    "available": false
+   },
+   {
+    "name": "Feeding Room",
+    "available": false
+   },
+   {
+    "name": "Shops",
+    "available": false
+   }
+  ],
+  "lastMile": {
+   "Bicycle Facility": false,
+   "MTC Small Buses": false
+  },
+  "parking": ">  CMRL Parking : A1 Entrance  (120) (110) (10)",
+  "emergency": {
+   "hospitals": [
+    {
+     "name": "Billroth Hospital",
+     "distance": "Lakshmi Talkies Toad, Shenoy Nagar"
+    },
+    {
+     "name": "LIMA Key Hole Surgery",
+     "distance": "Alagapa Nagar, Kilpauk"
+    },
+    {
+     "name": "Sreedhareeyam OP Centre",
+     "distance": "Alagapa Nagar, Kilpauk"
+    }
+   ],
+   "police station": [
+    {
+     "name": "K6 Police Station",
+     "distance": "TP Chathiram"
+    }
+   ],
+   "fire station": [
+    {
+     "name": "Kilpauk Fire Station",
+     "distance": "EVR Road, Chetpet"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "puratchi-thalaivar-dr-m-g-ramachandran-central-metro-2",
+  "url": "https://chennaimetrorail.org/station-information/puratchi-thalaivar-dr-m-g-ramachandran-central-metro-2/",
+  "name": "Puratchi Thalaivar Dr. M.G.Ramachandran Central Metro",
+  "code": "SCC",
+  "geo": [
+   13.080650909851306,
+   80.27259356057777
+  ],
+  "entrances": [
+   {
+    "id": "A1",
+    "to": [
+     "Park Town Railway Station",
+     "Rajiv Gandhi Govt General Hospital",
+     "Madras Medical College",
+     "Pallavan Salai",
+     "College Of Pharmacy"
+    ],
+    "access": [
+     "escalator",
+     "lift",
+     "staircase",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "A2",
+    "to": [
+     "Park Town Railway Station",
+     "Rajiv Gandhi Govt General Hospital",
+     "Madras Medical College",
+     "Pallavan Salai",
+     "College Of Pharmacy"
+    ],
+    "access": [
+     "escalator",
+     "lift",
+     "staircase",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "A3",
+    "to": [
+     "Chennai Central Railway Station - MAS",
+     "Suburban Railway Station",
+     "Southern Railway Head Quarters",
+     "Chennai Central Railway Station Bus Stop",
+     "School Of Nursing",
+     "V.O.C Salai Wall Tax Road",
+     "Park Town Post Office"
+    ],
+    "access": [
+     "escalator",
+     "lift",
+     "staircase",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "B1",
+    "to": [
+     "Park Railway Station",
+     "Park Railway Station Bus Stop"
+    ],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   },
+   {
+    "id": "B2",
+    "to": [
+     "Park Railway Station",
+     "Park Railway Station Bus Stop"
+    ],
+    "access": [
+     "lift",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "B3",
+    "to": [
+     "Allikulam Court Complex (Moore Market)",
+     "Central Square",
+     "Victoria Public Hall"
+    ],
+    "access": [
+     "escalator",
+     "lift",
+     "staircase",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "B4",
+    "to": [
+     "Allikulam Court Complex (Moore Market)",
+     "Central Square",
+     "Victoria Public Hall"
+    ],
+    "access": [
+     "escalator",
+     "lift",
+     "staircase",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "B5",
+    "to": [
+     "Ripon Building",
+     "Jawaharlal Nehru Indoor Stadium",
+     "S D A T Multipurpose Indoor Stadium",
+     "Madras Veterinary College/Hospital",
+     "G2 Periamet Police Station",
+     "Tamil Nadu HAJ Service Society"
+    ],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   }
+  ],
+  "platforms": [
+   {
+    "no": "1",
+    "towards": "St.Thomas Mount Metro & Chennai Airport"
+   },
+   {
+    "no": "2",
+    "towards": "St.Thomas Mount Metro & Chennai Airport"
+   },
+   {
+    "no": "5",
+    "towards": "Chennai Airport"
+   },
+   {
+    "no": "6",
+    "towards": "Wimco Nagar Depot Metro"
+   }
+  ],
+  "lifts": [
+   {
+    "kind": "escalator",
+    "no": "1",
+    "floors": "Street To Unpaid Concourse",
+    "at": "B1 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "2",
+    "floors": "Unpaid Concourse To Street",
+    "at": "B1 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "3",
+    "floors": "Subway 1 To Street",
+    "at": "Towards Park Station"
+   },
+   {
+    "kind": "escalator",
+    "no": "39",
+    "floors": "Street To Subway 1",
+    "at": "Towards Park Station"
+   },
+   {
+    "kind": "escalator",
+    "no": "16",
+    "floors": "Unpaid Concourse to Street",
+    "at": "B5 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "38",
+    "floors": "Unpaid Concourse To Subway 1",
+    "at": "B3 & B4 Entrances"
+   },
+   {
+    "kind": "escalator",
+    "no": "37",
+    "floors": "Subway 1 To Unpaid Concourse",
+    "at": "B3 & B4 Entrances"
+   },
+   {
+    "kind": "escalator",
+    "no": "33",
+    "floors": "Subway 1 To Street",
+    "at": "B3 & B4 Entrances"
+   },
+   {
+    "kind": "escalator",
+    "no": "36",
+    "floors": "Street To Subway 1",
+    "at": "B3 & B4 Entrances"
+   },
+   {
+    "kind": "escalator",
+    "no": "41",
+    "floors": "Unpaid Concourse To Subway 2",
+    "at": "A1 & A2 Entrances"
+   },
+   {
+    "kind": "escalator",
+    "no": "42",
+    "floors": "Subway 2 To Unpaid Concourse",
+    "at": "A1 & A2 Entrances"
+   },
+   {
+    "kind": "escalator",
+    "no": "34",
+    "floors": "Subway 2 To Street",
+    "at": "A1 & A2 Entrances"
+   },
+   {
+    "kind": "escalator",
+    "no": "40",
+    "floors": "Street To Subway 2",
+    "at": "A1 & A2 Entrances"
+   },
+   {
+    "kind": "escalator",
+    "no": "45",
+    "floors": "Unpaid Concourse To Subway 2",
+    "at": "A3 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "46",
+    "floors": "Subway 2 To Unpaid Concourse",
+    "at": "A3 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "43",
+    "floors": "Subway 2 To Street",
+    "at": "A3 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "44",
+    "floors": "Street To Subway 2",
+    "at": "A3 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "35",
+    "floors": "Subway 2 To Street",
+    "at": "Central Bus Stop"
+   },
+   {
+    "kind": "escalator",
+    "no": "47",
+    "floors": "Street To Subway 2",
+    "at": "Central Bus Stop"
+   },
+   {
+    "kind": "escalator",
+    "no": "6",
+    "floors": "Street To Subway 3",
+    "at": "Towards Central"
+   },
+   {
+    "kind": "escalator",
+    "no": "7",
+    "floors": "Subway 3 To Street",
+    "at": "Towards Central"
+   },
+   {
+    "kind": "escalator",
+    "no": "40",
+    "floors": "Subway 3 To Street",
+    "at": "Towards GH"
+   },
+   {
+    "kind": "escalator",
+    "no": "29",
+    "floors": "Paid Concourse To Platform 1 & 2",
+    "at": "EFO 01"
+   },
+   {
+    "kind": "escalator",
+    "no": "48",
+    "floors": "Platform 1 & 2 To Paid Concourse",
+    "at": "EFO 01"
+   },
+   {
+    "kind": "escalator",
+    "no": "30",
+    "floors": "Platform 1 & 2 To Platform 5 & 6",
+    "at": "EFO 01"
+   },
+   {
+    "kind": "escalator",
+    "no": "49",
+    "floors": "Platform 5 & 6 To Platform 1 & 2",
+    "at": "EFO 01"
+   },
+   {
+    "kind": "escalator",
+    "no": "21",
+    "floors": "Paid Concourse To Platform 1 & 2",
+    "at": "EFO 02"
+   },
+   {
+    "kind": "escalator",
+    "no": "22",
+    "floors": "Platform 1 & 2 To Paid Concourse",
+    "at": "EFO 02"
+   },
+   {
+    "kind": "escalator",
+    "no": "25",
+    "floors": "Platform 1 & 2 To Platform 5 & 6",
+    "at": "EFO 02"
+   },
+   {
+    "kind": "escalator",
+    "no": "26",
+    "floors": "Platform 5 & 6 To Platform 1 & 2",
+    "at": "EFO 02"
+   },
+   {
+    "kind": "lift",
+    "no": "1",
+    "floors": "Concourse To Street",
+    "at": "B2 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "2",
+    "floors": "Concourse To Street",
+    "at": "A1 & A2 Entrances"
+   },
+   {
+    "kind": "lift",
+    "no": "15",
+    "floors": "Concourse To Subway 2",
+    "at": "A1 & A2 Entrances"
+   },
+   {
+    "kind": "lift",
+    "no": "16",
+    "floors": "Subway 2 To Street",
+    "at": "A1 & A2 Entrances"
+   },
+   {
+    "kind": "lift",
+    "no": "3",
+    "floors": "Concourse To Subway 2",
+    "at": "A3 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "17",
+    "floors": "Subway 2 To Street",
+    "at": "A3 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "5",
+    "floors": "Concourse To Subway 1",
+    "at": "B3 & B4 Entrances"
+   },
+   {
+    "kind": "lift",
+    "no": "13",
+    "floors": "Subway 1 To Street",
+    "at": "B3 & B4 Entrances"
+   },
+   {
+    "kind": "lift",
+    "no": "8",
+    "floors": "Concourse To Platform 1 & 2",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "18",
+    "floors": "Platform 1 & 2 To Platform 5 & 6",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "19",
+    "floors": "Subway 3 To Street",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "20",
+    "floors": "Subway 3 To Street",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "14",
+    "floors": "Subway 1 To Street",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "11",
+    "floors": "Subway 2 To Street",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "12",
+    "floors": "Subway 2 To Street",
+    "at": ""
+   }
+  ],
+  "facilities": [
+   {
+    "name": "First Aid Box",
+    "available": true,
+    "where": "Station Control Room"
+   },
+   {
+    "name": "CCTV Survilance",
+    "available": true
+   },
+   {
+    "name": "Rest Room",
+    "available": true,
+    "where": "A1, A2, A3, B3, B4 & B5 Entrances"
+   },
+   {
+    "name": "Drinking Water",
+    "available": true,
+    "where": "Concourse Paid Area & Street Level"
+   },
+   {
+    "name": "Fire Alarm",
+    "available": true
+   },
+   {
+    "name": "Lift / Escalator",
+    "available": true
+   },
+   {
+    "name": "Emergency Exit",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Parking",
+    "available": true
+   },
+   {
+    "name": "Emergency Stop Plunger",
+    "available": true
+   },
+   {
+    "name": "Passenger Information Display System",
+    "available": true
+   },
+   {
+    "name": "Platform Screen Door",
+    "available": true
+   },
+   {
+    "name": "Customer Care Office",
+    "available": true
+   },
+   {
+    "name": "Wheel Chair",
+    "available": true
+   },
+   {
+    "name": "Firemen Entry",
+    "available": true
+   },
+   {
+    "name": "Security Check",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Ticket Counter",
+    "available": true
+   },
+   {
+    "name": "EV Charging Points",
+    "available": true
+   },
+   {
+    "name": "Luggage Ramp",
+    "available": true
+   },
+   {
+    "name": "Feeding Room",
+    "available": true
+   },
+   {
+    "name": "Shops",
+    "available": true
+   }
+  ],
+  "lastMile": {
+   "Bicycle Facility": true,
+   "MTC Small Buses": false
+  },
+  "parking": ">  CMRL Parking : B2 Entrance  (30) (700) (50)",
+  "emergency": {
+   "hospitals": [
+    {
+     "name": "Rajiv Gandhi Govt. General Hospital",
+     "distance": "0.5 Km"
+    }
+   ],
+   "police station": [
+    {
+     "name": "G2 Periyamet Police Station",
+     "distance": "1 Km"
+    }
+   ],
+   "fire station": [
+    {
+     "name": "Esplanade Fire and Rescue Services",
+     "distance": "Parrys, George Town - 1.8 Km"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "puratchi-thalaivi-dr-j-jayalalithaa-cmbt-metro",
+  "url": "https://chennaimetrorail.org/station-information/puratchi-thalaivi-dr-j-jayalalithaa-cmbt-metro/",
+  "name": "Puratchi Thalaivi Dr.J.Jayalalithaa CMBT Metro",
+  "code": "SCM",
+  "geo": [
+   13.068749368997844,
+   80.2018460624593
+  ],
+  "entrances": [
+   {
+    "id": "A",
+    "to": [
+     "Omni Bus Stand",
+     "Koyambedu Market"
+    ],
+    "access": [
+     "staircase"
+    ]
+   },
+   {
+    "id": "B",
+    "to": [],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   },
+   {
+    "id": "C",
+    "to": [
+     "K-11 Police Station",
+     "Apollo Clinic",
+     "Bus Stand",
+     "Election Commission",
+     "Jaints Park"
+    ],
+    "access": [
+     "escalator",
+     "lift",
+     "staircase",
+     "wheelchair"
+    ]
+   }
+  ],
+  "platforms": [
+   {
+    "no": "1",
+    "towards": "St.Thomas Mount Metro"
+   },
+   {
+    "no": "2",
+    "towards": "Puratchi Thalaivar Dr.M.G.Ramachandran Central Metro"
+   }
+  ],
+  "lifts": [
+   {
+    "kind": "escalator",
+    "no": "1",
+    "floors": "Street To Unpaid Concourse",
+    "at": "C Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "2",
+    "floors": "Street To Unpaid Concourse",
+    "at": "C Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "3",
+    "floors": "Street To Unpaid Concourse",
+    "at": "B Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "4",
+    "floors": "Street To Unpaid Concourse",
+    "at": "B Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "5",
+    "floors": "Concourse To Platform 2",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "6",
+    "floors": "Concourse To Platform 2",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "7",
+    "floors": "Concourse To Platform 1",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "8",
+    "floors": "Concourse To Platform 1",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "1",
+    "floors": "Street To Unpaid Concourse",
+    "at": "C Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "2",
+    "floors": "Concourse To Platform 1",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "3",
+    "floors": "Concourse To Platform 2",
+    "at": ""
+   }
+  ],
+  "facilities": [
+   {
+    "name": "First Aid Box",
+    "available": true,
+    "where": "Station Control Room"
+   },
+   {
+    "name": "CCTV Survilance",
+    "available": true
+   },
+   {
+    "name": "Rest Room",
+    "available": true,
+    "where": "Near Lift 3"
+   },
+   {
+    "name": "Drinking Water",
+    "available": true,
+    "where": "Near Escalator No 6"
+   },
+   {
+    "name": "Fire Alarm",
+    "available": true
+   },
+   {
+    "name": "Lift / Escalator",
+    "available": true
+   },
+   {
+    "name": "Emergency Exit",
+    "available": true,
+    "where": "Concourse To Street"
+   },
+   {
+    "name": "Differently Abled Parking",
+    "available": false
+   },
+   {
+    "name": "Emergency Stop Plunger",
+    "available": true
+   },
+   {
+    "name": "Passenger Information Display System",
+    "available": true
+   },
+   {
+    "name": "Platform Screen Door",
+    "available": false
+   },
+   {
+    "name": "Customer Care Office",
+    "available": true
+   },
+   {
+    "name": "Wheel Chair",
+    "available": true
+   },
+   {
+    "name": "Firemen Entry",
+    "available": false
+   },
+   {
+    "name": "Security Check",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Ticket Counter",
+    "available": false
+   },
+   {
+    "name": "EV Charging Points",
+    "available": false
+   },
+   {
+    "name": "Luggage Ramp",
+    "available": false
+   },
+   {
+    "name": "Feeding Room",
+    "available": true
+   },
+   {
+    "name": "Shops",
+    "available": true
+   }
+  ],
+  "lastMile": {
+   "Bicycle Facility": false,
+   "MTC Small Buses": false
+  },
+  "parking": ">  CMRL Parking : No  (0) (0) (0)",
+  "emergency": {
+   "hospitals": [
+    {
+     "name": "Apollo Clinic",
+     "distance": "C Entrance At 50 Mtr"
+    }
+   ],
+   "police station": [
+    {
+     "name": "K-11 Police Station",
+     "distance": "C Entrance At 50 Mtr"
+    }
+   ],
+   "fire station": [
+    {
+     "name": "Fire Station",
+     "distance": "A Entrance At 600 Mtr"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "saidapet-metro",
+  "url": "https://chennaimetrorail.org/station-information/saidapet-metro/",
+  "name": "Saidapet Metro",
+  "code": "SSA",
+  "geo": [
+   13.023617963573042,
+   80.22360160946843
+  ],
+  "entrances": [
+   {
+    "id": "A1",
+    "to": [
+     "Todd hunter Nagar",
+     "Animal Husbandary Department",
+     "Veterinary Poly clinic",
+     "P W D Govt. Quarters"
+    ],
+    "access": [
+     "escalator",
+     "parking",
+     "staircase"
+    ]
+   },
+   {
+    "id": "A2",
+    "to": [
+     "Saidapet Bus Stand",
+     "Tamilnadu Open University",
+     "Sub Registrar's Office, T.Nagar",
+     "YMCA"
+    ],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   },
+   {
+    "id": "A3",
+    "to": [
+     "Saidapet Bus Stand",
+     "Tamilnadu Open University",
+     "Sub Registrar's Office, T.Nagar",
+     "YMCA"
+    ],
+    "access": [
+     "lift",
+     "parking",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "B1",
+    "to": [
+     "Govt.Model High School",
+     "Mother Teresa Women's University"
+    ],
+    "access": [
+     "lift",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "B2",
+    "to": [
+     "Govt.Model High School",
+     "Mother Teresa Women's University"
+    ],
+    "access": [
+     "escalator"
+    ]
+   },
+   {
+    "id": "B3",
+    "to": [
+     "Subway",
+     "Bazaar Road",
+     "Jones Road",
+     "Usman Road",
+     "T.Nagar",
+     "District Registrar's office",
+     "Saidapet Bus Stand"
+    ],
+    "access": [
+     "staircase"
+    ]
+   },
+   {
+    "id": "B4",
+    "to": [
+     "Saidapet Bus Stand"
+    ],
+    "access": [
+     "staircase"
+    ]
+   }
+  ],
+  "platforms": [
+   {
+    "no": "1",
+    "towards": "Chennai Airport"
+   },
+   {
+    "no": "2",
+    "towards": "Wimco Nagar Depot Metro"
+   }
+  ],
+  "lifts": [
+   {
+    "kind": "escalator",
+    "no": "1",
+    "floors": "Unpaid Concourse To Street",
+    "at": "A1 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "2",
+    "floors": "Street To Unpaid Concourse",
+    "at": "A1 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "3",
+    "floors": "Unpaid Concourse To Street",
+    "at": "B2 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "4",
+    "floors": "Street To Unpaid Concourse",
+    "at": "B2 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "5",
+    "floors": "Unpaid Concourse To Street",
+    "at": "A2 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "6",
+    "floors": "Platform To Concourse",
+    "at": "EFO 02"
+   },
+   {
+    "kind": "escalator",
+    "no": "7",
+    "floors": "Concourse To Platform",
+    "at": "EFO 01"
+   },
+   {
+    "kind": "lift",
+    "no": "1",
+    "floors": "Street To Unpaid Concourse",
+    "at": "A3 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "2",
+    "floors": "Street To Unpaid Concourse",
+    "at": "B1 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "3",
+    "floors": "Platform To Concourse",
+    "at": ""
+   }
+  ],
+  "facilities": [
+   {
+    "name": "First Aid Box",
+    "available": true,
+    "where": "At Station Control Room"
+   },
+   {
+    "name": "CCTV Survilance",
+    "available": true
+   },
+   {
+    "name": "Rest Room",
+    "available": true,
+    "where": "Near EFO 02"
+   },
+   {
+    "name": "Drinking Water",
+    "available": true,
+    "where": "Near SCR"
+   },
+   {
+    "name": "Fire Alarm",
+    "available": true
+   },
+   {
+    "name": "Lift / Escalator",
+    "available": true
+   },
+   {
+    "name": "Emergency Exit",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Parking",
+    "available": true,
+    "where": "At A1 Entrance"
+   },
+   {
+    "name": "Emergency Stop Plunger",
+    "available": true
+   },
+   {
+    "name": "Passenger Information Display System",
+    "available": true
+   },
+   {
+    "name": "Platform Screen Door",
+    "available": true
+   },
+   {
+    "name": "Customer Care Office",
+    "available": true
+   },
+   {
+    "name": "Wheel Chair",
+    "available": true
+   },
+   {
+    "name": "Firemen Entry",
+    "available": true
+   },
+   {
+    "name": "Security Check",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Ticket Counter",
+    "available": true
+   },
+   {
+    "name": "EV Charging Points",
+    "available": true
+   },
+   {
+    "name": "Luggage Ramp",
+    "available": false
+   },
+   {
+    "name": "Feeding Room",
+    "available": false
+   },
+   {
+    "name": "PD Shops",
+    "available": true,
+    "where": "Food / Restaurant"
+   }
+  ],
+  "lastMile": {
+   "Bicycle Facility": false,
+   "MTC Small Buses": false
+  },
+  "parking": ">  CMRL Parking : A1 & B2 Entrances  (80) (145) (23)",
+  "emergency": {
+   "hospitals": [
+    {
+     "name": "Apollo Speciality Hospital",
+     "distance": "At 2.9 Km"
+    },
+    {
+     "name": "Government Hospital",
+     "distance": "At 800 Mtr"
+    }
+   ],
+   "police station": [
+    {
+     "name": "Police Station",
+     "distance": "B3 Entrance At 300 Mtr"
+    }
+   ],
+   "fire station": [
+    {
+     "name": "Fire Station",
+     "distance": "B3 Entrance At 1.9 Km"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "shenoy-nagar",
+  "url": "https://chennaimetrorail.org/station-information/shenoy-nagar/",
+  "name": "Shenoy Nagar",
+  "code": "SSN",
+  "geo": [
+   13.078704912524804,
+   80.22255957321178
+  ],
+  "entrances": [
+   {
+    "id": "A1",
+    "to": [
+     "Aminjikarai Signal",
+     "Aminjikarai Market",
+     "Sky Walk",
+     "Hande Hospital"
+    ],
+    "access": [
+     "lift",
+     "parking",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "A2",
+    "to": [
+     "Thiru Vi.Ka.Park",
+     "Corporation Regional Office",
+     "Library",
+     "Bus Stop",
+     "Billroth Hospital",
+     "Aminjikarai signal",
+     "Aminjikarai Market",
+     "Sky walk",
+     "Hande Hospital"
+    ],
+    "access": [
+     "escalator",
+     "parking",
+     "staircase"
+    ]
+   },
+   {
+    "id": "A3",
+    "to": [
+     "Government School"
+    ],
+    "access": [
+     "escalator",
+     "parking",
+     "staircase"
+    ]
+   },
+   {
+    "id": "B1",
+    "to": [
+     "Thiru.vi.ka Park",
+     "K3 Police Station",
+     "Skating park",
+     "Sinthamani Signal",
+     "Sai baba Temple",
+     "Towards Anna nagar East"
+    ],
+    "access": [
+     "lift",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "B2",
+    "to": [
+     "Post Office"
+    ],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   },
+   {
+    "id": "B3",
+    "to": [
+     "Thiru.vi.ka Park",
+     "Skating park"
+    ],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   }
+  ],
+  "platforms": [
+   {
+    "no": "1",
+    "towards": "Airport"
+   },
+   {
+    "no": "2",
+    "towards": "Puratchi Thalaivar Dr.M.G.Ramachandran Central Metro"
+   }
+  ],
+  "lifts": [
+   {
+    "kind": "escalator",
+    "no": "1",
+    "floors": "Unpaid Concourse To Street",
+    "at": "B2 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "4",
+    "floors": "Unpaid Concourse To Street",
+    "at": "A3 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "5",
+    "floors": "Unpaid Concourse To Street",
+    "at": "A2 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "8",
+    "floors": "Unpaid Concourse To Street",
+    "at": "B3 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "9",
+    "floors": "Platform To Concourse",
+    "at": "EFO 2"
+   },
+   {
+    "kind": "escalator",
+    "no": "12",
+    "floors": "Platform To Concourse",
+    "at": "EFO 1"
+   },
+   {
+    "kind": "lift",
+    "no": "1",
+    "floors": "Unpaid Concourse To Street",
+    "at": "B1 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "2",
+    "floors": "Unpaid Concourse To Street",
+    "at": "A1 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "3",
+    "floors": "Concourse To Platform",
+    "at": ""
+   }
+  ],
+  "facilities": [
+   {
+    "name": "First Aid Box",
+    "available": true,
+    "where": "Station Control Room"
+   },
+   {
+    "name": "CCTV Survilance",
+    "available": true
+   },
+   {
+    "name": "Rest Room",
+    "available": true,
+    "where": "EFO 2 Side"
+   },
+   {
+    "name": "Drinking Water",
+    "available": true,
+    "where": "Near SCR Paid Area"
+   },
+   {
+    "name": "Fire Alarm",
+    "available": true
+   },
+   {
+    "name": "Lift / Escalator",
+    "available": true
+   },
+   {
+    "name": "Emergency Exit",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Parking",
+    "available": true,
+    "where": "A1 Entrance"
+   },
+   {
+    "name": "Emergency Stop Plunger",
+    "available": true
+   },
+   {
+    "name": "Passenger Information Display System",
+    "available": true
+   },
+   {
+    "name": "Platform Screen Door",
+    "available": true
+   },
+   {
+    "name": "Customer Care Office",
+    "available": true
+   },
+   {
+    "name": "Wheel Chair",
+    "available": true
+   },
+   {
+    "name": "Firemen Entry",
+    "available": true
+   },
+   {
+    "name": "Security Check",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Ticket Counter",
+    "available": true
+   },
+   {
+    "name": "EV Charging Points",
+    "available": true
+   },
+   {
+    "name": "Luggage Ramp",
+    "available": false
+   },
+   {
+    "name": "Feeding Room",
+    "available": false
+   },
+   {
+    "name": "Shops",
+    "available": false
+   }
+  ],
+  "lastMile": {
+   "Bicycle Facility": true,
+   "MTC Small Buses": false
+  },
+  "parking": ">  CMRL Parking : A1, A2, A3 Entrances  (63) (90) (20)",
+  "emergency": {
+   "hospitals": [
+    {
+     "name": "Billroth Hospital",
+     "distance": "Shenoy Nagar At 650 Mtr"
+    }
+   ],
+   "police station": [
+    {
+     "name": "K-3 Police Station",
+     "distance": "Arumbakkam At 1.6 Km"
+    }
+   ],
+   "fire station": [
+    {
+     "name": "Fire Station",
+     "distance": "EVR Road At 2.6 Km"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "sir-thiyagaraya-college-metro",
+  "url": "https://chennaimetrorail.org/station-information/sir-thiyagaraya-college-metro/",
+  "name": "Sir Thiyagaraya College Metro",
+  "code": "STC",
+  "geo": [
+   13.116603083447972,
+   80.28051416843866
+  ],
+  "entrances": [
+   {
+    "id": "E2",
+    "to": [
+     "Sir Thiyagaraya College",
+     "Maharani Theatre",
+     "Bus Stop"
+    ],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   },
+   {
+    "id": "E3",
+    "to": [],
+    "access": [
+     "lift",
+     "parking",
+     "staircase",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "E4",
+    "to": [
+     "Bombay Hotel"
+    ],
+    "access": [
+     "lift",
+     "parking",
+     "staircase",
+     "wheelchair"
+    ]
+   }
+  ],
+  "platforms": [
+   {
+    "no": "1",
+    "towards": "Chennai Airport"
+   },
+   {
+    "no": "2",
+    "towards": "Wimco Nagar Depot Metro"
+   }
+  ],
+  "lifts": [
+   {
+    "kind": "escalator",
+    "no": "3",
+    "floors": "Platform To Concourse",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "4",
+    "floors": "Concourse To Platform",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "7",
+    "floors": "Unpaid Concourse To Street",
+    "at": "E2 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "9",
+    "floors": "Unpaid Concourse to Street",
+    "at": "E2 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "1",
+    "floors": "Concourse to street",
+    "at": "E4 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "2",
+    "floors": "Street to Unpaid Concourse",
+    "at": "E3 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "3",
+    "floors": "Concourse to Platform",
+    "at": ""
+   }
+  ],
+  "facilities": [
+   {
+    "name": "First Aid Box",
+    "available": true
+   },
+   {
+    "name": "CCTV Survilance",
+    "available": true
+   },
+   {
+    "name": "Rest Room",
+    "available": true,
+    "where": "Opp to E2 Entrance Staircase"
+   },
+   {
+    "name": "Drinking Water",
+    "available": true,
+    "where": "Paid Area Concourse Near Entry Gate"
+   },
+   {
+    "name": "Fire Alarm",
+    "available": true
+   },
+   {
+    "name": "Lift / Escalator",
+    "available": true
+   },
+   {
+    "name": "Emergency Exit",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Parking",
+    "available": true,
+    "where": "E3 Entrance Parking"
+   },
+   {
+    "name": "Emergency Stop Plunger",
+    "available": true
+   },
+   {
+    "name": "Passenger Information Display System",
+    "available": true
+   },
+   {
+    "name": "Platform Screen Door",
+    "available": true
+   },
+   {
+    "name": "Customer Care Office",
+    "available": true
+   },
+   {
+    "name": "Wheel Chair",
+    "available": true
+   },
+   {
+    "name": "Firemen Entry",
+    "available": true
+   },
+   {
+    "name": "Security Check",
+    "available": true
+   },
+   {
+    "name": "Differently abled Ticket Counter",
+    "available": true
+   },
+   {
+    "name": "EV Charging Points",
+    "available": true
+   },
+   {
+    "name": "Luggage Ramp",
+    "available": false
+   },
+   {
+    "name": "Feeding Room",
+    "available": false
+   },
+   {
+    "name": "PD Shops",
+    "available": false,
+    "where": "Food/ Restaurant"
+   }
+  ],
+  "lastMile": {
+   "Bicycle Facility": false,
+   "MTC Small Buses": false
+  },
+  "parking": ">  CMRL Parking : E3 & E4 Entrance  (55) (210) (50)",
+  "emergency": {
+   "hospitals": [
+    {
+     "name": "Jyoti Hospital",
+     "distance": "1.2 Km"
+    }
+   ],
+   "police station": [
+    {
+     "name": "H3 Police station",
+     "distance": "0.9 Km"
+    }
+   ],
+   "fire station": [
+    {
+     "name": "Fire Station",
+     "distance": "1.6 Km"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "st-thomas-mount-metro",
+  "url": "https://chennaimetrorail.org/station-information/st-thomas-mount-metro/",
+  "name": "St. Thomas Mount Metro",
+  "code": "SMM",
+  "geo": [
+   12.9952695,
+   80.1988314
+  ],
+  "entrances": [
+   {
+    "id": "A",
+    "to": [],
+    "access": [
+     "escalator",
+     "lift",
+     "parking",
+     "staircase",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "B",
+    "to": [],
+    "access": []
+   }
+  ],
+  "platforms": [],
+  "lifts": [
+   {
+    "kind": "escalator",
+    "no": "3",
+    "floors": "Street To Unpaid Concourse",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "4",
+    "floors": "MRTS To Concourse",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "13",
+    "floors": "Platform 1 To MRTS",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "9",
+    "floors": "Concourse To MRTS",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "17",
+    "floors": "MRTS To Platform 1",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "6",
+    "floors": "Concourse To MRTS",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "14",
+    "floors": "MRTS To Platform 2",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "10",
+    "floors": "MRTS To Concourse",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "18",
+    "floors": "Platform 2 To MRTS",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "01",
+    "floors": "Street To Concourse",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "02",
+    "floors": "Street To Concourse",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "03",
+    "floors": "Concourse To Platform 1",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "04",
+    "floors": "Concourse To Platform 2",
+    "at": ""
+   }
+  ],
+  "facilities": [
+   {
+    "name": "First Aid Box",
+    "available": true,
+    "where": "Station Control Room"
+   },
+   {
+    "name": "CCTV Survilance",
+    "available": true
+   },
+   {
+    "name": "Rest Room",
+    "available": true,
+    "where": "Inside Paid Area"
+   },
+   {
+    "name": "Drinking Water",
+    "available": true,
+    "where": "Near AG's, Paid Area"
+   },
+   {
+    "name": "Fire Alarm",
+    "available": true
+   },
+   {
+    "name": "Lift / Escalator",
+    "available": true
+   },
+   {
+    "name": "Emergency Exit",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Parking",
+    "available": true
+   },
+   {
+    "name": "Emergency Stop Plunger",
+    "available": true
+   },
+   {
+    "name": "Passenger Information Display System",
+    "available": true
+   },
+   {
+    "name": "Platform Screen Door",
+    "available": false
+   },
+   {
+    "name": "Customer Care Office",
+    "available": true
+   },
+   {
+    "name": "Wheel Chair",
+    "available": true
+   },
+   {
+    "name": "Firemen Entry",
+    "available": true,
+    "where": "Emergency Stair Case"
+   },
+   {
+    "name": "Security Check",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Ticket Counter",
+    "available": true
+   },
+   {
+    "name": "EV Charging Points",
+    "available": true
+   },
+   {
+    "name": "Luggage Ramp",
+    "available": false
+   },
+   {
+    "name": "Feeding Room",
+    "available": false
+   },
+   {
+    "name": "Shops",
+    "available": false
+   }
+  ],
+  "lastMile": {
+   "Bicycle Facility": true,
+   "MTC Small Buses": false,
+   "Buggy Service": true
+  },
+  "parking": ">  CMRL Parking : A1 Entrance  (100) (650) (19)",
+  "emergency": {
+   "hospitals": [
+    {
+     "name": "S.P Hospital",
+     "distance": "250 Mtr"
+    },
+    {
+     "name": "G.J Hospital",
+     "distance": "1.4 Km"
+    }
+   ],
+   "police station": [
+    {
+     "name": "S1 Police Station",
+     "distance": "1.3 Km"
+    }
+   ],
+   "fire station": [
+    {
+     "name": "Fire Station",
+     "distance": "SIDCO Industrial Estate At 2.6 Km"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "teynampet",
+  "url": "https://chennaimetrorail.org/station-information/teynampet/",
+  "name": "Teynampet",
+  "code": "STE",
+  "geo": [
+   13.03711844539991,
+   80.24551377789689
+  ],
+  "entrances": [
+   {
+    "id": "A1",
+    "to": [
+     "Eldams Road",
+     "Food Inspection Unit",
+     "Intellecutal Property Appellate Board",
+     "Defence Estate Office"
+    ],
+    "access": [
+     "lift",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "A2",
+    "to": [
+     "Eldams Road",
+     "Food Inspection Unit",
+     "Intellecutal Property Appellate Board",
+     "Defence Estate Office"
+    ],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   },
+   {
+    "id": "A3",
+    "to": [
+     "Pondy Bazar",
+     "T.Nagar",
+     "Controller Of Defence Account Office",
+     "Tamil Nadu Information Commission",
+     "Alaiyamman Kovil Street"
+    ],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   },
+   {
+    "id": "B1",
+    "to": [
+     "Cenotaph Road",
+     "Alwarpet",
+     "MTC BUS Stand ( Towards Saidapet )",
+     "Apollo Hospital",
+     "SIET college",
+     "Kavignar Bharathi Dasan road"
+    ],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   },
+   {
+    "id": "B2",
+    "to": [
+     "Metro Parking",
+     "MTC BUS Stand ( Towards Central )",
+     "Balmer Lawrie & Co",
+     "Indian Oil Corporation",
+     "Raintree",
+     "Rangoon Street"
+    ],
+    "access": [
+     "lift",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "B3",
+    "to": [
+     "Metro Parking",
+     "MTC BUS Stand ( Towards Central )",
+     "Balmer Lawrie & Co",
+     "Indian Oil Corporation",
+     "Raintree",
+     "Rangoon Street"
+    ],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   }
+  ],
+  "platforms": [
+   {
+    "no": "1",
+    "towards": "Chennai Airport"
+   },
+   {
+    "no": "2",
+    "towards": "Wimco Nagar Depot Metro"
+   }
+  ],
+  "lifts": [
+   {
+    "kind": "escalator",
+    "no": "2",
+    "floors": "Street To Unpaid Concourse",
+    "at": "A2 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "3",
+    "floors": "Street To Unpaid Concourse",
+    "at": "B1 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "4",
+    "floors": "Street To Intermediate",
+    "at": "B1 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "5",
+    "floors": "Street To Unpaid Concourse",
+    "at": "B3 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "6",
+    "floors": "Street To Unpaid Concourse",
+    "at": "A3 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "8",
+    "floors": "Concourse To Platform",
+    "at": "EFO 02"
+   },
+   {
+    "kind": "escalator",
+    "no": "11",
+    "floors": "Concourse To Platform",
+    "at": "EFO 01"
+   },
+   {
+    "kind": "lift",
+    "no": "1",
+    "floors": "Concourse To Street",
+    "at": "A1 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "2",
+    "floors": "Concourse To Street",
+    "at": "B2 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "3",
+    "floors": "Near station control room",
+    "at": ""
+   }
+  ],
+  "facilities": [
+   {
+    "name": "First Aid Box",
+    "available": true,
+    "where": "At Station Control Room"
+   },
+   {
+    "name": "CCTV Survilance",
+    "available": true
+   },
+   {
+    "name": "Rest Room",
+    "available": true,
+    "where": "At concourse level towards A3 entrance side"
+   },
+   {
+    "name": "Drinking Water",
+    "available": true,
+    "where": "Near SCR"
+   },
+   {
+    "name": "Fire Alarm",
+    "available": true
+   },
+   {
+    "name": "Lift / Escalator",
+    "available": true
+   },
+   {
+    "name": "Emergency Exit",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Parking",
+    "available": true,
+    "where": "At B2 Entrance"
+   },
+   {
+    "name": "Emergency Stop Plunger",
+    "available": true
+   },
+   {
+    "name": "Passenger Information Display System",
+    "available": true
+   },
+   {
+    "name": "Platform Screen Door",
+    "available": true
+   },
+   {
+    "name": "Customer Care Office",
+    "available": true
+   },
+   {
+    "name": "Wheel Chair",
+    "available": true
+   },
+   {
+    "name": "Firemen Entry",
+    "available": true
+   },
+   {
+    "name": "Security Check",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Ticket Counter",
+    "available": true
+   },
+   {
+    "name": "EV Charging Points",
+    "available": false
+   },
+   {
+    "name": "Luggage Ramp",
+    "available": false
+   },
+   {
+    "name": "Feeding Room",
+    "available": false
+   },
+   {
+    "name": "PD Shops",
+    "available": false
+   }
+  ],
+  "lastMile": {
+   "Bicycle Facility": true,
+   "MTC Small Buses": false
+  },
+  "parking": ">  CMRL Parking : B2 Entrance  (16) (25) (10)",
+  "emergency": {
+   "hospitals": [
+    {
+     "name": "Apollo Speciality Hospital",
+     "distance": "At 450 Mtr"
+    },
+    {
+     "name": "Venkateswara Hospitals",
+     "distance": "At 1 Km"
+    }
+   ],
+   "police station": [
+    {
+     "name": "Police Station",
+     "distance": "A3 Entrances At 450 Mtr"
+    }
+   ],
+   "fire station": [
+    {
+     "name": "Fire Station",
+     "distance": "At 1.2 Km Towards AGDMS"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "thirumangalam",
+  "url": "https://chennaimetrorail.org/station-information/thirumangalam/",
+  "name": "Thirumangalam",
+  "code": "STI",
+  "geo": [
+   13.0852626,
+   80.201574
+  ],
+  "entrances": [
+   {
+    "id": "A1",
+    "to": [
+     "Kora Food Street",
+     "Poorvika Mobile Shop"
+    ],
+    "access": [
+     "lift",
+     "parking",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "A2",
+    "to": [
+     "Kora Food Street",
+     "Poorvika Mobile Shop"
+    ],
+    "access": [
+     "escalator",
+     "parking",
+     "staircase"
+    ]
+   },
+   {
+    "id": "A3",
+    "to": [
+     "Karthik Tiffin Centre",
+     "IAS Academy",
+     "Sundaram Medical foundation",
+     "GST Office",
+     "Bus Stop Towards Ambattur"
+    ],
+    "access": [
+     "escalator",
+     "parking",
+     "staircase"
+    ]
+   },
+   {
+    "id": "A4",
+    "to": [
+     "Metro Water",
+     "Bus Stop Towards Ambattur"
+    ],
+    "access": [
+     "lift",
+     "parking",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "B1",
+    "to": [
+     "GRT Jewellery",
+     "Lalitha Jewellery",
+     "ARV Jewellery",
+     "Towards Koyambedu",
+     "VR Mall"
+    ],
+    "access": [
+     "staircase"
+    ]
+   },
+   {
+    "id": "B2",
+    "to": [
+     "Bus Stop",
+     "Kotak Mahindra Bank",
+     "SBOA School",
+     "LEO School"
+    ],
+    "access": [
+     "escalator",
+     "parking",
+     "staircase"
+    ]
+   }
+  ],
+  "platforms": [
+   {
+    "no": "1",
+    "towards": "Chennai Airport"
+   },
+   {
+    "no": "2",
+    "towards": "Puratchi Thalaivar Dr.M.G.Ramachandran Central Metro"
+   }
+  ],
+  "lifts": [
+   {
+    "kind": "escalator",
+    "no": "3",
+    "floors": "Street to Unpaid Concourse",
+    "at": "A3 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "4",
+    "floors": "Street to Unpaid Concourse",
+    "at": "A2 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "6",
+    "floors": "Street to Unpaid Concourse",
+    "at": "B2 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "8",
+    "floors": "Concourse To Platform",
+    "at": "EFO 02"
+   },
+   {
+    "kind": "escalator",
+    "no": "11",
+    "floors": "Concourse To Platform",
+    "at": "EFO 01"
+   },
+   {
+    "kind": "lift",
+    "no": "01",
+    "floors": "Street to Unpaid Concourse",
+    "at": "A4 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "02",
+    "floors": "Street to Unpaid Concourse",
+    "at": "A1 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "03",
+    "floors": "Concourse To Platform",
+    "at": ""
+   }
+  ],
+  "facilities": [
+   {
+    "name": "First Aid Box",
+    "available": true,
+    "where": "Station Control Room"
+   },
+   {
+    "name": "CCTV Survilance",
+    "available": true,
+    "where": "-"
+   },
+   {
+    "name": "Rest Room",
+    "available": true,
+    "where": "Opp to A3, A4 Entrance Frisking"
+   },
+   {
+    "name": "Drinking Water",
+    "available": true,
+    "where": "Near SCR"
+   },
+   {
+    "name": "Fire Alarm",
+    "available": true,
+    "where": "-"
+   },
+   {
+    "name": "Lift / Escalator",
+    "available": true,
+    "where": "-"
+   },
+   {
+    "name": "Emergency Exit",
+    "available": true,
+    "where": "-"
+   },
+   {
+    "name": "Differently Abled parking",
+    "available": true,
+    "where": "A4 Entrance"
+   },
+   {
+    "name": "Emergency Stop Plunger",
+    "available": true
+   },
+   {
+    "name": "Passenger Information Display System",
+    "available": true
+   },
+   {
+    "name": "Platform Screen Door",
+    "available": true
+   },
+   {
+    "name": "Customer Care Office",
+    "available": true
+   },
+   {
+    "name": "Wheel Chair",
+    "available": true
+   },
+   {
+    "name": "Firemen Entry",
+    "available": true
+   },
+   {
+    "name": "Security Check",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Ticket Counter",
+    "available": true
+   },
+   {
+    "name": "EV Charging Points",
+    "available": true
+   },
+   {
+    "name": "Luggage Ramp",
+    "available": false
+   },
+   {
+    "name": "Feeding Room",
+    "available": false
+   },
+   {
+    "name": "Shops",
+    "available": true
+   }
+  ],
+  "lastMile": {
+   "Bicycle Facility": true,
+   "MTC Small Buses": false
+  },
+  "parking": ">  CMRL Parking : -  (50) (2585) (35)",
+  "emergency": {
+   "hospitals": [
+    {
+     "name": "IK Hospital",
+     "distance": "650 Mtr"
+    },
+    {
+     "name": "MMM Hospital",
+     "distance": "2 Km"
+    },
+    {
+     "name": "Sundaram Medical Foundation Hospital",
+     "distance": "1.3 Km"
+    },
+    {
+     "name": "Cheriyan Heart Foundation",
+     "distance": "2 Km"
+    }
+   ],
+   "police station": [
+    {
+     "name": "V5 Police Station",
+     "distance": "1.3 Km"
+    }
+   ],
+   "fire station": [
+    {
+     "name": "JJ Nagar Towards Mogappair",
+     "distance": "2.1 Km"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "thiruvotriyur-metro",
+  "url": "https://chennaimetrorail.org/station-information/thiruvotriyur-metro/",
+  "name": "Thiruvotriyur Metro",
+  "code": "STV",
+  "geo": [
+   13.179829282695415,
+   80.29693394845347
+  ],
+  "entrances": [
+   {
+    "id": "E2",
+    "to": [
+     "Thiruvotriyur Bus Depot",
+     "Towards Thiruvotriyur Bus Stand",
+     "BSNL",
+     "Jai Gopal Garodia Gvt Hr Sec School"
+    ],
+    "access": [
+     "escalator",
+     "lift",
+     "parking",
+     "staircase",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "E3",
+    "to": [
+     "TNEB Office",
+     "Nilgris",
+     "Royal Enfield Motor Factory",
+     "Carborundum Universal Limited",
+     "Kavi Bharathi Vidyalaya",
+     "Vellayan Chettiyar Hr Sec School",
+     "Maharishi Vidya Mandir"
+    ],
+    "access": [
+     "lift",
+     "staircase",
+     "wheelchair"
+    ]
+   }
+  ],
+  "platforms": [
+   {
+    "no": "1",
+    "towards": "Chennai Airport"
+   },
+   {
+    "no": "2",
+    "towards": "Wimco Nagar Depot Metro"
+   }
+  ],
+  "lifts": [
+   {
+    "kind": "escalator",
+    "no": "3",
+    "floors": "Paid Concourse To Platform-02",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "4",
+    "floors": "Platform-02 To Paid Concourse",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "5",
+    "floors": "Paid Concourse To Platform-01",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "6",
+    "floors": "Platform-01 To Paid Concourse",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "9",
+    "floors": "Street To Concourse",
+    "at": "E2 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "1",
+    "floors": "Concourse To Platform 02",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "2",
+    "floors": "Concourse To Platform 01",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "3",
+    "floors": "Concourse to Street",
+    "at": "E2 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "4",
+    "floors": "Concourse to Street",
+    "at": "E3 Entrance"
+   }
+  ],
+  "facilities": [
+   {
+    "name": "First Aid Box",
+    "available": true,
+    "where": "At Station Control Room"
+   },
+   {
+    "name": "CCTV Survilance",
+    "available": true
+   },
+   {
+    "name": "Rest Room",
+    "available": true,
+    "where": "Both Platform"
+   },
+   {
+    "name": "Drinking Water",
+    "available": true,
+    "where": "Near SCR"
+   },
+   {
+    "name": "Fire Alarm",
+    "available": true
+   },
+   {
+    "name": "Lift / Escalator",
+    "available": true
+   },
+   {
+    "name": "Emergency Exit",
+    "available": false
+   },
+   {
+    "name": "Differently abled parking",
+    "available": true,
+    "where": "E2 Entrance"
+   },
+   {
+    "name": "Emergency Stop Plunger",
+    "available": true
+   },
+   {
+    "name": "Passenger Information Display System",
+    "available": true
+   },
+   {
+    "name": "Platform Screen Door",
+    "available": false
+   },
+   {
+    "name": "Customer Care Office",
+    "available": true
+   },
+   {
+    "name": "Wheel Chair",
+    "available": true
+   },
+   {
+    "name": "Firemen Entry",
+    "available": false
+   },
+   {
+    "name": "Security Check",
+    "available": true
+   },
+   {
+    "name": "Differently abled Ticket Counter",
+    "available": false
+   },
+   {
+    "name": "EV Charging Points",
+    "available": false
+   },
+   {
+    "name": "Luggage Ramp",
+    "available": false
+   },
+   {
+    "name": "Feeding Room",
+    "available": false
+   },
+   {
+    "name": "Shops",
+    "available": false
+   }
+  ],
+  "lastMile": {
+   "Bicycle Facility": false,
+   "MTC Small buses": false
+  },
+  "parking": ">  CMRL Parking : E2 Entrances  (00) (110) (28)",
+  "emergency": {
+   "hospitals": [
+    {
+     "name": "Sugam Hospital",
+     "distance": "900 Mtr"
+    },
+    {
+     "name": "Aakash Hospital",
+     "distance": "400 Mtr"
+    }
+   ],
+   "police station": [
+    {
+     "name": "H8 Police Station",
+     "distance": "2.2 Km"
+    }
+   ],
+   "fire station": [
+    {
+     "name": "Fire Station",
+     "distance": "2.3 Km"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "thiruvottriyur-theradi-metro",
+  "url": "https://chennaimetrorail.org/station-information/thiruvottriyur-theradi-metro/",
+  "name": "Thiruvottriyur Theradi Metro",
+  "code": "STT",
+  "geo": [
+   13.159873210723175,
+   80.29982707479635
+  ],
+  "entrances": [
+   {
+    "id": "E1",
+    "to": [
+     "Vadivudaiamman Temple",
+     "Bus Stop",
+     "Tiruvottiyur Railway Station",
+     "Post office",
+     "Park",
+     "Gov. Arts and science College"
+    ],
+    "access": [
+     "lift",
+     "parking",
+     "staircase",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "E2",
+    "to": [
+     "Ellaiyamman Temple",
+     "Bus stop",
+     "The A2B Hotel",
+     "N8 Beach"
+    ],
+    "access": [
+     "lift",
+     "parking",
+     "staircase",
+     "wheelchair"
+    ]
+   }
+  ],
+  "platforms": [
+   {
+    "no": "1",
+    "towards": "Chennai Airport"
+   },
+   {
+    "no": "2",
+    "towards": "Wimco Nagar Depot Metro"
+   }
+  ],
+  "lifts": [
+   {
+    "kind": "lift",
+    "no": "1",
+    "floors": "Street to Platform Unpaid Area",
+    "at": "E1 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "2",
+    "floors": "Street to Platform Unpaid Area",
+    "at": "E1 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "3",
+    "floors": "Street to Platform Unpaid Area",
+    "at": "E2 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "4",
+    "floors": "Street to Platform Unpaid Area",
+    "at": "E2 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "5",
+    "floors": "Street to Platform Unpaid Area",
+    "at": "E1 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "7",
+    "floors": "Street to Platform Unpaid Area",
+    "at": "E2 Entrance"
+   }
+  ],
+  "facilities": [
+   {
+    "name": "First Aid Box",
+    "available": true
+   },
+   {
+    "name": "CCTV survilance",
+    "available": true
+   },
+   {
+    "name": "Rest Room",
+    "available": true,
+    "where": "SCR Back Side At Platform 1"
+   },
+   {
+    "name": "Drinking Water",
+    "available": true,
+    "where": "Near SCR"
+   },
+   {
+    "name": "Fire Alarm",
+    "available": true
+   },
+   {
+    "name": "Lift / Escalator",
+    "available": true,
+    "where": "Lifts Only"
+   },
+   {
+    "name": "Emergency Exit",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Parking",
+    "available": true,
+    "where": "E1 & E2 Entrance Parking"
+   },
+   {
+    "name": "Emergency Stop Plunger",
+    "available": true
+   },
+   {
+    "name": "Passenger Information Display System",
+    "available": true
+   },
+   {
+    "name": "Platform Screen Door",
+    "available": false
+   },
+   {
+    "name": "Customer Care Office",
+    "available": true
+   },
+   {
+    "name": "Wheel Chair",
+    "available": true
+   },
+   {
+    "name": "Firemen Entry",
+    "available": true
+   },
+   {
+    "name": "Security Check",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Ticket Counter",
+    "available": false
+   },
+   {
+    "name": "EV Charging Points",
+    "available": false
+   },
+   {
+    "name": "Luggage Ramp",
+    "available": false
+   },
+   {
+    "name": "Feeding Room",
+    "available": false
+   },
+   {
+    "name": "Shops",
+    "available": false
+   }
+  ],
+  "lastMile": {
+   "Bicycle Facility": false,
+   "MTC Small Buses": false
+  },
+  "parking": ">  CMRL Parking : E1 & E2 Entrance  (00) (190) (25)",
+  "emergency": {
+   "hospitals": [
+    {
+     "name": "Sugam Hospital",
+     "distance": "2 Km"
+    },
+    {
+     "name": "SSS Hospital",
+     "distance": "500 Mtr"
+    }
+   ],
+   "police station": [
+    {
+     "name": "H8 - Tiruvottiyur Police Station",
+     "distance": "1.5 Km"
+    }
+   ],
+   "fire station": [
+    {
+     "name": "Fire Station",
+     "distance": "2 Km"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "thousand-lights",
+  "url": "https://chennaimetrorail.org/station-information/thousand-lights/",
+  "name": "Thousand Lights",
+  "code": "STL",
+  "geo": [
+   13.058127062978048,
+   80.25575347373342
+  ],
+  "entrances": [
+   {
+    "id": "A1",
+    "to": [
+     "Bus Stop"
+    ],
+    "access": [
+     "escalator"
+    ]
+   },
+   {
+    "id": "A2",
+    "to": [
+     "Express Avenue",
+     "LIC"
+    ],
+    "access": [
+     "staircase"
+    ]
+   },
+   {
+    "id": "A3",
+    "to": [
+     "Express Avenue",
+     "LIC"
+    ],
+    "access": [
+     "lift",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "A4",
+    "to": [
+     "Prestige Zackria Metropolitan",
+     "Spencer Plaza",
+     "TNEB"
+    ],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   },
+   {
+    "id": "B1",
+    "to": [],
+    "access": [
+     "staircase"
+    ]
+   },
+   {
+    "id": "B2",
+    "to": [
+     "Apollo Hospital",
+     "British Council",
+     "Bus stop",
+     "Ibis Hotel",
+     "Towards Greams Road"
+    ],
+    "access": [
+     "staircase"
+    ]
+   },
+   {
+    "id": "B3",
+    "to": [
+     "Apollo Hospital",
+     "British Council",
+     "Bus stop",
+     "Ibis Hotel",
+     "Towards Greams Road"
+    ],
+    "access": [
+     "lift",
+     "wheelchair"
+    ]
+   }
+  ],
+  "platforms": [
+   {
+    "no": "1",
+    "towards": "Chennai Airport"
+   },
+   {
+    "no": "2",
+    "towards": "Wimco Nagar Depot Metro"
+   }
+  ],
+  "lifts": [
+   {
+    "kind": "escalator",
+    "no": "1",
+    "floors": "Concourse to Street",
+    "at": "A1 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "5",
+    "floors": "Concourse to Street",
+    "at": "A4 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "6",
+    "floors": "Concourse to Street",
+    "at": "A4 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "7",
+    "floors": "Platform to Concourse",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "10",
+    "floors": "Platform to Concourse",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "1",
+    "floors": "Concourse to street",
+    "at": "A3 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "2",
+    "floors": "Concourse to street",
+    "at": "B3 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "3",
+    "floors": "Concourse to Platform near to SCR",
+    "at": ""
+   }
+  ],
+  "facilities": [
+   {
+    "name": "First Aid Box",
+    "available": true,
+    "where": "At Station Control Room"
+   },
+   {
+    "name": "CCTV Survilance",
+    "available": true
+   },
+   {
+    "name": "Rest Room",
+    "available": true,
+    "where": "Opp to EFO-02 COUNTER"
+   },
+   {
+    "name": "Drinking Water",
+    "available": true,
+    "where": "Near LIFT -03"
+   },
+   {
+    "name": "Fire Alarm",
+    "available": true
+   },
+   {
+    "name": "Lift / Escalator",
+    "available": true
+   },
+   {
+    "name": "Emergency Exit",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Parking",
+    "available": true
+   },
+   {
+    "name": "Emergency Stop Plunger",
+    "available": true
+   },
+   {
+    "name": "Passenger Information Display System",
+    "available": true
+   },
+   {
+    "name": "Platform Screen Door",
+    "available": true
+   },
+   {
+    "name": "Customer Care Office",
+    "available": true
+   },
+   {
+    "name": "Wheel Chair",
+    "available": true
+   },
+   {
+    "name": "Firemen Entry",
+    "available": true
+   },
+   {
+    "name": "Security Check",
+    "available": true
+   },
+   {
+    "name": "Differently abled Ticket Counter",
+    "available": true
+   },
+   {
+    "name": "EV Charging Points",
+    "available": false
+   },
+   {
+    "name": "Luggage Ramp",
+    "available": false
+   },
+   {
+    "name": "Feeding Room",
+    "available": false
+   },
+   {
+    "name": "PD Shops",
+    "available": true,
+    "where": "Food/ Restaurant"
+   }
+  ],
+  "lastMile": {
+   "Bicycle Facility": false,
+   "MTC Small buses": false
+  },
+  "parking": ">  CMRL Parking : B1 Entrance  (00) (45) (10)",
+  "emergency": {
+   "hospitals": [
+    {
+     "name": "Apollo Specility Hospital",
+     "distance": "1 Km"
+    },
+    {
+     "name": "Vasanthi Hospital",
+     "distance": "1 Km"
+    }
+   ],
+   "police station": [
+    {
+     "name": "F4 Police Station",
+     "distance": "2.3 Km"
+    }
+   ],
+   "fire station": [
+    {
+     "name": "Triplicane Fire station",
+     "distance": "2.3 Km"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "tollgate-metro",
+  "url": "https://chennaimetrorail.org/station-information/tollgate-metro/",
+  "name": "Tollgate Metro",
+  "code": "STG",
+  "geo": [
+   13.143524111086228,
+   80.2937444747962
+  ],
+  "entrances": [
+   {
+    "id": "E1",
+    "to": [
+     "Post Office",
+     "Thangam Mahal",
+     "UCO BANK & Sriram Finance Ltd"
+    ],
+    "access": [
+     "lift",
+     "parking",
+     "staircase",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "E2",
+    "to": [
+     "ESI Hospital",
+     "Thangal Bus Stop",
+     "CISF & Port Trust Housing Colony",
+     "CSI Inba Yesu Alaiyam",
+     "SVS Oil Mills"
+    ],
+    "access": [
+     "staircase"
+    ]
+   },
+   {
+    "id": "E3",
+    "to": [
+     "Tollgate Metro Bus Depot",
+     "ESI Hospital",
+     "Thangal Bus Stop",
+     "N4 Beach",
+     "Kasimedu Fish Market",
+     "CSI Inba Yesu Alaiyam",
+     "SVS Oil Mills"
+    ],
+    "access": [
+     "escalator",
+     "lift",
+     "staircase",
+     "wheelchair"
+    ]
+   }
+  ],
+  "platforms": [
+   {
+    "no": "1",
+    "towards": "Chennai Airport"
+   },
+   {
+    "no": "2",
+    "towards": "Wimco Nagar Depot Metro"
+   }
+  ],
+  "lifts": [
+   {
+    "kind": "escalator",
+    "no": "3",
+    "floors": "Platform 01 To Concourse",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "4",
+    "floors": "Platform 02 To concourse",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "5",
+    "floors": "Concourse To platform 01",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "6",
+    "floors": "Concourse To platform 02",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "9",
+    "floors": "Street level To Concourse",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "1",
+    "floors": "Concourse To Platform 02",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "2",
+    "floors": "Concourse To Platform 01",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "3",
+    "floors": "Street level To Concourse",
+    "at": "E1 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "4",
+    "floors": "Street level To Concourse",
+    "at": ""
+   }
+  ],
+  "facilities": [
+   {
+    "name": "First Aid Box",
+    "available": true
+   },
+   {
+    "name": "CCTV survilance",
+    "available": true
+   },
+   {
+    "name": "Rest Room",
+    "available": true,
+    "where": "Platform 1 & 2"
+   },
+   {
+    "name": "Drinking Water",
+    "available": true,
+    "where": "Near scr"
+   },
+   {
+    "name": "Fire Alarm",
+    "available": true
+   },
+   {
+    "name": "Lift / Escalator",
+    "available": true
+   },
+   {
+    "name": "Emergency Exit",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Parking",
+    "available": true,
+    "where": "E1 Entrance"
+   },
+   {
+    "name": "Emergency Stop Plunger",
+    "available": true
+   },
+   {
+    "name": "Passenger Information Display System",
+    "available": true
+   },
+   {
+    "name": "Platform Screen Door",
+    "available": false
+   },
+   {
+    "name": "Customer Care Office",
+    "available": true
+   },
+   {
+    "name": "Wheel Chair",
+    "available": true
+   },
+   {
+    "name": "Firemen Entry",
+    "available": false
+   },
+   {
+    "name": "Security Check",
+    "available": true
+   },
+   {
+    "name": "Differently abled Ticket Counter",
+    "available": false
+   },
+   {
+    "name": "EV Charging Points",
+    "available": false
+   },
+   {
+    "name": "Luggage Ramp",
+    "available": false
+   },
+   {
+    "name": "Feeding Room",
+    "available": false
+   },
+   {
+    "name": "Shops",
+    "available": false
+   }
+  ],
+  "lastMile": {
+   "Bicycle Facility": false,
+   "MTC Small Buses": false
+  },
+  "parking": ">  CMRL Parking : E1 Entrance  (00) (120) (10)",
+  "emergency": {
+   "hospitals": [
+    {
+     "name": "New Leela speciality Hospital",
+     "distance": "500 Mtr"
+    },
+    {
+     "name": "Vandana Hospital",
+     "distance": "600 Mtr"
+    }
+   ],
+   "police station": [
+    {
+     "name": "New Washermenpet Police Station",
+     "distance": "2.0 Km"
+    }
+   ],
+   "fire station": [
+    {
+     "name": "Fire Station",
+     "distance": "2.5 Km"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "tondiarpet-metro",
+  "url": "https://chennaimetrorail.org/station-information/tondiarpet-metro/",
+  "name": "Tondiarpet Metro",
+  "code": "STR",
+  "geo": [
+   13.124325437205261,
+   80.28611267507907
+  ],
+  "entrances": [
+   {
+    "id": "E1",
+    "to": [
+     "Akasthya Apartments"
+    ],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   },
+   {
+    "id": "E2",
+    "to": [],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   },
+   {
+    "id": "E3",
+    "to": [
+     "Bus Stop"
+    ],
+    "access": [
+     "escalator",
+     "lift",
+     "parking",
+     "staircase",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "E4",
+    "to": [
+     "H3 Police Station",
+     "parking availability"
+    ],
+    "access": [
+     "lift",
+     "staircase",
+     "wheelchair"
+    ]
+   }
+  ],
+  "platforms": [
+   {
+    "no": "1",
+    "towards": "Chennai Airport"
+   },
+   {
+    "no": "2",
+    "towards": "Wimco Nagar Depot Metro"
+   }
+  ],
+  "lifts": [
+   {
+    "kind": "lift",
+    "no": "1",
+    "floors": "Street level to concourse",
+    "at": "E4 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "2",
+    "floors": "Street level to concourse",
+    "at": "E3 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "3",
+    "floors": "Platform to Concourse",
+    "at": "Concourse Middle"
+   },
+   {
+    "kind": "escalator",
+    "no": "3",
+    "floors": "Platform to Concourse",
+    "at": "Near EFO-02"
+   },
+   {
+    "kind": "escalator",
+    "no": "4",
+    "floors": "Concourse to Platform",
+    "at": "Near EFO-02"
+   },
+   {
+    "kind": "escalator",
+    "no": "8",
+    "floors": "Concourse to Street",
+    "at": "E1 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "10",
+    "floors": "Concourse to Street",
+    "at": "E2 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "11",
+    "floors": "Concourse to Street",
+    "at": "E3 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "12",
+    "floors": "Street level to concourse",
+    "at": "E3 Entrance"
+   }
+  ],
+  "facilities": [
+   {
+    "name": "First Aid Box",
+    "available": true,
+    "where": "Station Control Room"
+   },
+   {
+    "name": "CCTV Survilance",
+    "available": true
+   },
+   {
+    "name": "Rest Room",
+    "available": true,
+    "where": "Concourse Middle"
+   },
+   {
+    "name": "Drinking Water",
+    "available": true,
+    "where": "Opposite SCR"
+   },
+   {
+    "name": "Fire Alarm",
+    "available": true
+   },
+   {
+    "name": "Lift / Escalator",
+    "available": true
+   },
+   {
+    "name": "Emergency Exit",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Parking",
+    "available": true,
+    "where": "E3 Entrance"
+   },
+   {
+    "name": "Emergency Stop Plunger",
+    "available": true
+   },
+   {
+    "name": "Passenger Information Display System",
+    "available": true
+   },
+   {
+    "name": "Platform Screen Door",
+    "available": true
+   },
+   {
+    "name": "Customer Care Office",
+    "available": true
+   },
+   {
+    "name": "Wheel Chair",
+    "available": true
+   },
+   {
+    "name": "Firemen Entry",
+    "available": true
+   },
+   {
+    "name": "Security Check",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Ticket Counter",
+    "available": false
+   },
+   {
+    "name": "EV Charging Points",
+    "available": false
+   },
+   {
+    "name": "Luggage Ramp",
+    "available": false
+   },
+   {
+    "name": "Feeding Room",
+    "available": false
+   },
+   {
+    "name": "PD Shops",
+    "available": false
+   }
+  ],
+  "lastMile": {
+   "Bicycle Facility": false,
+   "MTC Small Buses": false
+  },
+  "parking": ">  CMRL Parking : E3 & E4 Entrance  (00) (300) (10)",
+  "emergency": {
+   "hospitals": [
+    {
+     "name": "Apollo Speciality Hospital",
+     "distance": "1 Km"
+    },
+    {
+     "name": "Venkateswara Hospitals At",
+     "distance": "1 Km"
+    }
+   ],
+   "police station": [
+    {
+     "name": "Police Station",
+     "distance": "E1 & E4 entrance 200 Mtr"
+    }
+   ],
+   "fire station": [
+    {
+     "name": "Fire Station",
+     "distance": "E4 Entrance Thiyagaraya College Metro At 400 Mtrs"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "vadapalani",
+  "url": "https://chennaimetrorail.org/station-information/vadapalani/",
+  "name": "Vadapalani",
+  "code": "SVA",
+  "geo": [
+   13.050118448188027,
+   80.2054053769342
+  ],
+  "entrances": [
+   {
+    "id": "A",
+    "to": [
+     "SIMS Hospital",
+     "Vijaya Hospital"
+    ],
+    "access": [
+     "escalator",
+     "lift",
+     "staircase",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "B",
+    "to": [
+     "NEXUS Mall",
+     "Vadapalani Bus Depot",
+     "Vijaya Hospital"
+    ],
+    "access": [
+     "escalator",
+     "lift",
+     "parking",
+     "staircase",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "C",
+    "to": [
+     "Murugan Temple",
+     "Vadapalani Post Office",
+     "Aarthi Scans"
+    ],
+    "access": [
+     "lift",
+     "staircase",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "D",
+    "to": [
+     "Murugan Temple",
+     "Vadapalani Post Office",
+     "Aarthi Scans"
+    ],
+    "access": [
+     "lift",
+     "parking",
+     "staircase",
+     "wheelchair"
+    ]
+   }
+  ],
+  "platforms": [
+   {
+    "no": "1",
+    "towards": "Chennai Airport & St.Thomas Mount"
+   },
+   {
+    "no": "2",
+    "towards": "Puratchi Thalaivar Dr.M.G.Ramachandran Central Metro"
+   }
+  ],
+  "lifts": [
+   {
+    "kind": "escalator",
+    "no": "E 01",
+    "floors": "Street To Unpaid Concourse",
+    "at": "A & B Entrances"
+   },
+   {
+    "kind": "escalator",
+    "no": "E 04",
+    "floors": "Concourse To Unpaid Link Bridge",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "E 05",
+    "floors": "Link Bridge To Paid Platform 2",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "E 06",
+    "floors": "Link Bridge To Paid Platform 1",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "L 01",
+    "floors": "Street To Unpaid Link Bridge",
+    "at": "A & B Entrances"
+   },
+   {
+    "kind": "lift",
+    "no": "L 06",
+    "floors": "Link Bridge To Paid Platform 2",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "L 07",
+    "floors": "Link Bridge To Paid Platform 1",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "L 08",
+    "floors": "Street To Unpaid Link Bridge",
+    "at": "C & D Entrances"
+   }
+  ],
+  "facilities": [
+   {
+    "name": "First Aid Box",
+    "available": true,
+    "where": "Station Control Room"
+   },
+   {
+    "name": "CCTV Survilance",
+    "available": true,
+    "where": "-"
+   },
+   {
+    "name": "Rest Room",
+    "available": true
+   },
+   {
+    "name": "Drinking Water",
+    "available": true
+   },
+   {
+    "name": "Fire Alarm",
+    "available": true
+   },
+   {
+    "name": "Lift / Escalator",
+    "available": true
+   },
+   {
+    "name": "Emergency Exit",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Parking",
+    "available": true
+   },
+   {
+    "name": "Emergency Stop Plunger",
+    "available": true
+   },
+   {
+    "name": "Passenger Information Display System",
+    "available": true
+   },
+   {
+    "name": "Platform Screen Door",
+    "available": false
+   },
+   {
+    "name": "Customer Care Office",
+    "available": true
+   },
+   {
+    "name": "Wheel Chair",
+    "available": true
+   },
+   {
+    "name": "Firemen Entry",
+    "available": true
+   },
+   {
+    "name": "Security Check",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Ticket Counter",
+    "available": true
+   },
+   {
+    "name": "EV Charging Points",
+    "available": false
+   },
+   {
+    "name": "Luggage Ramp",
+    "available": false
+   },
+   {
+    "name": "Shops",
+    "available": true
+   }
+  ],
+  "lastMile": {
+   "Bicycle Facility": true,
+   "MTC Small Buses": false
+  },
+  "parking": ">  CMRL Parking : Entrance B, C & D  (0) (555) (40)",
+  "emergency": {
+   "hospitals": [
+    {
+     "name": "SIMS Hospital",
+     "distance": "200 Mtr"
+    }
+   ],
+   "police station": [
+    {
+     "name": "R8 Police Station - Vadapalani",
+     "distance": "200 Mtr"
+    }
+   ],
+   "fire station": [
+    {
+     "name": "Nearest Fire Station At Ashok Nagar",
+     "distance": "2.5 Km"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "washermenpet-metro",
+  "url": "https://chennaimetrorail.org/station-information/washermenpet-metro/",
+  "name": "Washermenpet Metro",
+  "code": "SWA",
+  "geo": [
+   13.126228366401827,
+   80.24298906980071
+  ],
+  "entrances": [
+   {
+    "id": "A1",
+    "to": [
+     "Suburban Railway Station",
+     "H1 Police Station"
+    ],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   },
+   {
+    "id": "A2",
+    "to": [
+     "Dakshinamoorthy Kovil",
+     "Railway Quarters"
+    ],
+    "access": [
+     "lift",
+     "parking",
+     "staircase",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "B1",
+    "to": [],
+    "access": [
+     "lift",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "B2",
+    "to": [
+     "Mint Bus Terminus",
+     "Mc Street - Whole Sale Textile Shop",
+     "Stanley Govt Hospital"
+    ],
+    "access": [
+     "escalator",
+     "parking",
+     "staircase"
+    ]
+   },
+   {
+    "id": "B3",
+    "to": [],
+    "access": [
+     "escalator",
+     "staircase"
+    ]
+   }
+  ],
+  "platforms": [
+   {
+    "no": "1",
+    "towards": "Chennai Airport"
+   },
+   {
+    "no": "2",
+    "towards": "Wimco Nagar Depot Metro"
+   }
+  ],
+  "lifts": [
+   {
+    "kind": "escalator",
+    "no": "3",
+    "floors": "Concourse To Street",
+    "at": "A1 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "1",
+    "floors": "Concourse To Street",
+    "at": "B2 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "12",
+    "floors": "Concourse To Street",
+    "at": "B3 Entrance"
+   },
+   {
+    "kind": "escalator",
+    "no": "05",
+    "floors": "Concourse To Platform",
+    "at": ""
+   },
+   {
+    "kind": "escalator",
+    "no": "08",
+    "floors": "Concourse To Platform",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "1",
+    "floors": "Concourse To Street",
+    "at": "A2 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "2",
+    "floors": "Concourse To Street",
+    "at": "B1 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "3",
+    "floors": "Concourse To Platform",
+    "at": ""
+   }
+  ],
+  "facilities": [
+   {
+    "name": "First Aid Box",
+    "available": true,
+    "where": "At Station Control Room"
+   },
+   {
+    "name": "CCTV Survilance",
+    "available": true
+   },
+   {
+    "name": "Rest Room",
+    "available": true
+   },
+   {
+    "name": "Drinking Water",
+    "available": true
+   },
+   {
+    "name": "Fire Alarm",
+    "available": true
+   },
+   {
+    "name": "Lift / Escalator",
+    "available": true
+   },
+   {
+    "name": "Emergency Exit",
+    "available": true,
+    "where": "A1 entrance side with H1 police station"
+   },
+   {
+    "name": "Differently Abled Parking",
+    "available": true,
+    "where": "B1 Entrance"
+   },
+   {
+    "name": "Passenger Information Display System",
+    "available": true
+   },
+   {
+    "name": "Platform Screen Door",
+    "available": true
+   },
+   {
+    "name": "Customer Care Office",
+    "available": true
+   },
+   {
+    "name": "Wheel Chair",
+    "available": true
+   },
+   {
+    "name": "Firemen Entry",
+    "available": true
+   },
+   {
+    "name": "Security Check",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Ticket Counter",
+    "available": true
+   },
+   {
+    "name": "EV Charging Points",
+    "available": true
+   },
+   {
+    "name": "Luggage Ramp",
+    "available": false
+   },
+   {
+    "name": "Feeding Room",
+    "available": true
+   },
+   {
+    "name": "PD Shops",
+    "available": true,
+    "where": "Food / Restaurant"
+   }
+  ],
+  "lastMile": {
+   "Bicycle Facility": false,
+   "MTC Small Buses": false
+  },
+  "parking": ">  CMRL Parking : A2 & B2 Entrances  (292) (475) (35)",
+  "emergency": {
+   "hospitals": [
+    {
+     "name": "Stanley Government Hospital",
+     "distance": "B2 Entrance At 300 Mtr"
+    }
+   ],
+   "police station": [
+    {
+     "name": "H1 Police Station",
+     "distance": "Next To B2 Entrance Parking"
+    }
+   ],
+   "fire station": [
+    {
+     "name": "Fire Station",
+     "distance": "Basin Bridge At 600 Mtr"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "wimco-nagar-depot-metro",
+  "url": "https://chennaimetrorail.org/station-information/wimco-nagar-depot-metro/",
+  "name": "Wimco Nagar Depot Metro",
+  "code": "SWD",
+  "geo": [
+   13.182051189053226,
+   80.30207580778237
+  ],
+  "entrances": [
+   {
+    "id": "A1",
+    "to": [
+     "ITC Company",
+     "Towards Minjur",
+     "Towards Ennore"
+    ],
+    "access": [
+     "lift",
+     "parking",
+     "staircase",
+     "wheelchair"
+    ]
+   }
+  ],
+  "platforms": [
+   {
+    "no": "1 or SBL 1",
+    "towards": "Chennai Airport"
+   }
+  ],
+  "lifts": [
+   {
+    "kind": "escalator",
+    "no": "01",
+    "floors": "-",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "01",
+    "floors": "Concourse To Street",
+    "at": "Main Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "01",
+    "floors": "Platform To Street",
+    "at": "Main Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "02",
+    "floors": "Concourse To Street",
+    "at": "Main Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "02",
+    "floors": "Platform To Street",
+    "at": "Main Entrance"
+   }
+  ],
+  "facilities": [
+   {
+    "name": "First Aid Box",
+    "available": true,
+    "where": "Station Control Room"
+   },
+   {
+    "name": "CCTV Survilance",
+    "available": true
+   },
+   {
+    "name": "Rest Room",
+    "available": true,
+    "where": "Street Level"
+   },
+   {
+    "name": "Drinking Water",
+    "available": true,
+    "where": "Platform And Street Level Corridor"
+   },
+   {
+    "name": "Fire Alarm",
+    "available": true
+   },
+   {
+    "name": "Lift / Escalator",
+    "available": true
+   },
+   {
+    "name": "Emergency Exit",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Parking",
+    "available": true
+   },
+   {
+    "name": "Emergency Stop Plunger",
+    "available": true
+   },
+   {
+    "name": "Platform Screen Door",
+    "available": false
+   },
+   {
+    "name": "Customer Care Office",
+    "available": true
+   },
+   {
+    "name": "Wheel Chair",
+    "available": true
+   },
+   {
+    "name": "Firemen Entry",
+    "available": true
+   },
+   {
+    "name": "Security Check",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Ticket Counter",
+    "available": false
+   },
+   {
+    "name": "EV Charging Points",
+    "available": false
+   },
+   {
+    "name": "Luggage Ramp",
+    "available": true
+   },
+   {
+    "name": "Feeding Room",
+    "available": false
+   },
+   {
+    "name": "Shops",
+    "available": false
+   }
+  ],
+  "lastMile": {
+   "Bicycle Facility": true,
+   "MTC Small Buses": false
+  },
+  "parking": ">  CMRL Parking : Main Entrance Backside  (40) (600) (30)",
+  "emergency": {
+   "hospitals": [
+    {
+     "name": "Sugam Hospitals",
+     "distance": "2 Km"
+    },
+    {
+     "name": "Aakash Hospital",
+     "distance": "2 Km"
+    }
+   ],
+   "police station": [
+    {
+     "name": "M5 - Police Station",
+     "distance": "1.5 Km"
+    }
+   ],
+   "fire station": [
+    {
+     "name": "Ennore Fire Station",
+     "distance": "4 Km"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "wimco-nagar-metro",
+  "url": "https://chennaimetrorail.org/station-information/wimco-nagar-metro/",
+  "name": "Wimco Nagar Metro",
+  "code": "SWN",
+  "geo": [
+   13.17980338532951,
+   80.3046587788574
+  ],
+  "entrances": [
+   {
+    "id": "E1",
+    "to": [
+     "Wimco Nagar Railway Station",
+     "Bus Stop"
+    ],
+    "access": [
+     "escalator",
+     "lift",
+     "staircase",
+     "wheelchair"
+    ]
+   },
+   {
+    "id": "E3",
+    "to": [
+     "Fish Market",
+     "Bus Stop"
+    ],
+    "access": [
+     "lift",
+     "staircase",
+     "wheelchair"
+    ]
+   }
+  ],
+  "platforms": [
+   {
+    "no": "1",
+    "towards": "Chennai Airport"
+   },
+   {
+    "no": "2",
+    "towards": "Wimco Nagar Depot Metro"
+   }
+  ],
+  "lifts": [
+   {
+    "kind": "escalator",
+    "no": "1",
+    "floors": "Concourse To Platform 2",
+    "at": "Upstairs"
+   },
+   {
+    "kind": "escalator",
+    "no": "2",
+    "floors": "Concourse To Platform 2",
+    "at": "Downstairs"
+   },
+   {
+    "kind": "escalator",
+    "no": "7",
+    "floors": "Concourse To Platform 1",
+    "at": "Downstairs"
+   },
+   {
+    "kind": "escalator",
+    "no": "8",
+    "floors": "Concourse To Platform 1",
+    "at": "Upstairs"
+   },
+   {
+    "kind": "escalator",
+    "no": "9",
+    "floors": "Street To Concourse",
+    "at": "E1 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "1",
+    "floors": "Concourse To Platform 2",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "2",
+    "floors": "Concourse To Platform 1",
+    "at": ""
+   },
+   {
+    "kind": "lift",
+    "no": "3",
+    "floors": "Street To Concourse",
+    "at": "E1 Entrance"
+   },
+   {
+    "kind": "lift",
+    "no": "4",
+    "floors": "Street To Concourse",
+    "at": "E3 Entrance"
+   }
+  ],
+  "facilities": [
+   {
+    "name": "First Aid Box",
+    "available": true,
+    "where": "Station Control Room"
+   },
+   {
+    "name": "CCTV Survilance",
+    "available": true
+   },
+   {
+    "name": "Rest Room",
+    "available": true,
+    "where": "Both Platforms"
+   },
+   {
+    "name": "Drinking Water",
+    "available": true,
+    "where": "Near SCR"
+   },
+   {
+    "name": "Fire Alarm",
+    "available": true
+   },
+   {
+    "name": "Lift / Escalator",
+    "available": true
+   },
+   {
+    "name": "Emergency Exit",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Parking",
+    "available": true
+   },
+   {
+    "name": "Emergency Stop Plunger",
+    "available": true,
+    "where": "In Parking"
+   },
+   {
+    "name": "Passenger Information Display System",
+    "available": true
+   },
+   {
+    "name": "Platform Screen Door",
+    "available": false
+   },
+   {
+    "name": "Customer Care Office",
+    "available": true
+   },
+   {
+    "name": "Wheel Chair",
+    "available": true
+   },
+   {
+    "name": "Firemen Entry",
+    "available": true
+   },
+   {
+    "name": "Security Check",
+    "available": true
+   },
+   {
+    "name": "Differently Abled Ticket Counter",
+    "available": false
+   },
+   {
+    "name": "EV Charging Points",
+    "available": false
+   },
+   {
+    "name": "Luggage Ramp",
+    "available": false
+   },
+   {
+    "name": "Feeding Room",
+    "available": true
+   },
+   {
+    "name": "Shops",
+    "available": true
+   }
+  ],
+  "lastMile": {
+   "Bicycle Facility": false,
+   "MTC Small Buses": false
+  },
+  "parking": ">  CMRL Parking : E1 Entrance  (25) (150) (50)",
+  "emergency": {
+   "hospitals": [
+    {
+     "name": "Sugam Hospital",
+     "distance": "3 Km"
+    }
+   ],
+   "police station": [
+    {
+     "name": "Police Station",
+     "distance": "2.5 Km"
+    }
+   ],
+   "fire station": [
+    {
+     "name": "Fire Station",
+     "distance": "Ennore At 4.5 Km"
+    }
+   ]
+  }
+ }
+]

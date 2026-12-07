@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Status bar icon: the roundel in one colour. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="512" android:viewportHeight="512">
+    <path android:fillColor="#00000000" android:strokeColor="#FFFFFFFF" android:strokeWidth="56"
+        android:pathData="M136,256 a120,120 0 1,0 240,0 a120,120 0 1,0 -240,0" />
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M82,234 h348 a22,22 0 0,1 0,44 h-348 a22,22 0 0,1 0,-44z" />
+</vector>

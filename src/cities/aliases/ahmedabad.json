@@ -1,0 +1,35 @@
+{
+ "airport": [
+  {
+   "alias": "Ahmedabad Airport",
+   "kind": "landmark",
+   "source": "https://en.wikipedia.org/wiki/Sardar_Vallabhbhai_Patel_International_Airport"
+  },
+  {
+   "alias": "Sardar Vallabhbhai Patel International Airport",
+   "kind": "official",
+   "source": "https://en.wikipedia.org/wiki/Sardar_Vallabhbhai_Patel_International_Airport"
+  }
+ ],
+ "akshardham": [
+  {
+   "alias": "Swaminarayan Akshardham",
+   "kind": "landmark",
+   "source": "https://en.wikipedia.org/wiki/Akshardham_(Gandhinagar)"
+  }
+ ],
+ "gift_city": [
+  {
+   "alias": "Gujarat International Finance Tec-City",
+   "kind": "official",
+   "source": "https://en.wikipedia.org/wiki/GIFT_City"
+  }
+ ],
+ "sachivalaya": [
+  {
+   "alias": "Secretariat",
+   "kind": "landmark",
+   "source": "https://english.gujaratsamachar.com/news/gujarat/ahmedabad-metro-route-extended-to-secretariat-in-gandhinagar-from-sunday-7-new-stations-added"
+  }
+ ]
+}

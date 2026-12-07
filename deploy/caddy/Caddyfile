@@ -1,0 +1,73 @@
+# Inner server for india-metro-web. TLS and the public hostname live in the
+# shared proxy (~/projects/caddy/Caddyfile: metro.reclaimchennai.city).
+{
+	servers {
+		# the shared proxy in front: keep the visitor's address in X-Forwarded-For (feedback rate limit)
+		trusted_proxies static private_ranges
+	}
+}
+
+:80 {
+	# PMTiles are read in byte ranges and the grids are already gzipped: send both as stored.
+	@compressible not path *.pmtiles *.bin.gz
+	encode @compressible zstd gzip
+
+	# Metro Builder planning data (builder-data/, uploaded by deploy.sh).
+	handle /builder/data/* {
+		root * /srv
+		header Cache-Control "public, max-age=86400"
+		file_server
+	}
+
+	# Feedback form → Telegram (scripts/feedback_relay.py).
+	handle /api/feedback* {
+		reverse_proxy india-metro-feedback:8080
+	}
+
+	# Operator notices change every few minutes: never cache.
+	handle /service/* {
+		root * /srv
+		header Cache-Control "no-store"
+		# the suburban map on maps.reclaimchennai.city reads the live feeds
+		header /service/live-* Access-Control-Allow-Origin https://maps.reclaimchennai.city
+		file_server
+	}
+
+	# GTFS-Realtime service alerts (scripts/gtfs_rt.py, every minute): open to any site, as the bus feeds are.
+	handle /rt/* {
+		root * /srv/service
+		header Access-Control-Allow-Origin *
+		header Cache-Control "public, max-age=10"
+		@pb path *.pb
+		header @pb Content-Type application/x-protobuf
+		file_server
+	}
+
+	# Digital Asset Links for the Android app (TWA): must be JSON, never the SPA fallback.
+	handle /.well-known/assetlinks.json {
+		root * /srv/site
+		header Content-Type application/json
+		header Cache-Control "public, max-age=3600"
+		file_server
+	}
+
+	handle {
+		root * /srv/site
+		# Hashed build assets never change; the shell and worker must revalidate.
+		@hashed path /assets/*
+		header @hashed Cache-Control "public, max-age=31536000, immutable"
+		@media path /posters/*.png /share/*
+		header @media Cache-Control "public, max-age=3600"
+		@page not path /assets/* /posters/*.png /share/*
+		header @page Cache-Control "no-cache"
+		# /<city> and /posters are real pages (scripts/pages.ts); anything else is the app.
+		try_files {path} {path}/index.html /index.html
+		file_server
+	}
+
+	header {
+		X-Content-Type-Options nosniff
+		Referrer-Policy strict-origin-when-cross-origin
+		-Server
+	}
+}
