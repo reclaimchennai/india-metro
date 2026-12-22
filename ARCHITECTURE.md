@@ -134,7 +134,7 @@ engine, built by `vite.suburban.config.ts` with `src/suburban/` in place of `src
 on raw; the host is the maps site's plain file server, so `scripts/suburban_pages.py` writes a page
 per city and the service worker is off). It is separate from the metro map for now; the branch
 `unified-rail` keeps Chennai's and Mumbai's combined metro-and-suburban map for the unified map.
-Generators: `scripts/suburban_gtfs.py` (Chennai), `scripts/mumbai_suburban.py` (Rush Hour),
+Generators: `scripts/suburban_gtfs.py` (Chennai), `scripts/mumbai_suburban.py` (the India_GTFS suburban feed: TracksideTransport, ODbL),
 `scripts/suburban_national.py delhi|kolkata` (national GTFS; Kolkata's lines from MetroDreamin).
 
 ## Live suburban trains

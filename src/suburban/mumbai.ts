@@ -46,7 +46,7 @@ const transfers: TransferDef[] = [
 export default railCity({
   id: 'mumbai', name: { en: 'Mumbai', mr: 'मुंबई', hi: 'मुंबई' }, agency: 'Western and Central Railway', languages: ['mr', 'hi'], data, styles, transfers,
   extraLines: [monoLineHere], extraStations: monoStations, extraSegments: monoSegments, extraTracks: renameTracks(mumbaiMonoTracks, mono),
-  sources: ['Western and Central Railway working timetables, via Rush Hour (git.sr.ht/~sphericalkat/rush-hour, MIT): WR Feb 2026, CR main line and Harbour Oct 2024, Trans-Harbour Jan 2024', '© OpenStreetMap contributors (ODbL) — names and track'],
+  sources: ['Western and Central Railway public time tables, via TracksideTransport (github.com/TracksideTransport/Mumbai-Suburban-Rail-GTFS, ODbL): WR Sep 2026, Harbour May 2026, CR main line Oct 2024, Trans-Harbour Jan 2024, Port line Dec 2025', '© OpenStreetMap contributors (ODbL) — names and track'],
   geoFeatures: mumbaiWater,
   landmarks: [
     { icon: 'csmt', name: { en: 'Chhatrapati Shivaji Maharaj Terminus', mr: 'छत्रपती शिवाजी महाराज टर्मिनस', hi: 'छत्रपति शिवाजी महाराज टर्मिनस' }, geo: [18.9398, 72.8355] },

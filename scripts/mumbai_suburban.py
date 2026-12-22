@@ -4,10 +4,11 @@ station orders, the stations not already on the metro map, every train stop by s
 and distances, and the track between each pair of stations (for the geographic view).
 
 Sources:
-- Timetable: Rush Hour (git.sr.ht/~sphericalkat/rush-hour, MIT), parser/data/timetable.db, parsed
-  from the railways' public working timetables: Western Railway UP/DN w.e.f. 19 Feb 2026; Central
-  main line and Harbour (Oct 2024 PTTs); Trans-Harbour (13 Jan 2024); Uran. Clone it next to this repo
-  (~/Desktop/projects/rush-hour) or pass its path.
+- Timetable and station positions: India_GTFS maharashtra/mumbai/suburban-rail.zip, which is TracksideTransport's community
+  feed (github.com/TracksideTransport/Mumbai-Suburban-Rail-GTFS, ODbL): the railways' public time tables (Western Sep 2026,
+  Harbour May 2026, Central main line Oct 2024, Trans-Harbour Jan 2024, Port line Dec 2025) and OpenStreetMap, with Central
+  Railway's Sunday running corrected. Until 22 Dec 2026 this read Rush Hour's timetable.db, which is an export of the
+  m-Indicator app: do not go back to it (reclaimchennai/India_GTFS#5).
 - Station names (Marathi, Hindi) and the track: © OpenStreetMap contributors (ODbL), cached in
   scripts/data/osm_rail/ (mumbai_stations.json: railway stations; mumbai_rail.json.gz: railway=rail
   ways). The track between two stations is the shortest path over those ways.
@@ -21,13 +22,12 @@ Lines (ids in mumbai.ts):
 The branches are drawn as the line they run on from. A train crossing lines (Goregaon–Panvel) is cut
 into a piece on each line; at the junction the change is the same train running on.
 
-usage: python3 scripts/mumbai_suburban.py [rush-hour-dir]
+usage: python3 scripts/mumbai_suburban.py [suburban-rail.zip]
 """
-import collections, gzip, heapq, json, math, os, re, sqlite3, statistics, sys
+import collections, csv, gzip, heapq, io, json, math, os, re, statistics, sys, zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-RH = sys.argv[1] if len(sys.argv) > 1 else os.path.expanduser('~/Desktop/projects/rush-hour')
-DB = os.path.join(RH, 'parser', 'data', 'timetable.db')
+GTFS = sys.argv[1] if len(sys.argv) > 1 else os.path.expanduser('~/Desktop/projects/India_GTFS/maharashtra/mumbai/suburban-rail.zip')
 OSM = os.path.join(ROOT, 'scripts', 'data', 'osm_rail')
 OUT = os.path.join(ROOT, 'src', 'suburban', 'mumbai.data.ts')
 
@@ -42,7 +42,6 @@ LINES = {
     'uran': 'NEU SWDV TRGR BMDG KRKP GVHN SMTK NHVS DRNG URAN',
     'uran_belapur': 'BEPR TRGR',
 }
-LINE_OF_DB = {'WR-ML': 'wr', 'CR-ML': 'cr', 'CR-HB': 'hb', 'CR-TH': 'th', 'CR-UR': 'uran'}
 # English names where OSM's or the timetable's spelling is not the one on the station boards
 EN = {
     'CCG': 'Churchgate', 'MEL': 'Marine Lines', 'CYR': 'Charni Road', 'GTR': 'Grant Road', 'BCT': 'Mumbai Central', 'MX': 'Mahalaxmi',
@@ -76,8 +75,6 @@ MR = {
     'SMTK': 'शेमटीखार', 'NHVS': 'न्हावा शेवा', 'DRNG': 'द्रोणागिरी', 'URAN': 'उरण', 'NRL': 'नेरळ', 'SHLU': 'शेलू', 'KYN': 'कल्याण',
     'MM': 'माहीम', 'DIVA': 'दिवा',
 }
-RUNS = {'daily': 127, 'not_sunday': 63, 'weekdays_only': 31, 'not_saturday': 95, 'not_fri_sat': 79, 'not_thu_fri': 103}
-
 slug = lambda s: re.sub(r'[^a-z0-9]+', '_', s.lower().replace("'", '')).strip('_')
 norm = lambda s: re.sub(r'(railway station|station|junction|jn|road|rd|[^a-z])', '', s.lower())
 
@@ -88,8 +85,14 @@ def hav(a, b):
     return 6371.0 * 2 * math.asin(math.sqrt(h))
 
 
-db = sqlite3.connect(DB)
-stn = {i: {'code': c or slug(n).upper(), 'name': n, 'geo': (la, lo)} for i, n, c, la, lo in db.execute('select id, name, code, lat, lng from stations')}
+def table(name):
+    with zipfile.ZipFile(GTFS) as z, z.open(name) as fh:
+        return list(csv.DictReader(io.TextIOWrapper(fh, encoding='utf-8-sig')))
+
+
+# the feed's station codes where this map's differ
+CODE = {'GAVN': 'GVHN', 'MMCT': 'BCT', 'BMDR': 'BMDG', 'CSMT': 'CSTM', 'DDR': 'DR', 'DIGH': 'DGHA', 'DRGI': 'DRNG', 'DLV': 'DVL', 'KJRD': 'KJMG', 'KARP': 'KRKP', 'KLY': 'KVL', 'NESA': 'NHVS', 'RMAR': 'RMMD', 'SION': 'SIN', 'SEMK': 'SMTK', 'THS': 'THST', 'OMB': 'UMBL'}
+stn = {x['stop_id']: {'code': CODE.get(x['stop_id'], x['stop_id']), 'name': x['stop_name'], 'geo': (float(x['stop_lat']), float(x['stop_lon']))} for x in table('stops.txt')}
 by_code = {s['code']: s for s in stn.values()}
 line_codes = {k: v.split() for k, v in LINES.items()}
 on_map = {c for cs in line_codes.values() for c in cs}
@@ -114,14 +117,18 @@ ID = lambda c: slug(names[c]['en'] if c in names else by_code[c]['name'])
 
 # ── trains ──
 code_of = {i: s['code'] for i, s in stn.items()}
-lines_db = {i: s for i, s in db.execute('select id, short_name from lines')}
+DAYS = 'monday tuesday wednesday thursday friday saturday sunday'.split()
+mask_of = {c['service_id']: sum(1 << i for i, d in enumerate(DAYS) if c[d] == '1') for c in table('calendar.txt')}
+stops_of = collections.defaultdict(list)
+for x in table('stop_times.txt'):
+    h, m, _ = x['departure_time'].split(':')
+    stops_of[x['trip_id']].append((int(x['stop_sequence']), x['stop_id'], int(h) * 60 + int(m)))
 hop = collections.defaultdict(list)
 adj = {frozenset((a, b)) for cs in line_codes.values() for a, b in zip(cs, cs[1:])}
 trains = []
-for tid, lid, no, runs, ac, fast in db.execute('select id, line_id, number, runs_on, is_ac, is_fast from trains'):
-    if lines_db[lid] not in LINE_OF_DB:
-        continue
-    seq = [(code_of[s], d) for s, d in db.execute('select station_id, departure from stops where train_id=? order by stop_sequence', (tid,))]
+for t in table('trips.txt'):
+    no, ac = t['trip_short_name'], t['route_id'].endswith('_AC')
+    seq = [(code_of[x], d) for _, x, d in sorted(stops_of[t['trip_id']])]
     seq = [(c, d) for c, d in seq if c in on_map]
     # times run on past midnight within a train
     for k in range(1, len(seq)):
@@ -132,7 +139,7 @@ for tid, lid, no, runs, ac, fast in db.execute('select id, line_id, number, runs
     for (a, da), (b, db_) in zip(seq, seq[1:]):
         if frozenset((a, b)) in adj:
             hop[frozenset((a, b))].append(db_ - da)
-    trains.append((no + (' AC' if ac else ''), RUNS.get(runs, 127), seq))
+    trains.append((no + (' AC' if ac else ''), mask_of[t['service_id']], seq))
 
 
 def split(seq):
@@ -287,7 +294,7 @@ LIVE_CODES = {'CSMT': 'CSTM', 'DDR': 'DR', 'DDCL': 'DR', 'MMCT': 'BCT', 'RMAR': 
 codes = {**{c: ID(c) for c in on_map}, **{k: ID(v) for k, v in LIVE_CODES.items()}}
 
 ts = [
-    '// Generated by scripts/mumbai_suburban.py from Rush Hour\'s Mumbai timetable (railway PTTs) and OpenStreetMap. Do not edit by hand.',
+    '// Generated by scripts/mumbai_suburban.py from the Mumbai suburban GTFS (the railways\' public time tables, via TracksideTransport) and OpenStreetMap. Do not edit by hand.',
     "import type { StationDef, TripTable } from '../core/types';",
     '',
     '/** Station order of each suburban line. */',
